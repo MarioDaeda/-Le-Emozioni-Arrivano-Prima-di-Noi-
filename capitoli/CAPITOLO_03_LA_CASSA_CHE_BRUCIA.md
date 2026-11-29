@@ -6,7 +6,7 @@
 
 ## Quarantacinque parole
 
-Il venerdì sera l'open space di NexSys si svuotava in otto minuti. Sedie spinte sotto i tavoli, cuffie arrotolate, il rumore delle tazze nel lavandino dell'angolo cottura, qualcuno che trascinava il trolley sul pavimento verso l'ascensore. Al terzo piano del palazzo direzionale a ridosso del casello di Verona Sud restavano diciotto postazioni e il ronzio dei rack in fondo al corridoio.
+Il venerdì sera l'open space di NexSys si svuotava in otto minuti. Sedie spinte sotto i tavoli, cuffie arrotolate, il rumore delle tazze nel lavandino dell'angolo cottura, qualcuno che trascinava il trolley sul pavimento verso l'ascensore. Al terzo piano del palazzo direzionale restavano diciotto postazioni e il ronzio dei rack in fondo al corridoio.
 
 Marco Vantini rimase al suo posto, in fondo, davanti al monitor da trentaquattro pollici. Trent'anni, amministratore unico, settantadue per cento delle quote. Aveva aperto il file di tesoreria alle sei e lo stava riguardando per la quarta volta, come se al quarto giro una riga potesse essersi spostata da sola.
 
@@ -14,7 +14,7 @@ Le uscite del 27 novembre erano sempre le stesse e non si spostavano: quarantuno
 
 Sul saldo disponibile quella sera c'erano dodicimilasettecentoquaranta euro e ventidue centesimi.
 
-Il conto economico, invece, era buono. NexSys chiudeva l'anno in utile, aveva brevetti depositati a Monaco e un contratto di rete con Omnia e O.M.P. che sulla carta la metteva al centro della filiera. Il problema non era quanto guadagnava. Era quando incassava: novanta giorni dalla fattura, centoventi se il collaudo slittava. Quarantaduemiladuecentocinquanta euro al mese di sbilancio tra ciò che usciva e ciò che entrava. Ogni mese la stessa cifra, ogni mese la stessa telefonata in banca.
+Il conto economico, invece, era buono. NexSys chiudeva l'anno in utile, aveva brevetti depositati a Monaco e un contratto di rete che sulla carta la metteva al centro della filiera. Il problema non era quanto guadagnava. Era quando incassava: novanta giorni dalla fattura, centoventi se il collaudo slittava. Quarantaduemiladuecentocinquanta euro al mese di sbilancio tra ciò che usciva e ciò che entrava. Ogni mese la stessa cifra, ogni mese la stessa telefonata in banca.
 
 Tutto il castello poggiava su una trave: un fido ponte da trecentomila euro, deliberato in via preliminare dal gestore territoriale tre settimane prima. Mancava l'approvazione finale del Comitato Rischi, attesa entro le diciotto di quel venerdì.
 
@@ -63,7 +63,7 @@ Alle otto di sabato aveva quattordici pagine, un foglio di calcolo e una PEC in 
 
 ## Il dato grezzo
 
-Domenica mattina il cielo sopra l'Adige era alto e scoperto, di un azzurro freddo che a Verona significa tramontana. Niente nebbia. L'aria secca tagliava la faccia e portava via l'umidità dai cappotti.
+Domenica mattina il cielo sopra l'Adige era alto e scoperto, di un azzurro freddo. Niente nebbia. L'aria secca tagliava la faccia e portava via l'umidità dai cappotti.
 
 Sul sentiero di ghiaia a valle di San Zeno i pioppi erano nudi e il fiume correva basso, largo sulle rive di sassi bianchi. Marco camminava a strappi, la giacca a vento chiusa fino al mento, la mano destra in tasca intorno al telefono. Ogni trenta passi lo tirava fuori, sbloccava lo schermo, guardava la casella di posta. Sapeva che gli uffici della banca erano chiusi. Lo guardava lo stesso.
 
@@ -147,7 +147,7 @@ E c'è una distinzione sua che vale più di tutto il resto: **l'attivazione dei 
 
 Quindi no, non sappiamo cosa sia successo nel cervello di Marco venerdì alle 18:47, e non ci serve indovinarlo. Sappiamo cosa mostra la scena: un uomo che riceve quarantacinque parole e in pochi secondi produce un romanzo con la revoca dei fidi, il fallimento, i licenziamenti e la propria rovina personale. Il romanzo è arrivato così in fretta che gli è sembrato un dato.
 
-Qui entra un secondo modello, quello del cervello predittivo proposto da Lisa Feldman Barrett. Secondo questa lettura il cervello non aspetta gli stimoli per reagire: anticipa ciò che sta per accadere e regola le risorse del corpo di conseguenza, pescando da esperienza passata, contesto e concetti. Non è una legge biologica definitiva, è una lente, e come tale la usiamo. Ma illumina una cosa che in azienda vedi tutti i giorni: **la stessa mail, letta da una persona riposata e da una persona a terra, produce due aziende diverse.** Venerdì sera Marco non mangiava da mezzogiorno, portava addosso settimane di pressione sulla cassa e il ricordo del blocco in officina della settimana prima. Le riserve erano già basse. Le due notti senza sonno hanno fatto il resto.
+Qui entra un secondo modello, quello del cervello predittivo proposto da Lisa Feldman Barrett. Secondo questa lettura il cervello non aspetta gli stimoli per reagire: anticipa ciò che sta per accadere e regola le risorse del corpo di conseguenza, pescando da esperienza passata, contesto e concetti. Non è una legge biologica definitiva, è una lente, e come tale la usiamo. Ma illumina una cosa che in azienda vedi tutti i giorni: **la stessa mail, letta da una persona riposata e da una persona esausta, produce due decisioni diverse.** Venerdì sera Marco non mangiava da mezzogiorno, portava addosso settimane di pressione sulla cassa e il ricordo del blocco in officina della settimana prima. Le riserve erano già basse. Le due notti senza sonno hanno fatto il resto.
 
 Il corpo, in quel contesto, può prepararsi direttamente allo scenario peggiore. E quella simulazione ti si piazza sullo stomaco con il peso di un fatto compiuto, mentre i dati che la smentirebbero — per esempio che nella mail la parola «no» non c'era — restano fuori fuoco.
 
@@ -261,7 +261,7 @@ Marco non disse niente per due secondi. Poi: «Va bene. Sulla scadenza di gioved
 
 La telefonata con Andrea, mercoledì mattina alle otto e venti, durò sei minuti e non fu una passeggiata.
 
-«Il valore io non lo attesto» disse Andrea. «Non sono un perito informatico e non mi prendo seicentoventimila euro di stima sulla coscienza. L'integrazione sì: quella la vedo ogni giorno, i vostri moduli girano sulle macchine di O.M.P. e sui mezzi di LogiDistretto. Attesto che i sistemi si parlano e che i dati arrivano. Punto.»
+«Il valore io non lo attesto» disse Andrea. «Non sono un perito informatico e non mi prendo seicentoventimila euro di stima sulla coscienza. L'integrazione sì: quella la vedo ogni giorno, i vostri moduli girano sulle macchine di O.M.P. Attesto che i sistemi si parlano e che i dati arrivano. Punto.»
 
 «È quello che ha chiesto la banca.»
 
