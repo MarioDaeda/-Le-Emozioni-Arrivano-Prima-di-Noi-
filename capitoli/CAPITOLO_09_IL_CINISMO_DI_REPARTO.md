@@ -68,7 +68,7 @@ Sara si fermò a due passi, stringendo il cappotto. «Nessuna lettera, Dario. Vo
 
 Dario fece una mezza risata dal naso. «Smontare cosa? Le slide col nome dell'uccello che risorge? O la borraccia da quattro euro?»
 
-«Non era solo una borraccia,» rispose Sara, e la stanchezza le incrinò la voce. «Sono quattro mesi che qui dentro si combatte per tenere in piedi le consegne e gli stipendi. Marta ha appena firmato per seguire i ragazzi sulla metrologia; Silvano è al suo ultimo mese prima della pensione e sta reggendo il titanio; Moretti sta rimettendo in fila gli audit tedeschi. C'era bisogno di ripartire, e tu con una battuta hai rimesso tutto il reparto contro.»
+«Non era solo una borraccia,» rispose Sara, e la stanchezza le incrinò la voce. «Sono quattro mesi che qui dentro si combatte per tenere in piedi le consegne e gli stipendi. Marta a gennaio ha firmato per seguire i ragazzi sulla metrologia; Silvano è al suo ultimo mese prima della pensione e sta reggendo il titanio; Moretti sta rimettendo in fila gli audit tedeschi. C'era bisogno di ripartire, e tu con una battuta hai rimesso tutto il reparto contro.»
 
 Dario aspirò l'ultima boccata, spense il mozzicone sul bordo del fusto e lo infilò nel posacenere di latta appeso al pilastro. Poi fece un passo verso di lei. Il tono ironico sparì del tutto.
 
@@ -76,7 +76,7 @@ Dario aspirò l'ultima boccata, spense il mozzicone sul bordo del fusto e lo inf
 
 Sara non rispose.
 
-«Cinque prima di stamattina,» disse Dario, contando sulle dita. «Nel novantanove eravamo la Qualità Totale con le cartelline in finta pelle. Nel duemilasei è arrivato il consulente coi cartelloni della produzione snella, e dovevamo spazzare i trucioli fuori turno per senso di appartenenza. Nel diciotto ci hanno fatto il corso sul benessere mentre accorciavano la pausa di dieci minuti. Il copione è sempre lo stesso: salgono sul palco, ci dicono che siamo una famiglia, chiedono i sabati... e al primo bilancio storto spariscono i premi, gli aspiratori delle rettifiche restano rotti da ottobre e chi ha fatto il discorso se ne va con la buonuscita.»
+«Cinque prima di stamattina,» disse Dario, contando sulle dita. «Gliene dico tre. Nel novantanove eravamo la Qualità Totale con le cartelline in finta pelle. Nel duemilasei è arrivato il consulente coi cartelloni della produzione snella, e dovevamo spazzare i trucioli fuori turno per senso di appartenenza. Nel diciotto ci hanno fatto il corso sul benessere mentre accorciavano la pausa di dieci minuti. Il copione è sempre lo stesso: salgono sul palco, ci dicono che siamo una famiglia, chiedono i sabati... e al primo bilancio storto spariscono i premi, gli aspiratori delle rettifiche restano rotti da ottobre e chi ha fatto il discorso se ne va con la buonuscita.»
 
 Abbassò leggermente la voce.
 
@@ -88,13 +88,13 @@ Sara rimase ferma un secondo sotto la tettoia. La pioggia batteva regolare sulla
 
 Dario socchiuse gli occhi dietro gli occhiali tenuti col nastro, sorpreso che lei non citasse il bilancio.
 
-«Però c'è una cosa che il tuo scudo non vede,» continuò Sara, tenendo la voce ferma. «Stamattina hai avuto l'applauso. Nel pomeriggio nessuno delle rettifiche si è segnato per il sabato mattina, e lunedì abbiamo in uscita la consegna per Halden con la penale da tremila euro al giorno. E i ragazzi nuovi come Davide — che ha ventotto anni e sta imparando il mestiere adesso — guardano te e capiscono che qui dentro impegnarsi è da fessi. Il sarcasmo protegge il tuo stomaco oggi, Dario, ma trasforma il reparto in un posto morto per chi ci resta altri vent'anni.»
+«Però c'è una cosa che il tuo scudo non vede,» continuò Sara, tenendo la voce ferma. «Stamattina hai avuto l'applauso. Nel pomeriggio nessuno delle rettifiche si è segnato per il sabato mattina, e lunedì abbiamo in uscita un lotto di serie per Halden: sulla serie la penale da tremila euro al giorno vale ancora. E i ragazzi nuovi come Davide — ventotto anni, passato a tempo indeterminato a gennaio, che sta imparando il mestiere adesso — guardano te e capiscono che qui dentro impegnarsi è da fessi. Il sarcasmo protegge il tuo stomaco oggi, Dario, ma trasforma il reparto in un posto morto per chi ci resta altri vent'anni.»
 
 Dario guardò la punta delle scarpe antinfortunistiche bagnate. Le spalle scesero appena.
 
 «E cosa dovremmo fare, dottoressa? Fingere di crederci ancora e fare i bravi scolari?»
 
-«No,» rispose Sara. «Non dovete fingere niente. Venerdì pomeriggio alle due porto te, Marta e Silvano nella sala del consiglio con l'amministratore e Moretti. Niente borracce, niente slide: solo i numeri reali delle consegne, gli aspiratori rotti e il calendario per sbloccare il premio. Però venerdì vieni a trattare su date e cifre, non a fare la battuta per la platea.»
+«No,» rispose Sara. «Non dovete fingere niente. Venerdì pomeriggio alle due e un quarto porto te, Marta e Silvano nella sala del consiglio con l'amministratore e Moretti. Niente borracce, niente slide: solo i numeri reali delle consegne, gli aspiratori rotti e il calendario per sbloccare il premio. Però venerdì vieni a trattare su date e cifre, non a fare la battuta per la platea.»
 
 Dario la guardò in silenzio per qualche secondo, poi annuì una volta sola.
 
@@ -118,15 +118,15 @@ Nel 1998 James Dean, Pamela Brandes e Ravi Dharwadkar hanno descritto il **cinis
 
 Il terreno da cui nasce è lo stesso che abbiamo incontrato nel Capitolo 7 con Denise Rousseau: la **rottura ripetuta del contratto psicologico**. Quando un'impresa chiede dedizione, flessibilità e senso di appartenenza, ma poi sospende i premi e trascura la manutenzione di base mentre spende in immagine, il conto emotivo si accumula anno dopo anno.
 
-Qui entra una chiave precisa dello stress e del coping descritta da Richard Lazarus e Susan Folkman. Davanti a situazioni che le persone percepiscono come cronicamente fuori dal proprio controllo — «tanto non cambia mai niente» — la risposta più frequente diventa il **distanziamento emotivo**. Abbassi le aspettative, ritiri la fiducia, ti rifugi nell'ironia.
+Qui entra una chiave precisa dello stress e del coping descritta da Richard Lazarus e Susan Folkman. Davanti a situazioni che le persone percepiscono come cronicamente fuori dal proprio controllo — «tanto non cambia mai niente» — una risposta frequente è il **distanziamento emotivo**. Abbassi le aspettative, ritiri la fiducia, ti rifugi nell'ironia.
 
 È una forma di anestesia protettiva. Dario non deride la borraccia per cattiveria: la deride per non rischiare una sesta delusione. Se parti già convinto che chi sale sul palco ti prenderà in giro, quando la promessa salta non ti fa più male.
 
-E vale anche dall'altra parte della pedana. Il nodo allo stomaco di Sara e la rabbia dell'amministratore segnalavano qualcosa di reale: l'azienda rischiava di bloccarsi davanti a una consegna critica. L'errore del vertice è stato leggere il sarcasmo del reparto come ostilità da stroncare sul palco, invece che come il conto arretrato di contraddizioni materiali mai sanate.
+E vale anche dall'altra parte della pedana. Sul palco il rischio era vero: l'azienda poteva bloccarsi davanti a una consegna critica. L'errore del vertice è stato leggere il sarcasmo del reparto come ostilità da stroncare sul palco, invece che come il conto arretrato di contraddizioni materiali mai sanate.
 
-Il guaio del cinismo è che funziona benissimo nel breve periodo e avvelena tutto nel medio. Ti protegge il fegato oggi, ma spegne chi è appena entrato, blocca il passaggio del mestiere e rende molto più probabile proprio il fallimento che il cinico aveva previsto.
+Il guaio del cinismo è che funziona nel breve periodo e avvelena nel medio. Ti protegge il fegato oggi, ma spegne chi è appena entrato, blocca il passaggio del mestiere e può rendere più probabile proprio il fallimento che il cinico aveva previsto.
 
-E contro il cinismo una cosa non funziona mai: alzare il volume degli slogan. Quando la fiducia è a zero, ogni parola in più suona come una presa in giro. L'unico linguaggio che regge è quello dei fatti verificabili: togliere le contraddizioni visibili, pagare o calendarizzare i debiti aperti, mettere sul tavolo numeri controllabili.
+E contro il cinismo una cosa non funziona quasi mai: alzare il volume degli slogan. Quando la fiducia è a zero, ogni parola in più suona come una presa in giro. L'unico linguaggio che regge è quello dei fatti verificabili: togliere le contraddizioni visibili, pagare o calendarizzare i debiti aperti, mettere sul tavolo numeri controllabili.
 
 ## La mappa minima
 
@@ -188,9 +188,9 @@ Nella stanza scese il silenzio per alcuni secondi. Dario sfogliò il riepilogo d
 
 Misero giù quattro punti su due fogli, senza frasi d'effetto.
 
-**Quello che partiva subito.** Disdetta della parte residua del contratto con l'agenzia e spostamento dei 18.000 euro su aspiratori e raffrescatori (preventivi entro il 31 marzo, fine lavori entro il 30 maggio). Ripristino del caffè a 40 centesimi da lunedì 9 marzo. Calendario scritto per il premio (1.300 euro a maggio vincolati al chiuso del primo trimestre, 1.300 a settembre). Incontro mensile di trenta minuti sui dati di produzione e incassi il primo lunedì lavorativo del mese alle sette, con Moretti, l'amministratore, Marta e i rappresentanti di reparto.
+**Quello che partiva subito.** Disdetta della parte residua del contratto con l'agenzia e spostamento dei 18.000 euro su aspiratori e raffrescatori (preventivi entro il 31 marzo, fine lavori entro il 30 maggio). Ripristino del caffè a 40 centesimi da lunedì 9 marzo. Calendario scritto per il premio (1.300 euro in busta paga a maggio, alla certificazione delle consegne del primo trimestre; 1.300 a settembre). Incontro mensile di trenta minuti sui dati di produzione e incassi il primo lunedì lavorativo del mese alle sette, con Moretti, l'amministratore, Marta e i rappresentanti di reparto.
 
-**Quello che restava scoperto.** La fiducia non era tornata in una stanza di quaranta minuti. L'amministratore portava ancora addosso il fastidio della scena di mercoledì, e Dario sapeva che metà dell'officina avrebbe aspettato maggio per credere a una sola riga di quel foglio. Inoltre, per la mattina di sabato 7 marzo si iscrissero volontariamente solo una parte degli addetti alle rettifiche e ai cinque assi — quanto bastava a chiudere il lotto di Halden senza penali, non un ritorno all'entusiasmo.
+**Quello che restava scoperto.** La fiducia non era tornata in meno di un'ora. L'amministratore portava ancora addosso il fastidio della scena di mercoledì, e Dario sapeva che metà dell'officina avrebbe aspettato maggio per credere a una sola riga di quel foglio.
 
 Alle 15:10 Dario e Silvano ridiscesero la scala verso il capannone. L'odore di emulsione tiepida e il battito delle quarantaquattro macchine li investirono appena aperta la porta tagliafuoco.
 
@@ -200,7 +200,9 @@ Dario si mise in tasca la copia piegata del foglio firmato e guardò le sue rett
 
 «Senti, Silvano,» disse senza voltarsi. «Domattina alle sei e mezza ci sono anch'io per finire quelle sedi. Non per la famiglia industriale: perché quel lotto va consegnato a due micron.»
 
-Silvano gli posò una mano breve sulla spalla, nel suo ultimo mese da capofficina, e tornò verso le isole. Il sarcasmo non era sparito dal reparto, ma quel venerdì aveva smesso di bastare come unica risposta.
+Quel pomeriggio, per la mattina di sabato 7 marzo, si iscrisse volontariamente solo una parte degli addetti alle rettifiche e ai cinque assi: quanto bastava a chiudere il lotto di Halden senza penali, non un ritorno all'entusiasmo.
+
+Silvano posò una mano breve sulla spalla di Dario, nel suo ultimo mese da capofficina, e tornò verso le isole. Il sarcasmo non era sparito dal reparto, ma quel venerdì aveva smesso di bastare come unica risposta.
 
 ## Mettilo in pratica: quattro verifiche prima di chiedere fiducia a un reparto
 
@@ -218,7 +220,7 @@ Prima di salire su un palco — o prima di rispondere con il sarcasmo — metti 
 
 ## Da ricordare
 
-**Il cinismo di reparto nasce quasi sempre da promesse disattese, non da cattiva volontà.** È una forma di anestesia protettiva per evitare di restare delusi un'altra volta.
+**Il cinismo di reparto nasce spesso da promesse disattese, non da cattiva volontà.** È una forma di anestesia protettiva per evitare di restare delusi un'altra volta.
 
 **Gli slogan non curano la sfiducia: la moltiplicano.** Chiedere entusiasmo mentre restano aperti debiti economici o guasti quotidiani trasforma ogni parola della direzione in una provocazione.
 
@@ -228,4 +230,4 @@ Qui il percorso delle nove fratture organizzative si chiude: siamo passati dal s
 
 Resta la domanda pratica che conta davvero lunedì mattina, quando la stanza si scalda e hai pochi secondi prima di dire o scrivere qualcosa che non puoi più ritirare: come tieni insieme tutto questo metodo in un solo colpo d'occhio?
 
-L'Epilogo raccoglie il filo del libro e consegna gli strumenti pronti all'uso: **Epilogo e Toolkit operativo.**
+Le ultime pagine raccolgono il filo del libro e consegnano gli strumenti pronti all'uso: **Epilogo e Toolkit operativo.**
