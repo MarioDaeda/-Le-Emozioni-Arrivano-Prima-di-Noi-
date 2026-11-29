@@ -1530,3 +1530,24 @@ Sostituiscono, dove in contrasto, le voci precedenti.
 - Ferrari apre la riunione con il vincolo (le rettifiche scoperte, la penale di Halden), poi fa autocritica.
 
 **Aperto:** l'esito della verifica sulla commessa Fasoli (cap. 1) va chiuso in un passaggio successivo, con una riga nel cap. 5 o nel cap. 8.
+
+
+## Decisioni dell'autore dopo la revisione critica esterna n. 2
+
+**Capitolo 1:** la regola dei centomila vale «dal prossimo in poi»: il piano Fasoli è l'ultima eccezione dichiarata.
+
+**Capitolo 2:** il sabato Sara arriva con la cartellina arancione sotto il braccio; Marta se la fa dare. Marta ha «più di venti» anni di officina.
+
+**Capitolo 3:** il primo autore dello studio sull'incertezza è Archy de Berker. I 327 euro sono gli interessi sui trenta giorni dell'anticipo di 68.000 euro. I 138.000 euro di giovedì 27 sono «in scadenza», non tutti improrogabili.
+
+**Capitolo 5:** il foglio con le tre regole esce con Enrico; sul tavolo di Luca resta solo il foglio condizioni.
+
+**Capitolo 6:** non è deciso chi paghi la sgrossatura dei fasci recuperabili (O.M.P. o LogiDistretto): è fra i punti scoperti.
+
+**Capitolo 7:** Marta, a gennaio 2026, è in azienda da più di ventun anni (dal settembre 2004). «Ventidue anni» resta solo nelle sue parole e in quelle di Ferrari.
+
+**Capitolo 8:** Andrea ritira la richiesta di convocare il consiglio (la convocazione non era stata emessa).
+
+**Capitolo 9:** Dario è alle rettifiche da quasi ventotto anni (dal settembre 1998). Il 6 marzo sul tavolo ci sono i consuntivi al 6 marzo e le previsioni a fine trimestre.
+
+**Ancora aperti:** l'esito della verifica Fasoli; che cosa abbia firmato Marta a gennaio (cap. 9: solo l'incarico di seguire i ragazzi sulla metrologia, livello e indennità non detti).

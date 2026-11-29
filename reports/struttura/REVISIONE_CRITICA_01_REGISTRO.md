@@ -26,7 +26,7 @@ Revisione fatta con `prompt/revisione/PROMPT_REVISIONE_CRITICA_MULTI_LLM.md` sul
 | R16 | applicato | Cap. 5: la nuova teoria sostituisce appraisal e risorse percepite. |
 | R17 | applicato | Cap. 8: Elena non riceve la telefonata di Silvia e richiama la ricaduta rispetto al cap. 1; il malore si scopre da Luca. |
 | R18 | applicato | Cap. 9: Ferrari apre con il vincolo («Per questo siamo qui»), poi fa autocritica. |
-| R19 | **non applicato** | Cap. 3: la battuta di Giulia («lo stomaco ha ragione da vendere… non ha accesso al comitato rischi») era stata approvata dall'autore. È un'opinione: da decidere. |
+| R19 | applicato dopo | Chiuso con la revisione n. 2 (R16): tolta «Se lunedì alle otto… il no glielo fai scrivere tu», resta «lo stomaco non ha accesso al comitato rischi». |
 | R20 | applicato | Cap. 6: tolte da Paolo le frasi sui premi; la diagnosi sugli incentivi arriva da Sara il giorno dopo. |
 | R21 | applicato | Epilogo: nuovo blocco «E se l'altro non apre la stanza?» (bozza dell'altro assistente, rivista). |
 | R22 | applicato | Epilogo: ogni scheda chiude con «D'istinto → In processo» presi testualmente dal capitolo; la tabella delle nove frasi è eliminata, e con lei la colonna «Che cosa rompe». |
@@ -62,5 +62,5 @@ Revisione fatta con `prompt/revisione/PROMPT_REVISIONE_CRITICA_MULTI_LLM.md` sul
 
 ## Non applicato e perché
 
-- **R19:** battuta di Giulia approvata in precedenza dall'autore. Da decidere.
+- **R19:** chiuso con la revisione n. 2 (R16).
 - **Scheda di stile («Voice Card»):** è un lavoro dell'altro assistente sui documenti personali dell'autore. Non riguarda il manoscritto e non è stata salvata qui.
