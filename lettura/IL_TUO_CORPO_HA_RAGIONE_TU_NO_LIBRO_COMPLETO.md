@@ -20,13 +20,13 @@ Così prendi la parola in riunione, sbatti una cartellina sul tavolo o ti chiudi
 
 Questo libro nasce per smontare l'idea che le emozioni siano «scorie» o difetti da correggere con la forza di volontà. Trattare un'emozione come un disturbo da spegnere è come pretendere che un centro a cinque assi fresi il titanio senza scaldarsi. Se ignori il calore, bruci il tagliente e mandi il pezzo a scarto.
 
-Nel concreto, le emozioni sono segnali utili, da verificare prima di fidarsene. Quando una reazione esplode in azienda, non hai davanti una malattia. Pensa alla rabbia di un capofficina, alla paura per la cassa che brucia o al cinismo di un operaio alla quarta convention aziendale. Hai davanti il sintomo di una frattura organizzativa: ruoli confusi, una promessa tradita, un vuoto di guida che nessuno nomina.
+Nel concreto, le emozioni sono segnali utili, da verificare prima di fidarsene. Quando una reazione esplode in azienda, non hai davanti una malattia. Pensa alla rabbia di un capofficina, alla paura per la cassa che brucia o al cinismo di un operaio alla quarta convention aziendale. Dietro quella reazione può esserci una frattura organizzativa: ruoli confusi, una promessa tradita, un vuoto di guida che nessuno nomina.
 
 Il libro ti dà il modo di fermarti prima di dire la frase che non puoi più ritirare. Tre mosse pratiche: guardare la scena come una telecamera, isolare la mappa minima della reazione, passare dal giudizio alle domande. Prima con te stesso, poi con l'altro, infine nella stanza. Ogni capitolo le applica a una scena diversa del lavoro.
 
 ### 2. Oltre le emozioni isolate: fratture organizzative e persone intere
 
-Se l'emozione è un sintomo, di che cosa parla davvero? Quasi tutti i manuali sulle emozioni in azienda scelgono la via più comoda. Mettono in fila un elenco astratto, un capitolo per ciascuna (La Paura, La Rabbia, L'Invidia), e chiudono con la ricetta pronta: «Come gestire la rabbia in cinque passi».
+Quando un'emozione emerge sul lavoro, che cosa vale la pena verificare? Quasi tutti i manuali sulle emozioni in azienda scelgono la via più comoda. Mettono in fila un elenco astratto, un capitolo per ciascuna (La Paura, La Rabbia, L'Invidia), e chiudono con la ricetta pronta: «Come gestire la rabbia in cinque passi».
 
 Non solo serve a poco. Può fare danni. Nella vita reale di un'impresa non esiste «la rabbia» in provetta, staccata dal lavoro. Esiste la rabbia di Silvano, capofficina della O.M.P. Precision. Vede saltare i turni delle macchine già sature fino a Natale, perché il direttore commerciale ha promesso una consegna impossibile senza dirgli nulla. Guardala da vicino: in quel momento non c'è un'emozione astratta. C'è un confine rotto tra vendita e officina. C'è la paura di perdere faccia davanti agli operai e il peso di sentirsi trattato come un ingranaggio muto.
 
@@ -620,7 +620,9 @@ La prima: quanto è piacevole quello che sento adesso? La seconda: quanto mi ser
 
 In psicologia la prima riguarda la valenza edonica di uno stato emotivo, cioè come ti fa stare. La seconda riguarda la sua utilità rispetto a uno scopo. Sono due assi indipendenti, e la risposta alla prima non contiene la seconda.
 
-Il sollievo di Sara era reale. Il nodo allo stomaco era sceso davvero: il corpo registrava con esattezza che il disagio immediato nella stanza era appena finito. L'errore stava nel passo successivo, leggere quel segnale di tregua come la prova di aver risolto il problema operativo: *ho sistemato*.
+Il sollievo di Sara era reale. Il nodo allo stomaco era sceso davvero: il corpo registrava con esattezza che il disagio immediato nella stanza era appena finito.
+
+L'errore stava nel passo successivo, leggere quel segnale di tregua come la prova di aver risolto il problema operativo: *ho sistemato*.
 
 Chiamiamo **fittizio** quel sollievo per una ragione precisa: la sensazione nella pancia è vera, mentre la soluzione che sembra annunciare è finta.
 
@@ -1335,17 +1337,17 @@ Silvano prese la penna e girò la scheda dei tempi ciclo sul retro, dove aveva s
 
 «E allora?»
 
-«Manca una riga. L'utensile. Sul grado 5 le placchette e le frese le consumo pezzo per pezzo: cinquemilaseicento euro sull'ordine, li ho stimati sul consumo di novembre. Nel tuo foglio sono finiti nelle spese generali. Non sono spese generali: sono materia che brucio per fare i tuoi pezzi.»
+«Mancano due righe. Sei ore per il primo piazzamento e la taratura, a ottantaquattro euro l'ora: cinquecentoquattro euro. Poi c'è l'utensile. Sul grado 5 le placchette e le frese le consumo pezzo per pezzo: cinquemilaseicento euro sull'ordine, li ho stimati sul consumo di novembre. Nel tuo foglio sono finiti nelle spese generali. Non sono spese generali: sono materia che brucio per fare i tuoi pezzi.»
 
 Fabio prese la penna e fece la sottrazione sull'angolo del taccuino. Rimase con la punta appoggiata sulla carta.
 
-«Quarantasettemilaseicento,» disse. «Trentaquattro per cento.»
+«Quarantasettemilanovantasei,» disse. «Trentatré virgola sessantaquattro per cento.»
 
-«Trentaquattro,» confermò Silvano. «E se perdiamo il prezzo pieno scendiamo appena sotto il trentadue.»
+«Trentaquattro, arrotondato,» confermò Silvano. «E se perdiamo il prezzo pieno con lo sconto intero scendiamo sotto il trentadue.»
 
 Sara scrisse la cifra sotto l'intestazione COSA, poi alzò la testa.
 
-«La direzione ci ha già dato una soglia del trentacinque per cento sui nuovi ordini speciali: i numeri aggiornati li portiamo oggi all'amministratore, decide lui se firmare al trentaquattro o rinegoziare il prezzo. Io porto la proposta di procedura: nessuna offerta con penali esce senza la firma di fattibilità dell'officina.»
+«La direzione ci ha già dato una soglia del trentacinque per cento sui nuovi ordini speciali: i numeri aggiornati li portiamo oggi all'amministratore, deve autorizzare la proposta di addendum e dirci fin dove possiamo scendere sul prezzo. Io porto la proposta di procedura: nessuna offerta con penali esce senza la firma di fattibilità dell'officina.»
 
 Fabio guardò l'orologio e si alzò. «Sono le due, a Stoccarda rientrano dalla pausa adesso. Esco e chiamo.»
 
@@ -1365,9 +1367,9 @@ Sara scrisse. Chi, cosa, entro quando, chi lo sa.
 
 Quando ebbero finito, sul foglio di carta da pacchi c'erano quattro righe e quattro punti ancora scoperti.
 
-**Quello che si poteva decidere subito.** Fabio manda la proposta di addendum al cliente entro mercoledì 3 per la risposta di venerdì 5, con dentro la clausola che il rischio sulla prima tranche è dichiarato. Silvano mette in macchina i quaranta pezzi sull'isola 4 — l'unica con la testa sana — azzerando quasi del tutto la riserva guasti di reparto e spostando di un giorno la coda dei supporti Apex per i piazzamenti, e prenota la sostituzione del cuscinetto dell'isola 3 per la fermata del 19 dicembre. Sara porta in approvazione all'amministratore i numeri aggiornati del margine e la procedura di fattibilità firmata dal capofficina prima di qualsiasi offerta con penali. Giovedì 4, alle sette, incontro con la RSU: presente Silvano, presente Fabio.
+**Quello che si poteva decidere subito.** Fabio prepara la proposta di addendum e, con il via libera dell'amministratore, la manda al cliente entro mercoledì 3 per la risposta di venerdì 5, con dentro la clausola che il rischio sulla prima tranche è dichiarato. Silvano mette in macchina i quaranta pezzi sull'isola 4 — l'unica con la testa sana — azzerando quasi del tutto la riserva guasti di reparto e spostando di un giorno la coda dei supporti Apex per i piazzamenti, e prenota la sostituzione del cuscinetto dell'isola 3 per la fermata del 19 dicembre. Sara porta in approvazione all'amministratore i numeri aggiornati del margine e la procedura di fattibilità firmata dal capofficina prima di qualsiasi offerta con penali. Giovedì 4, alle sette, incontro con la RSU: presente Silvano, presente Fabio.
 
-**Quello che restava scoperto.** L'amministratore non aveva ancora visto né i numeri al trentaquattro per cento né la regola di fattibilità. L'ufficio legale di Stoccarda poteva respingere l'addendum o pretendere uno sconto che portava la commessa sotto il trentadue per cento, e nessuno in quella stanza sapeva se l'ordine sarebbe partito davvero. E la frase sui turni e sul capofficina troppo stanco, quella Fabio non l'aveva ritirata: aveva detto che l'aveva detta perché Silvano gli aveva dato del criminale davanti a tutto il reparto, che è una spiegazione e non è una scusa.
+**Quello che restava scoperto.** L'amministratore non aveva ancora visto né i numeri al trentaquattro per cento né la regola di fattibilità. L'ufficio legale di Stoccarda poteva respingere l'addendum o pretendere uno sconto che portava la commessa sotto il trentadue per cento, e nessuno in quella stanza sapeva a quali condizioni avrebbero dovuto eseguire l'ordine già preso. E la frase sui turni e sul capofficina troppo stanco, quella Fabio non l'aveva ritirata: aveva detto che l'aveva detta perché Silvano gli aveva dato del criminale davanti a tutto il reparto, che è una spiegazione e non è una scusa.
 
 Silvano non gliela chiese. Uscì dalla sala con le sue copie sotto il braccio e le spalle che tiravano ancora.
 
@@ -1393,7 +1395,7 @@ Prendi un foglio e dividilo in quattro righe prima di aprire la porta:
 
 3. **Costo della mia reazione.** Scrivi in una riga che cosa rischi di rompere tu se alzi i toni o sbatti i fogli (ore perse, testimoni, procedimento disciplinare, perdita di credibilità). Quel conto lo paghi tu, non chi hai davanti.
 
-4. **Domanda di apertura.** Prepara una sola domanda che sposti subito la conversazione sulla riga 2: *«Quale quota serve davvero subito, e su quali vincoli possiamo trattare?»*
+4. **Domanda di apertura.** Prepara una sola domanda che sposti subito la conversazione sulla riga 2: *«Quale quota serve davvero subito, e che cosa possiamo spostare tra lotti e date?»*
 
 In riunione metti sul tavolo la riga 1 come dato fisso e apri la riga 2 come terreno di scambio. Valuta il risultato da ciò che hai reso verificabile, anche se poi la trattativa non si chiude come volevi.
 
@@ -1538,7 +1540,7 @@ Il salto decisivo, però, in una prima delega avviene prima ancora che arrivi l'
 
 Nel 1989 gli economisti Colin Camerer, George Loewenstein e Martin Weber hanno descritto, in una serie di esperimenti, un fenomeno noto come *maledizione della conoscenza* (*curse of knowledge*). Una volta che possiedi un'informazione, fai fatica a simulare il punto di vista di chi non ce l'ha: non riesci più a ricordare com'era non saperla. Così, quando un collaboratore nuovo sbaglia un parametro che per te è ovvio, il primo pensiero non è «non gliel'ho detto», ma «non ha testa» o «è troppo accademico».
 
-C'è poi quello che il chimico e filosofo Michael Polanyi ha chiamato *conoscenza tacita*: sappiamo più di quanto riusciamo a dire. In quindici anni di azienda, una parte dei vincoli operativi si deposita nell'abitudine. L'occhio che in pochi secondi ti dice che un saldo è troppo bello per essere vero, i giorni reali di incasso di un cliente tedesco quando slitta un collaudo, il peso di una commessa sulla cassa: non stanno su nessun foglio e vivono solo nella tua testa. Altre cose, invece, un foglio ce l'hanno, ma è rimasto nel cassetto.
+C'è poi quello che il chimico e filosofo Michael Polanyi ha chiamato *conoscenza tacita*: sappiamo più di quanto riusciamo a dire. A Luca erano bastati pochi secondi per fermarsi davanti a quel saldo troppo bello. Come aveva fatto a riconoscerlo prima ancora di aprire la cella F148? Quell'occhio si era formato in quindici anni di prospetti letti e di incassi attesi. Per controllare il tasso e i giorni effettivi d'incasso, invece, c'erano il foglio condizioni e il partitario clienti.
 
 Per Luca il cinque virgola ottantacinque e i centoquindici giorni erano ovvi come l'acqua che bagna. Per Enrico, assunto da tre mesi, semplicemente non esistevano. Delegare significa trasferire un risultato insieme ai vincoli che lo rendono possibile. E i vincoli, in un'impresa, stanno in un foglio condizioni della banca, in un contratto di fornitura, in un partitario clienti. Se quei documenti restano nel tuo cassetto, chi riceve il compito non può indovinarli: usa i numeri che trova nella cartella condivisa. Enrico aveva fatto l'unica cosa sensata con i dati a cui aveva accesso.
 
@@ -1858,7 +1860,9 @@ Valerio prese la penna e controllò i conti sul bordo del taccuino. «Quarantase
 
 Sul tavolo fissarono quattro punti operativi e lasciarono chiari quelli ancora aperti.
 
-**Quello che partiva subito.** Stop agli ordini ulteriori alla Sebina e trattativa per il reso o il cambio delle partite inadatte. Entro venerdì pomeriggio, verifica congiunta nelle campate 4 e 5, con Valerio, Claudio e Silvano insieme. Da una parte i fasci recuperabili con una sgrossatura; dall'altra quelli da rendere. Richiesta di conferma scritta e di un lotto prova alle Trafilerie Venete. Infine la scheda unica di costo sul gestionale di rete, obbligatoria prima di chiudere qualsiasi nuovo fornitore. Valerio ritirò la mail ai suoi buyer: le tabelle degli acquisti sarebbero passate da quella scheda, senza presentazioni separate in comitato.
+**Quello che partiva subito.** Stop agli ordini ulteriori alla Sebina e trattativa per il reso o il cambio delle partite inadatte. Entro venerdì pomeriggio, verifica congiunta nelle campate 4 e 5, con Valerio, Claudio e Silvano insieme. Da una parte i fasci recuperabili con una sgrossatura; dall'altra quelli da rendere.
+
+Richiesta di conferma scritta e di un lotto prova alle Trafilerie Venete. Infine la scheda unica di costo sul gestionale di rete, obbligatoria prima di chiudere qualsiasi nuovo fornitore. Valerio ritirò la mail ai suoi buyer: le tabelle degli acquisti sarebbero passate da quella scheda, senza presentazioni separate in comitato.
 
 **Quello che restava scoperto.** La chiusura anticipata con la Sebina poteva aprire un contenzioso sulle forniture già in corso. Gli ottantaquattro bancali, poi, sarebbero rimasti in corsia finché il fornitore non avesse accettato il reso, e nessuno aveva ancora deciso se la sgrossatura dei fasci recuperabili l'avrebbe pagata O.M.P. o LogiDistretto. Il prezzo delle Trafilerie Venete era ancora una simulazione da confermare in trattativa. E la revisione dei premi di risultato restava sulla scrivania degli amministratori, senza garanzia di approvazione prima della primavera.
 
@@ -1957,7 +1961,9 @@ Sabato pomeriggio, ore 15:20.
 
 Sull'argine sterrato del canale l'aria era umida e ferma. L'acqua scura scorreva pesante verso le griglie della centrale, e i platani spogli sparivano a metà tronco nella nebbia.
 
-Marta sedeva sulla panchina di pietra dentro il giaccone impermeabile, il cappuccio tirato su e le mani affondate nelle tasche. Accanto a lei sedeva suo padre Gianni, settantaquattro anni, cappotto vecchio chiuso fino al collo, berretto di lana scura. Trentasette anni di tornio parallelo prima della pensione. Le nocche gonfie d'artrite, e un filo di tosse secca che tornava a intervalli regolari.
+Marta sedeva sulla panchina di pietra dentro il giaccone impermeabile, il cappuccio tirato su e le mani affondate nelle tasche. Accanto a lei sedeva suo padre Gianni, settantaquattro anni, cappotto vecchio chiuso fino al collo, berretto di lana scura. Trentasette anni di tornio parallelo prima della pensione.
+
+Le nocche gonfie d'artrite, e un filo di tosse secca che tornava a intervalli regolari.
 
 Marta aveva gli occhi rossi e parlava guardando l'acqua.
 
@@ -1999,7 +2005,7 @@ Qui sta il bivio decisivo. Quel peso freddo nello sterno di Marta non stava ment
 
 Se nessuno guarda in faccia il contratto psicologico tradito, in officina nasce il guasto più costoso e più difficile da misurare: il **disimpegno silenzioso**. La persona resta formalmente al suo posto, ma ritira la propria intelligenza dal reparto. Smette di sentire la vibrazione che precede la rottura di una fresa, smette di correggere i ragazzi, smette di avvertire il nuovo arrivato prima che inciampi.
 
-È una rivincita che si ritorce prima di tutto su chi la pratica. Ti fa restare ogni giorno dentro un posto che disprezzi. E logora l'unica cosa che l'azienda non può comprare né toglierti: la padronanza del tuo lavoro.
+Questo ritiro può ritorcersi anche contro chi lo pratica. Ti fa restare ogni giorno dentro un posto che disprezzi. E logora l'unica cosa che l'azienda non può comprare né toglierti: la padronanza del tuo lavoro.
 
 ## La mappa minima
 
@@ -2089,7 +2095,7 @@ Non era tornata la fiducia di prima, e forse non sarebbe tornata mai più nella 
 
 Una promessa non mantenuta brucia: una promozione sfumata, un incarico dato a un esterno, un sacrificio non riconosciuto. Se senti salire la spinta a chiuderti nel silenzio o a «tirare i remi in barca», fermati. Prendi un foglio prima di decidere qualsiasi mossa. Quattro righe per passare dal credito morale al negoziato concreto.
 
-1. **La promessa taciuta che si è rotta.** Scrivi con onestà che cosa ti aspettavi in cambio della tua fedeltà o delle tue ore extra, e controlla se esiste un documento firmato che lo preveda. Se esiste solo a voce, chiamalo per nome: era un'aspettativa, non un contratto.
+1. **La promessa e ciò che ti aspettavi.** Che cosa ti era stato detto, da chi e con quali parole? Che cosa avevi dedotto tu? Se esiste un documento, rileggi il passaggio che riguarda il tuo ruolo.
 
 2. **Il valore che oggi reggi da solo.** Elenca due o tre attività critiche che l'azienda dà per scontate e che oggi stanno in piedi grazie alla tua esperienza (controlli, clienti difficili, guasti risolti fuori turno, formazione informale).
 
@@ -2201,7 +2207,7 @@ Nel 1946 lo psicologo belga Albert Michotte mostrò un fatto sorprendente sulla 
 
 Andrea non ha letto «ufficio vuoto + emicrania + allegati da caricare». Ha visto un tradimento deliberato.
 
-A rendere quella lettura ancora più rigida può intervenire una tendenza che abbiamo visto con Luca ed Enrico nel Capitolo 5, e che tra soci alla pari pesa di più: l'**asimmetria tra attore e osservatore**. Quando giudichi una tua mancanza o una tua durezza, hai davanti tutto il contesto interno — il sonno perso, la pressione delle banche, il peso della scadenza — e tendi a spiegarla con la situazione. Quando giudichi il tuo socio, vedi solo la sedia vuota e il biglietto: non hai accesso alla sua stanchezza, e così tendi a spiegare la sua assenza con il suo carattere (*disimpegnato, parassita, sleale*).
+A rendere quella lettura ancora più rigida può intervenire la stessa **asimmetria tra attore e osservatore** che abbiamo visto con Luca ed Enrico nel Capitolo 5. Della propria serata Andrea conosceva ogni ora passata sul portale. Di quella di Luca aveva visto la sedia vuota e letto il biglietto. Quanto fosse costato a Luca arrivare fino alle cinque, Andrea non glielo aveva chiesto.
 
 Qui entra il passaggio decisivo del modello di Richard Lazarus sulla responsabilità: **la differenza tra un limite e una colpa volontaria**. Lo stesso identico fatto — un bando da chiudere da soli a mezzanotte — produce due emozioni opposte a seconda della causa che gli attribuisci. Se lo leggi come scelta volontaria di un socio che si approfitta di te (*blame*), sale la rabbia punitiva e parte l'impulso di colpirlo. Se scopri che dietro c'era un cedimento fisico fuori dal suo controllo, la rabbia crolla e lascia posto a tutt'altro: allarme, senso di colpa, bisogno di capire.
 
@@ -2267,7 +2273,9 @@ Nella stanza scese un silenzio pesante. L'immagine di Luca aggrappato al lavandi
 
 Restarono seduti quasi un'ora, mentre fuori il piazzale si riempiva di macchine. Non ne uscì un abbraccio né una pace fatta: ne uscirono quattro misure concrete e due nodi lasciati aperti con chiarezza.
 
-**Quello che partiva subito.** Alle nove, mail congiunta a Zantedeschi e al revisore per ritirare la richiesta di convocazione del consiglio come disguido rientrato tra i soci. Luca si prendeva due giorni per gli accertamenti medici, mentre Enrico e lo studio esterno coprivano l'ordinario amministrativo. Istituzione di un'ora fissa ogni venerdì alle 16:30, a porte chiuse e senza schermi, per verificare carichi operativi e tenuta personale di entrambi. Regola secca e reciproca: nessuna comunicazione formale con terzi in copia su attriti interni senza un incontro a due prima.
+**Quello che partiva subito.** Alle nove, mail congiunta a Zantedeschi e al revisore per ritirare la richiesta di convocazione del consiglio come disguido rientrato tra i soci. Luca si prendeva due giorni per gli accertamenti medici, mentre Enrico e lo studio esterno coprivano l'ordinario amministrativo. Istituzione di un'ora fissa ogni venerdì alle 16:30, a porte chiuse e senza schermi, per verificare carichi operativi e tenuta personale di entrambi.
+
+Regola secca e reciproca: nessuna comunicazione formale con terzi in copia su attriti interni senza un incontro a due prima.
 
 **Quello che restava scoperto.** La fiducia tra i due soci restava incrinata, e nessuno dei due fece finta del contrario. Luca chiese di rivedere entro trenta giorni i patti parasociali con i rispettivi legali, introducendo un diritto di veto operativo sui nuovi carichi oltre la capacità della struttura e una clausola chiara di valutazione per uscire da un eventuale stallo al cinquanta per cento. Lo disse senza alzare la voce: «Proviamo fino all'estate. Se a luglio siamo tornati al ritmo di prima, ci sediamo a parlare di come separarci senza distruggere l'azienda.»
 
@@ -2377,7 +2385,7 @@ Sara si fermò a due passi, stringendo il cappotto. «Nessuna lettera, Dario. Vo
 
 Dario fece una mezza risata dal naso. «Smontare cosa? Le slide col nome dell'uccello che risorge? O la borraccia da quattro euro?»
 
-«Non era solo una borraccia,» rispose Sara, e la stanchezza le incrinò la voce. «Sono quattro mesi che qui dentro si combatte per tenere in piedi le consegne e gli stipendi. Marta a gennaio ha firmato per seguire i ragazzi sulla metrologia; Silvano è al suo ultimo mese prima della pensione e sta reggendo il titanio; Moretti sta rimettendo in fila gli audit tedeschi. C'era bisogno di ripartire, e tu con una battuta hai rimesso tutto il reparto contro.»
+«Non era solo una borraccia,» rispose Sara, e la stanchezza le incrinò la voce. «Sono quattro mesi che qui dentro si combatte per tenere in piedi le consegne e gli stipendi. Marta a gennaio ha firmato l'istruzione sul fermo macchina; Silvano è al suo ultimo mese prima della pensione e sta reggendo il titanio; Moretti sta rimettendo in fila gli audit tedeschi. C'era bisogno di ripartire, e tu con una battuta hai rimesso tutto il reparto contro.»
 
 Dario aspirò l'ultima boccata, spense il mozzicone sul bordo del fusto e lo infilò nel posacenere di latta appeso al pilastro. Poi fece un passo verso di lei. Il tono ironico sparì del tutto.
 
@@ -2553,11 +2561,13 @@ All'inizio avevamo messo a confronto due idee di impresa. Il **Modello A** tratt
 
 Dopo nove capitoli, il filo che li tiene insieme sta in tre punti semplici.
 
-1. **Il tuo corpo ha ragione su come stai.** La mandibola serrata di Andrea, il nodo allo stomaco di Sara, la fitta acida di Marco, il calore dietro la nuca di Silvano, il peso freddo nello sterno di Marta: nessuno di questi segnali è inventato. Registrano un carico, un conflitto di valori, una scadenza o una frattura reale. Ignorarli non li fa sparire; li sposta sul turno dopo.
+1. **Il tuo corpo ha ragione su come stai.** La mandibola serrata di Andrea, il nodo allo stomaco di Sara, la fitta acida di Marco, il calore dietro la nuca di Silvano, il peso freddo nello sterno di Marta: nessuno di questi segnali è inventato. Ti dicono che qualcosa ti pesa. Per capire se c'entrano il carico di lavoro, una scadenza o una promessa mancata, devi tornare ai fatti. Ignorarli non li fa sparire; li sposta sul turno dopo.
 
 2. **La storia che costruisci sopra quel segnale va verificata.** La tensione fisica ti avvisa che qualcosa conta, ma non dimostra che il tuo socio voglia screditarti, che la banca abbia già detto di no, che un collega ti stia sabotando o che la tua ansia sia un buon motivo per riprenderti tutto il lavoro. «Tu no» significa questo: il segnale è reale, la sentenza che ne ricavi a caldo spesso non è ancora accertata.
 
-3. **Il margine sta nello spazio tra il segnale e la mossa.** Guidare un'impresa o un reparto non significa restare freddi davanti a una crisi. Significa fermarsi abbastanza a lungo da accendere la telecamera sui fatti, cercare che cosa manca dallo schermo e portare sul tavolo una domanda di processo al posto di una condanna.
+3. **Il margine sta nello spazio tra il segnale e la mossa.** Guidare un'impresa o un reparto non significa restare freddi davanti a una crisi.
+
+Significa fermarsi abbastanza a lungo da accendere la telecamera sui fatti, cercare che cosa manca dallo schermo e portare sul tavolo una domanda di processo al posto di una condanna.
 
 Gli strumenti che seguono raccolgono quel margine in forma rapida, da tenere sulla scrivania o in tasca quando la stanza si scalda.
 
@@ -2609,7 +2619,7 @@ Fermarsi in tempo non serve a farsi schiacciare, né a inseguire un accordo con 
 
 ## Le nove schede tascabili
 
-Ogni scheda riassume una delle nove fratture viste nel libro su tre livelli: **Io** (il segnale nel corpo), **L'altro** (il punto cieco relazionale) e **Il processo** (la mossa concreta sul tavolo). Chiude ogni scheda la coppia di frasi del capitolo: la frase, o il pensiero, che ha chiuso la stanza e quella che l'ha riaperta.
+Ogni scheda riassume una delle nove fratture viste nel libro su tre livelli: **Io** (il segnale nel corpo), **L'altro** (il punto cieco relazionale) e **Il processo** (la mossa concreta sul tavolo). Ogni scheda si chiude con due esempi: la reazione d'istinto e una frase che puoi usare per riaprire il confronto.
 
 ### Scheda 1 — Il controllo vissuto come sfiducia
 *Riferimento: Capitolo 1 — Andrea e Luca, Omnia Servizi Direzionali*
@@ -2643,7 +2653,7 @@ Ogni scheda riassume una delle nove fratture viste nel libro su tre livelli: **I
 *Riferimento: Capitolo 4 — Silvano e Fabio, O.M.P. Precision*
 
 * **Quando scatta:** le vendite portano un ordine con tempi e penali incompatibili con la capacità delle macchine, e in officina esplode la voglia di punire il colpevole.
-* **Io:** il calore della rabbia segnala che è stato toccato un limite reale del lavoro; colpire la persona invece del vincolo fa pagare il conto (fermi, testimoni, torto spostato) al tuo stesso reparto.
+* **Io:** quando senti salire la rabbia, chiediti quale limite temi sia stato superato. Con quale dato puoi verificarlo?
 * **L'altro:** dietro una firma azzardata possono esserci mesi di portafoglio vuoto, pressione sui volumi e paura di perdere il cliente, non per forza un piano contro di te.
 * **Il processo:** usa la scheda **Limite vs Posizione**. Metti sul tavolo i limiti fisici e legali come dati fissi (ore macchina, velocità di taglio, riposo settimanale) e tratta sulle posizioni (pre-serie, lotti parziali, date, penali).
 * **D'istinto → In processo:** «Hai promesso l'impossibile per il tuo premio: prendi le carte e sparisci.» → «Quanti pezzi ti servono davvero subito, e con quali ore li facciamo?»
@@ -2653,7 +2663,7 @@ Ogni scheda riassume una delle nove fratture viste nel libro su tre livelli: **I
 
 * **Quando scatta:** un collaboratore consegna un lavoro con parametri sbagliati sotto scadenza, e senti la spinta a strappargli tutto di mano e rifarlo di notte.
 * **Io:** riprenderti il file calma subito l'ansia da controllo, ma trasforma un errore correggibile in una dipendenza permanente da una sola persona.
-* **L'altro:** chi riceve un compito non può indovinare vincoli, tassi o prassi che vivono solo nella tua testa dopo anni di mestiere.
+* **L'altro:** quale documento devo passargli e quale valutazione dobbiamo provare a fare insieme?
 * **Il processo:** compila la **scheda dei vincoli** prima di delegare (risultato, vincoli con la loro fonte, che cosa decide da solo, controllo a metà, due domande prima di riprenderti il lavoro). Se l'errore nasce da un vincolo mai dato per iscritto, correggi insieme e restituisci la firma.
 * **D'istinto → In processo:** «Faccio prima a farlo io.» → «Il tasso è scritto qui, su questa riga. Cambialo tu e dimmi che cosa ti serve per non sbagliarlo la prossima volta.»
 
@@ -2672,7 +2682,7 @@ Ogni scheda riassume una delle nove fratture viste nel libro su tre livelli: **I
 * **Quando scatta:** anni di dedizione e promesse verbali vengono smentiti da un organigramma nuovo, e sale la tentazione di chiudersi nel silenzio o nel disimpegno.
 * **Io:** l'esclusione può pesare nel corpo come una ferita reale; il ritiro silenzioso però logora il tuo mestiere prima ancora di colpire l'azienda.
 * **L'altro:** un nuovo responsabile arrivato da fuori può avere competenze complementari alle tue e bisogno del tuo presidio tecnico per non fare danni.
-* **Il processo:** usa la **mappa del patto esplicito**. Separa le aspettative verbali dal valore concreto che reggi ogni giorno e porta al tavolo richieste verificabili (autorità di firma, inquadramento, tempo protetto) con una scadenza di risposta.
+* **Il processo:** usa la **mappa del patto esplicito**. Distingui le parole che ti erano state dette da ciò che ne avevi dedotto. Descrivi il valore concreto che reggi ogni giorno e porta al tavolo richieste verificabili (autorità di firma, inquadramento, tempo protetto) con una scadenza di risposta.
 * **D'istinto → In processo:** «Ventidue anni buttati: me ne vado senza dire niente e vediamo come fanno senza di me.» → «Lasciamo fuori le promozioni morali. Qui sul tavolo c'è un punto tecnico preciso: chi ha l'autorità scritta di fermare le macchine quando le quote scappano, e con quale inquadramento?»
 
 ### Scheda 8 — Il gelo tra soci alla pari
