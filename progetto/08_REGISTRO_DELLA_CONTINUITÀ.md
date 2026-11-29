@@ -1559,4 +1559,4 @@ Sostituiscono, dove in contrasto, le voci precedenti.
 
 **Capitolo 9:** Marta a gennaio ha firmato l'istruzione sul fermo macchina. Chiusa la domanda aperta sulla firma di gennaio.
 
-**Ancora aperto:** l'esito della verifica Fasoli.
+**Fasoli (chiuso):** nel cap. 8 Elena ricorda che la relazione esterna è arrivata lunedì 10 novembre, in tempo, e ha dato ragione a metà: sui costi di avviamento Andrea, sui tempi d'incasso di Fasoli Luca. Non è detto con quali correzioni si sia firmato martedì.
