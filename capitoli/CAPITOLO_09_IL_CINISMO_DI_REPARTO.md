@@ -16,15 +16,15 @@ A sinistra della pedana uno schermo mandava in loop un video girato da un'agenzi
 
 Costo del lancio fatturato due settimane prima: quindicimila euro. Altri diciottomila erano già a budget per i laboratori motivazionali del resto dell'anno.
 
-Sulla pedana l'amministratore delegato parlava da quaranta minuti con un microfono ad archetto, senza cravatta. Ai lati stavano Gianluca Moretti con il suo blocco nero e Fabio Bressan con il tablet.
+Sulla pedana Giorgio Ferrari, l'amministratore delegato, parlava da quaranta minuti con un microfono ad archetto, senza cravatta. Ai lati stavano Gianluca Moretti con il suo blocco nero e Fabio Bressan con il tablet.
 
-«Il buco lasciato da Apex è dietro di noi,» disse l'amministratore, aprendo le braccia verso la prima fila. «Grazie alla tenuta della rete e ai nuovi contratti con Rheinau Automation e Halden Hydraulik, la nostra manifattura è tornata competitiva. Ma adesso la sfida è culturale. Con il Progetto Fenice non vi chiediamo solo di rispettare i tempi ciclo. Vogliamo che ciascuno di voi diventi imprenditore del proprio banco di lavoro. Siamo un'unica squadra, una famiglia industriale. Prima del rinfresco nel piazzale voglio dare la parola a voi: quali sono le vostre idee per far crescere questa nuova O.M.P.?»
+«Il buco lasciato da Apex è dietro di noi,» disse Ferrari, aprendo le braccia verso la prima fila. «Grazie alla tenuta della rete e ai nuovi contratti con Rheinau Automation e Halden Hydraulik, la nostra manifattura è tornata competitiva. Ma adesso la sfida è culturale. Con il Progetto Fenice non vi chiediamo solo di rispettare i tempi ciclo. Vogliamo che ciascuno di voi diventi imprenditore del proprio banco di lavoro. Siamo un'unica squadra, una famiglia industriale. Prima del rinfresco nel piazzale voglio dare la parola a voi: quali sono le vostre idee per far crescere questa nuova O.M.P.?»
 
 Allargò le mani e aspettò.
 
 La sala rimase muta. Nessun applauso, nessun colpo di tosse. Ottanta persone sedute con le braccia incrociate, le borracce blu appoggiate sulle ginocchia o lasciate sotto le sedie. Passarono dieci secondi lunghi, rotti solo dal tonfo di un carrello nel piazzale.
 
-L'amministratore deglutì. «Nessuno? Silvano? Marta? Dai, la trasparenza si costruisce parlando.»
+Ferrari deglutì. «Nessuno? Silvano? Marta? Dai, la trasparenza si costruisce parlando.»
 
 Dalla quarta fila stridette una sedia sul pavimento.
 
@@ -44,7 +44,7 @@ Per un secondo nessuno fiatò.
 
 Poi dalla seconda fila partì una risata corta, secca. Subito dopo un primo colpo di mani lento, poi un altro, finché una sessantina di persone si misero a battere le mani a tempo, senza urlare, con facce chiuse. Un applauso freddo che smontò quindicimila euro di allestimento in venti secondi.
 
-Sul palco l'amministratore diventò rosso fino al collo. Abbassò il telecomando.
+Sul palco Ferrari diventò rosso fino al collo. Abbassò il telecomando.
 
 «Questa è demagogia da bar, Meneghelli! È il solito disfattismo di chi non ha visione e rema contro l'azienda! Se questo è il vostro senso di responsabilità, l'incontro finisce qui.»
 
@@ -94,7 +94,7 @@ Dario guardò la punta delle scarpe antinfortunistiche bagnate. Le spalle sceser
 
 «E cosa dovremmo fare, dottoressa? Fingere di crederci ancora e fare i bravi scolari?»
 
-«No,» rispose Sara. «Non dovete fingere niente. Venerdì pomeriggio alle due e un quarto porto te, Marta e Silvano nella sala del consiglio con l'amministratore e Moretti. Niente borracce, niente slide: solo i numeri reali delle consegne, gli aspiratori rotti e il calendario per sbloccare il premio. Però venerdì vieni a trattare su date e cifre, non a fare la battuta per la platea.»
+«No,» rispose Sara. «Non dovete fingere niente. Venerdì pomeriggio alle due e un quarto porto te, Marta e Silvano nella sala del consiglio con Ferrari e Moretti. Niente borracce, niente slide: solo i numeri reali delle consegne, gli aspiratori rotti e il calendario per sbloccare il premio. Però venerdì vieni a trattare su date e cifre, non a fare la battuta per la platea.»
 
 Dario la guardò in silenzio per qualche secondo, poi annuì una volta sola.
 
@@ -140,7 +140,7 @@ E contro il cinismo una cosa non funziona quasi mai: alzare il volume degli slog
 
 **Impulso:** ridicolizzare il vertice davanti a tutti (reparto); chiudere la sala accusando gli operai di remare contro (direzione).
 
-**Comportamento:** battuta pubblica di Dario sulla borraccia e sul caffè, applauso sarcastico di una sessantina di operai, uscita brusca dell'amministratore, nessuna adesione agli straordinari del sabato sulle rettifiche.
+**Comportamento:** battuta pubblica di Dario sulla borraccia e sul caffè, applauso sarcastico di una sessantina di operai, uscita brusca di Ferrari, nessuna adesione agli straordinari del sabato sulle rettifiche.
 
 **Conseguenza:** immediata, spaccatura aperta tra direzione e officina e consegna Halden di lunedì a rischio penale; di sistema, congelamento della collaborazione e disincanto contagioso verso gli operatori più giovani.
 
@@ -164,9 +164,9 @@ Venerdì 6 marzo, ore 14:15.
 
 Nella sala del consiglio il proiettore era spento. Sul tavolo c'erano solo quattro fascicoli con i riepiloghi di produzione e incassi del primo trimestre, sei bicchieri e due caraffe d'acqua.
 
-Da un lato sedevano l'amministratore delegato, Gianluca Moretti e Sara. Dall'altro Silvano — alle sue ultime tre settimane prima della pensione del primo aprile —, Marta e Dario, tutti in casacca da lavoro pulita.
+Da un lato sedevano Ferrari, Gianluca Moretti e Sara. Dall'altro Silvano — alle sue ultime tre settimane prima della pensione del primo aprile —, Marta e Dario, tutti in casacca da lavoro pulita.
 
-L'aria nella stanza era stretta. L'amministratore aveva la mascella rigida e non cercò scorciatoie.
+L'aria nella stanza era stretta. Ferrari aveva la mascella rigida e non cercò scorciatoie.
 
 «Iniziamo dai fatti,» disse, tenendo lo sguardo sui fogli prima di alzarlo su Dario. «Mercoledì ho fatto un errore di tempi e di forma: ho lanciato un piano di comunicazione da quindicimila euro mentre avevamo ancora il premio fermo e il distributore del caffè aumentato. Non l'ho fatto per prendervi in giro — dopo Apex volevo dare un segnale che l'azienda riparte — ma sul reparto è arrivato nel modo peggiore. Detto questo, oggi abbiamo le rettifiche scoperte per il sabato mattina e lunedì rischiamo la penale con Halden.»
 
@@ -174,23 +174,23 @@ Dario non sorrise. Teneva le mani grandi appoggiate sul tavolo. «Dottore, noi i
 
 Moretti spostò un foglio verso il centro del tavolo. «I quindicimila spesi per l'evento non tornano indietro. Però sul budget dell'agenzia per il 2026 c'erano altri diciottomila euro previsti per i laboratori del resto dell'anno. Io e Sara abbiamo proposto di tagliare tutto quel contratto e spostare quei diciottomila euro subito sul reparto.»
 
-«Entro il 31 marzo raccogliamo i preventivi con Silvano e Marta,» intervenne l'amministratore, voce secca. «Entro il 30 maggio si sistemano gli aspiratori dei fumi d'olio alle rettifiche e si montano due raffrescatori per l'estate. Da lunedì il caffè torna a quaranta centesimi: il rincaro del gestore lo assorbiamo noi.»
+«Entro il 31 marzo raccogliamo i preventivi con Silvano e Marta,» intervenne Ferrari, voce secca. «Entro il 30 maggio si sistemano gli aspiratori dei fumi d'olio alle rettifiche e si montano due raffrescatori per l'estate. Da lunedì il caffè torna a quaranta centesimi: il rincaro del gestore lo assorbiamo noi.»
 
 Silvano annotò le due date sul suo taccuino. Dario non abbassò la guardia. «E i duemilaseicento euro del premio?»
 
-L'amministratore si appoggiò allo schienale. «Qui non vi faccio promesse che poi non posso tenere. Prima che entrino gli incassi delle consegne di marzo e aprile di Rheinau e Halden, la cassa non regge un'uscita secca per centoventi persone. Quello che posso firmare oggi è un calendario vincolato ai numeri: prima metà, milletrecento euro, in busta paga a maggio alla certificazione delle consegne del primo trimestre; seconda metà a settembre. E siccome delle parole non vi fidate, il primo lunedì lavorativo di ogni mese, alle sette del mattino, io e Moretti veniamo davanti al terminale di reparto con Marta e i delegati a far vedere i dati veri di consegne, scarti e incassi. Senza agenzie e senza video.»
+Ferrari si appoggiò allo schienale. «Qui non vi faccio promesse che poi non posso tenere. Prima che entrino gli incassi delle consegne di marzo e aprile di Rheinau e Halden, la cassa non regge un'uscita secca per centoventi persone. Quello che posso firmare oggi è un calendario vincolato ai numeri: prima metà, milletrecento euro, in busta paga a maggio alla certificazione delle consegne del primo trimestre; seconda metà a settembre. E siccome delle parole non vi fidate, il primo lunedì lavorativo di ogni mese, alle sette del mattino, io e Moretti veniamo davanti al terminale di reparto con Marta e i delegati a far vedere i dati veri di consegne, scarti e incassi. Senza agenzie e senza video.»
 
 Nella stanza scese il silenzio per alcuni secondi. Dario sfogliò il riepilogo del primo trimestre portato da Moretti, leggendo le date di collaudo e gli importi uno per uno.
 
 «Se a maggio le consegne ci sono e i soldi in busta non ci sono,» disse Dario alzando gli occhi, «stavolta non facciamo battute in mensa: ci fermiamo e basta.»
 
-«Se le consegne ci sono e i soldi non ci sono, avete ragione voi,» rispose l'amministratore, asciutto.
+«Se le consegne ci sono e i soldi non ci sono, avete ragione voi,» rispose Ferrari, asciutto.
 
 Misero giù quattro punti su due fogli, senza frasi d'effetto.
 
 **Quello che partiva subito.** Disdetta della parte residua del contratto con l'agenzia e spostamento dei 18.000 euro su aspiratori e raffrescatori (preventivi entro il 31 marzo, fine lavori entro il 30 maggio). Ripristino del caffè a 40 centesimi da lunedì 9 marzo. Calendario scritto per il premio (1.300 euro in busta paga a maggio, alla certificazione delle consegne del primo trimestre; 1.300 a settembre). Incontro mensile di trenta minuti sui dati di produzione e incassi il primo lunedì lavorativo del mese alle sette, con Moretti, l'amministratore, Marta e i rappresentanti di reparto.
 
-**Quello che restava scoperto.** La fiducia non era tornata in meno di un'ora. L'amministratore portava ancora addosso il fastidio della scena di mercoledì, e Dario sapeva che metà dell'officina avrebbe aspettato maggio per credere a una sola riga di quel foglio.
+**Quello che restava scoperto.** La fiducia non era tornata in meno di un'ora. Ferrari portava ancora addosso il fastidio della scena di mercoledì, e Dario sapeva che metà dell'officina avrebbe aspettato maggio per credere a una sola riga di quel foglio.
 
 Alle 15:10 Dario e Silvano ridiscesero la scala verso il capannone. L'odore di emulsione tiepida e il battito delle quarantaquattro macchine li investirono appena aperta la porta tagliafuoco.
 

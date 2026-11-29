@@ -1412,7 +1412,7 @@ Nuovo canone per i capitoli 1-4. I capitoli 5-9 e l'epilogo si allineano quando 
 - **Marta Bellamoli:** in O.M.P. dal settembre 2004, quando i dipendenti erano una quarantina (corretto il 29 novembre 2026: prima «dieci», in conflitto con la storia di Dario nel cap. 9); ha due figli; armadietto 14. Ha i micrometri centesimali del padre (cassetta di faggio) e il taccuino nero delle derive termiche.
 - **Gianni:** padre di Marta, 74 anni, 37 di tornio parallelo, in pensione, artrite e tosse. Nel 1978 «un geometra della sede» era stato messo sopra di lui.
 - **Ing. Gianluca Moretti:** 36 anni, viene da un gruppo automotive, Lean Six Sigma; responsabile «Direzione Operations & Produzione» di O.M.P. dal 2026.
-- **Amministratore delegato di O.M.P.:** senza nome.
+- **Giorgio Ferrari:** amministratore delegato di O.M.P. (nome deciso dall'autore il 29 novembre 2026; nei capp. 2 e 4 compare solo come «l'amministratore»).
 - **Organigramma 2026:** Marta è «Coordinatore Turni & Manutenzione di Reparto», due livelli sotto Moretti.
 
 **Fatti del cap. 7 (scelte dell'autore):**
@@ -1457,7 +1457,7 @@ Nuovo canone per i capitoli 1-4. I capitoli 5-9 e l'epilogo si allineano quando 
 - **Davide:** passato a tempo indeterminato a gennaio 2026.
 - **Marta:** ha firmato a gennaio l'addendum sulla metrologia, quindi l'esito del 30 gennaio del cap. 7 è positivo.
 - **Silvano:** al 6 marzo è alle ultime tre settimane prima della pensione del 1° aprile.
-- **Amministratore delegato:** senza nome.
+- **Giorgio Ferrari:** amministratore delegato di O.M.P. (vedi cap. 7).
 
 **Fatti:**
 - **Progetto Fenice:** 15.000 euro di lancio; 18.000 euro di laboratori previsti nel 2026, spostati su aspiratori e raffrescatori (preventivi entro il 31 marzo, lavori entro il 30 maggio).

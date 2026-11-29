@@ -40,3 +40,16 @@ Il resto del distacco da 60 nei capitoli 6, 7 e 9 viene da due fonti che non con
 Per superare 60 bisognerebbe spezzare le battute o scrivere le cifre in numeri dentro i dialoghi: il numero salirebbe, la lettura no.
 
 L'unica leva rimasta con un guadagno reale è dare un nome all'amministratore delegato (13 occorrenze nel cap. 9, 6 nel cap. 7). È un fatto nuovo, quindi lo decide l'autore.
+
+## Aggiornamento: nome dell'amministratore delegato
+
+L'autore ha scelto **Giorgio Ferrari**.
+- **Cap. 7:** nome completo alla prima apparizione («L'amministratore delegato, Giorgio Ferrari»), poi «Ferrari» nella narrazione, nella mappa e nelle battute di Sara. Moretti, appena arrivato, continua a dire «l'amministratore».
+- **Cap. 9:** nome completo sulla pedana, poi «Ferrari». «L'amministratore» resta nella mappa minima e nell'elenco dell'accordo, dove serve il ruolo.
+
+| | Prima del nome | Dopo |
+|---|---|---|
+| Cap. 7 | 59,8 | **59,9** |
+| Cap. 9 | 59,9 | **60,1** |
+
+Nota: «Ferrari» somiglia a «Ferretti», l'analista della banca nel cap. 3. I due personaggi non si incrociano.

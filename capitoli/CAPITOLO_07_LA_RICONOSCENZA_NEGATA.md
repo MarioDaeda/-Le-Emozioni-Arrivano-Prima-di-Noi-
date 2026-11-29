@@ -22,7 +22,7 @@ Il nome di Marta compariva due livelli più sotto, in un riquadro grigio: *Coord
 
 In mezzo alla sala, Moretti — trentasei anni, giacca scura senza cravatta, orologio digitale al polso — parlava con un gruppo di progettisti. Parlava piano, senza strafare, usando il lessico dei grandi stabilimenti: flussi di valore, tempi di attraversamento, certificazioni di processo per i clienti tedeschi. Aveva scarpe pulite e mani che non portavano segni di trucioli, ma non aveva l'aria del venditore di fumo: sembrava uno abituato a rispondere a un consiglio di amministrazione.
 
-L'amministratore delegato si staccò dal gruppo dei soci con il calice in mano e attraversò la sala fino a Marta, sorridendo largo. Le posò la mano destra sulla spalla, premendo forte sopra la clavicola.
+L'amministratore delegato, Giorgio Ferrari, si staccò dal gruppo dei soci con il calice in mano e attraversò la sala fino a Marta, sorridendo largo. Le posò la mano destra sulla spalla, premendo forte sopra la clavicola.
 
 «Marta, sei qui in disparte e non bevi niente?» Abbassò la voce, confidenziale. «Volevo dirti due parole prima del brindisi. Lo vedi Moretti? Viene dall'automotive strutturato, ci serve per accreditare la fabbrica con i buyer tedeschi di Rheinau e Halden che vogliono i sistemi certificati prima di affidarci nuovi volumi. Ma la colonna portante qui dentro sei tu, lo sai. Proprio per questo non potevamo toglierti dalle macchine per metterti a fare budget e presentazioni: senza di te il reparto si ferma in sei ore. Gianluca gestirà i clienti e i numeri dall'alto, e tu continuerai a fare quello che sai fare meglio di chiunque altro, con i ragazzi e le frese. È una promozione morale per te, Marta. Sei il nostro punto fermo insostituibile.»
 
@@ -106,7 +106,7 @@ Se nessuno guarda in faccia il contratto psicologico tradito, in officina nasce 
 
 **Fatto → significato attribuito → emozione → impulso → comportamento → conseguenza**
 
-**Fatto:** venerdì 23 gennaio, ore 16:42. Proiezione dell'organigramma 2026: Gianluca Moretti nominato responsabile Operations, Marta indicata come coordinatore turni e manutenzione. L'amministratore le dice in disparte che non possono toglierla dalle macchine e parla di «promozione morale».
+**Fatto:** venerdì 23 gennaio, ore 16:42. Proiezione dell'organigramma 2026: Gianluca Moretti nominato responsabile Operations, Marta indicata come coordinatore turni e manutenzione. Ferrari le dice in disparte che non possono toglierla dalle macchine e parla di «promozione morale».
 
 **Significato attribuito:** ventidue anni di sacrifici non valgono niente. Mi hanno usata finché serviva e poi messa sotto un esterno. La mia dignità in questa fabbrica è finita.
 
@@ -166,7 +166,7 @@ Le scandì contando sulle dita, senza alzare il tono.
 
 Moretti annotò tre righe sul blocco e alzò la testa verso Sara. «Sul primo punto firmo oggi stesso: senza un presidio metrologico autonomo, gli audit tedeschi di primavera non li passiamo. Le ore di formazione e il budget di taratura li appoggio per iscritto, ma impegnano ore e spesa: decide l'amministratore, come sul livello e sulla retribuzione.»
 
-Sara appoggiò la penna sul fascicolo. «L'amministratore rientra in sede alle undici. Non vi prometto un sì al telefono e non faccio ultimatum che poi ci si rivoltano contro. Quello che possiamo chiudere stamattina, prima delle nove, è l'istruzione operativa firmata da Gianluca e da me che ti assegna formalmente l'autorità di fermo impianto sulle derive di qualità. Alle undici porto io e Gianluca all'amministratore la proposta scritta su livello, indennità, ore di formazione e budget di taratura, con una scadenza chiara: risposta scritta entro venerdì 30.»
+Sara appoggiò la penna sul fascicolo. «Ferrari rientra in sede alle undici. Non vi prometto un sì al telefono e non faccio ultimatum che poi ci si rivoltano contro. Quello che possiamo chiudere stamattina, prima delle nove, è l'istruzione operativa firmata da Gianluca e da me che ti assegna formalmente l'autorità di fermo impianto sulle derive di qualità. Alle undici porto io e Gianluca a Ferrari la proposta scritta su livello, indennità, ore di formazione e budget di taratura, con una scadenza chiara: risposta scritta entro venerdì 30.»
 
 Marta guardò prima Sara, poi Moretti.
 
@@ -176,7 +176,7 @@ Marta guardò prima Sara, poi Moretti.
 
 In dieci minuti stesero mezza pagina netta: perimetro di stop macchina sulle isole critiche, obbligo di registrazione immediata sul MES e riporto congiunto con la direzione Operations. Firmarono Moretti, Sara e Marta.
 
-Restavano scoperti i nodi veri. L'amministratore poteva tirare sul livello o offrire la metà dell'indennità richiesta. Il rapporto tra Marta e Moretti sul campo era tutto da collaudare, e nessuno dei due sapeva ancora come avrebbe reagito al primo scontro reale su una consegna urgente.
+Restavano scoperti i nodi veri. Ferrari poteva tirare sul livello o offrire la metà dell'indennità richiesta. Il rapporto tra Marta e Moretti sul campo era tutto da collaudare, e nessuno dei due sapeva ancora come avrebbe reagito al primo scontro reale su una consegna urgente.
 
 Quando uscirono dall'ufficio, alle 08:45, Moretti prese una casacca pulita dall'attaccapanni e scese dietro Marta lungo la scaletta di ferro verso il capannone.
 
