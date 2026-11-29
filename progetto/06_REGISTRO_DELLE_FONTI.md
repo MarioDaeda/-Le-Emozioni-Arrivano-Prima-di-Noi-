@@ -1477,6 +1477,70 @@ Fino alla consultazione delle opere pertinenti, questi riferimenti restano **pro
 
 ---
 
+# 23E. Fonti entrate con la riscrittura del capitolo 7 (29 novembre 2026)
+
+## ROU-001 — Denise M. Rousseau, contratto psicologico
+
+**Codice fonte:** `ROU-001`
+
+**Autore o autori:** Denise M. Rousseau
+
+**Anno:** 1989
+
+**Titolo:** *Psychological and implied contracts in organizations*
+
+**Tipo di fonte:** articolo teorico
+
+**Editore o rivista:** *Employee Responsibilities and Rights Journal*, 2, 121-139
+
+**DOI o identificativo:** 10.1007/BF01384942
+
+**Lingua:** inglese
+
+**Stato della verifica:** dati bibliografici verificati (29 novembre 2026); da consultare integralmente. Per un uso più ampio va valutata anche la monografia *Psychological Contracts in Organizations* (Sage, 1995).
+
+**Tema principale:** obbligazioni reciproche implicite tra persona e organizzazione; loro sviluppo e violazione.
+
+**Capitoli previsti:** 7 («Il patto che nessuno ha firmato», «Da ricordare»).
+
+**Affermazioni che può sostenere:** esistono promesse percepite, non scritte, di reciprocità tra dipendente e azienda; la loro violazione è vissuta come rottura di un patto e non solo come delusione.
+
+**Affermazioni che non deve sostenere:** stime su quanto il contratto psicologico «regga» le PMI; effetti misurati sul disimpegno non presenti nella fonte.
+
+**Note editoriali:** nome già presente in `riferimenti/CONTEXT.md` e nel dossier tematico; schedato il 29 novembre 2026.
+
+---
+
+## EIS-001 — Eisenberger, Lieberman e Williams, esclusione sociale e dolore
+
+**Codice fonte:** `EIS-001`
+
+**Autore o autori:** Naomi I. Eisenberger, Matthew D. Lieberman, Kipling D. Williams
+
+**Anno:** 2003
+
+**Titolo:** *Does rejection hurt? An fMRI study of social exclusion*
+
+**Tipo di fonte:** articolo sperimentale (fMRI, paradigma Cyberball)
+
+**Editore o rivista:** *Science*, 302, 290-292
+
+**Lingua:** inglese
+
+**Stato della verifica:** dati bibliografici verificati (29 novembre 2026); da consultare integralmente. La menzione dell'insula nel cap. 7 va controllata sulle rassegne successive di Eisenberger (per esempio *The pain of social disconnection*, 2012), perché lo studio del 2003 riporta soprattutto la corteccia cingolata anteriore dorsale.
+
+**Fonte critica collegata:** Woo C.-W. e colleghi (2014), *Separate neural representations for physical pain and social rejection*, *Nature Communications*, 5, 5380: nelle stesse regioni, i pattern del dolore fisico e del rifiuto risultano distinti. Il cap. 7 dichiara il dibattito («La ricerca successiva ha discusso quanto quella sovrapposizione sia esatta»).
+
+**Capitoli previsti:** 7.
+
+**Affermazioni che può sostenere:** l'esclusione sociale attiva in laboratorio regioni coinvolte nella componente affettiva del dolore; l'esclusione si può sentire nel corpo.
+
+**Affermazioni che non deve sostenere:** che il rifiuto «è» dolore fisico; che la sovrapposizione neurale sia accertata; che il peso fisico dell'esclusione sia misurato.
+
+**Note editoriali:** nome già presente nel dossier tematico; schedato il 29 novembre 2026.
+
+---
+
 # 24. Stato del documento
 
 Versione: **struttura iniziale e registro provvisorio**

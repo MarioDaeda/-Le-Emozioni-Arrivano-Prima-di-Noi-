@@ -1401,3 +1401,23 @@ Nuovo canone per i capitoli 1-4. I capitoli 5-9 e l'epilogo si allineano quando 
 - Il materiale della Sebina è **conforme all'ordine e al certificato** (tolleranza fino a tre decimi, scritta nell'offerta) ma **inadatto ai torni di O.M.P.** La quarantena riguarda la tolleranza di macchina e non c'è nessuna contestazione per vizio: si tratta un reso o un cambio, e i lotti recuperabili si riprendono con una sgrossatura a carico del bilancio di filiera.
 - Cifre: 142 bancali, di cui 58 conformi (40,8%) e 84 in quarantena (59,2%); 320 mq; 114 ore × 70 € = 7.980 €; risparmio d'acquisto 78.400 €/anno (−11,4%); costi logistici 92.650 €/anno; saldo −14.250 €/anno. Con le Trafilerie Venete (+5% sulla Sebina) il risparmio lordo è 48.000 € e quello netto 46.500 €.
 - Valerio ritira la mail che bloccava i dati verso LogiDistretto: le tabelle passano dalla scheda unica di costo.
+
+---
+
+## Decisioni dell'autore: riscrittura del capitolo 7 (29 novembre 2026)
+
+**Calendario:** venerdì 23 gennaio 2026, ore 16:42 (brindisi); sabato 24, ore 15:20 (argine); lunedì 26, ore 8:15 (ufficio del personale); risposta scritta entro venerdì 30 gennaio.
+
+**Personaggi e dati:**
+- **Marta Bellamoli:** in O.M.P. dal settembre 2004, quando i dipendenti erano dieci; ha due figli; armadietto 14. Ha i micrometri centesimali del padre (cassetta di faggio) e il taccuino nero delle derive termiche.
+- **Gianni:** padre di Marta, 74 anni, 37 di tornio parallelo, in pensione, artrite e tosse. Nel 1978 «un geometra della sede» era stato messo sopra di lui.
+- **Ing. Gianluca Moretti:** 36 anni, viene da un gruppo automotive, Lean Six Sigma; responsabile «Direzione Operations & Produzione» di O.M.P. dal 2026.
+- **Amministratore delegato di O.M.P.:** senza nome.
+- **Organigramma 2026:** Marta è «Coordinatore Turni & Manutenzione di Reparto», due livelli sotto Moretti.
+
+**Fatti del cap. 7 (scelte dell'autore):**
+- **Indennità da tutor del cap. 2:** Sara l'aveva chiesta per iscritto a novembre; la risposta scritta della direzione era stata «rinviata al nuovo organigramma», e nell'organigramma non c'era nulla per Marta. Il torto resta alla proprietà, non a Sara.
+- **Dimissioni di novembre:** rimaste in sospeso fino al cap. 7. Marta lo dice e annuncia che, senza addendum entro venerdì 30, aprirà la pratica di uscita con preavviso regolare.
+- **L'iniziativa è di Marta:** domenica sera scrive a Sara per avere dieci minuti alle 8:15 con Moretti.
+- **Accordo del 26 gennaio:** istruzione operativa firmata da Moretti, Sara e Marta (autorità di fermo macchina sulle derive dei lotti speciali, registrazione sul MES, riporto congiunto a Operations). Moretti firma solo questo punto; appoggia per iscritto le 16 ore al mese di formazione e il budget di taratura, che vanno all'amministratore insieme a livello e indennità.
+- **Durante il brindisi** nel capannone gira il turno ridotto: le isole 3 e 4 lavorano in automatico.
