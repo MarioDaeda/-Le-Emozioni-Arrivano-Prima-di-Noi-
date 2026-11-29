@@ -68,7 +68,7 @@ Fermarsi in tempo non serve a farsi schiacciare, né a inseguire un accordo con 
 
 ## Le nove schede tascabili
 
-Ogni scheda riassume una delle nove fratture viste nel libro su tre livelli: **Io** (il segnale nel corpo), **L'altro** (il punto cieco relazionale) e **Il processo** (la mossa concreta sul tavolo). Ogni scheda si chiude con due esempi: la reazione d'istinto e una domanda che puoi usare per riaprire il confronto.
+Ogni scheda riassume una delle nove fratture viste nel libro su tre livelli: **Io** (il segnale nel corpo), **L'altro** (il punto cieco relazionale) e **Il processo** (la mossa concreta sul tavolo). Ogni scheda si chiude con due esempi: la reazione d'istinto e una frase che puoi usare per riaprire il confronto.
 
 ### Scheda 1 — Il controllo vissuto come sfiducia
 *Riferimento: Capitolo 1 — Andrea e Luca, Omnia Servizi Direzionali*
@@ -166,7 +166,7 @@ Ogni scheda riassume una delle nove fratture viste nel libro su tre livelli: **I
 | **6** | Dati parziali e incentivi opposti | Gola chiusa, battito al collo | WYSIATI, euristica dell'affetto, incentivi disallineati *(Kahneman, Slovic, Watzlawick)* | Sto usando questo dato per capire quanto costa davvero all'azienda, o per vincere una battaglia di reparto? | Scheda del costo completo |
 | **7** | Riconoscenza negata e patto taciuto | Peso freddo allo sterno, ginocchia deboli | Contratto psicologico, dolore sociale, perdita irrevocabile *(Rousseau, Eisenberger & Lieberman, Lazarus)* | Sto ancora aspettando il conto di una promessa che nessuno ha firmato, o sto trattando il valore reale del mio lavoro? | Mappa del patto esplicito |
 | **8** | Assenza del socio sotto scadenza | Mandibola chiusa, calore alle tempie | Percezione immediata di causalità, asimmetria attore-osservatore, colpa vs limite *(Michotte, Kahneman, Lazarus)* | Sto leggendo la fatica o il limite dell'altro come un tradimento deliberato nei miei confronti? | Quattro verifiche prima di scrivere a un socio |
-| **9** | Retorica aziendale e sarcasmo operaio | Mascella ferma, nodo allo stomaco | Cinismo organizzativo, contratto psicologico, distanziamento *(Dean, Brandes & Dharwadkar, Rousseau, Lazarus & Folkman)* | Questo cinismo mi sta proteggendo da una nuova delusione, o sta impedendo di verificare se oggi esistono condizioni concrete su cui trattare? | Quattro verifiche prima di chiedere fiducia |
+| **9** | Retorica aziendale e sarcasmo operaio | Mascella ferma, nodo allo stomaco | Cinismo organizzativo, contratto psicologico, distanziamento *(Dean, Brandes & Dharwadkar, Rousseau, Lazarus & Folkman)* | Questo cinismo sta proteggendo da una nuova delusione, o sta impedendo di verificare se oggi esistono condizioni concrete su cui trattare? | Quattro verifiche prima di chiedere fiducia |
 
 ---
 
