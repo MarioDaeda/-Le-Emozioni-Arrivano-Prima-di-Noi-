@@ -1541,6 +1541,62 @@ Fino alla consultazione delle opere pertinenti, questi riferimenti restano **pro
 
 ---
 
+# 23F. Fonti entrate con la riscrittura dei capitoli 8 e 9 (29 novembre 2026)
+
+## MIC-001 — Albert Michotte, percezione della causalità
+
+**Codice fonte:** `MIC-001`
+
+**Autore o autori:** Albert Michotte
+
+**Anno:** 1946 (2ª edizione 1954); traduzione inglese 1963
+
+**Titolo:** *La perception de la causalité*; trad. ingl. *The Perception of Causality*, a cura di T. R. Miles ed E. Miles
+
+**Tipo di fonte:** monografia sperimentale
+
+**Editore o rivista:** Louvain, Études de Psychologie (alcune schede indicano Paris, Vrin); trad. ingl. London, Methuen / New York, Basic Books, 1963
+
+**Stato della verifica:** dati bibliografici verificati (29 novembre 2026); editore dell'edizione francese da confermare sul frontespizio; da consultare.
+
+**Capitoli previsti:** 8 («Vedere un tradimento dove c'è un limite»).
+
+**Affermazioni che può sostenere:** nell'effetto di «lancio» la causalità tra due oggetti in movimento è percepita in modo immediato, non dedotta.
+
+**Affermazioni che non deve sostenere:** che Michotte abbia studiato la percezione delle intenzioni umane. Il passaggio alle intenzioni nel cap. 8 è attribuito a Kahneman («ne ricava un'idea utile»). Se si vuole una fonte diretta sulle intenzioni, il candidato è Heider e Simmel (1944): non è citato nel testo e va schedato prima di usarlo.
+
+**Fonte collegata:** Kahneman, *Thinking, Fast and Slow* (2011), già tra i pilastri.
+
+---
+
+## DEA-001 — Dean, Brandes e Dharwadkar, cinismo organizzativo
+
+**Codice fonte:** `DEA-001`
+
+**Autore o autori:** James W. Dean Jr., Pamela Brandes, Ravi Dharwadkar
+
+**Anno:** 1998
+
+**Titolo:** *Organizational cynicism*
+
+**Tipo di fonte:** articolo teorico
+
+**Editore o rivista:** *Academy of Management Review*, 23(2), 341-352
+
+**DOI o identificativo:** 10.5465/amr.1998.533230
+
+**Stato della verifica:** dati bibliografici verificati (29 novembre 2026); da consultare integralmente.
+
+**Capitoli previsti:** 9 («L'anestetico che protegge oggi e svuota domani»).
+
+**Affermazioni che può sostenere:** il cinismo organizzativo è un atteggiamento verso l'organizzazione, non un tratto di carattere, e ha tre componenti: la convinzione che l'organizzazione manchi di integrità, l'affetto negativo, le tendenze a comportamenti critici e denigratori.
+
+**Affermazioni che non deve sostenere:** frequenze, cause dimostrate o effetti sulle prestazioni (l'articolo è concettuale).
+
+**Note editoriali:** nomi già presenti nel dossier tematico; schedato il 29 novembre 2026. Il «distanziamento» del cap. 9 rimanda a `LAZ-002` (Lazarus e Folkman).
+
+---
+
 # 24. Stato del documento
 
 Versione: **struttura iniziale e registro provvisorio**

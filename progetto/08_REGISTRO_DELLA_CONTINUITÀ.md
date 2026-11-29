@@ -1409,7 +1409,7 @@ Nuovo canone per i capitoli 1-4. I capitoli 5-9 e l'epilogo si allineano quando 
 **Calendario:** venerdì 23 gennaio 2026, ore 16:42 (brindisi); sabato 24, ore 15:20 (argine); lunedì 26, ore 8:15 (ufficio del personale); risposta scritta entro venerdì 30 gennaio.
 
 **Personaggi e dati:**
-- **Marta Bellamoli:** in O.M.P. dal settembre 2004, quando i dipendenti erano dieci; ha due figli; armadietto 14. Ha i micrometri centesimali del padre (cassetta di faggio) e il taccuino nero delle derive termiche.
+- **Marta Bellamoli:** in O.M.P. dal settembre 2004, quando i dipendenti erano una quarantina (corretto il 29 novembre 2026: prima «dieci», in conflitto con la storia di Dario nel cap. 9); ha due figli; armadietto 14. Ha i micrometri centesimali del padre (cassetta di faggio) e il taccuino nero delle derive termiche.
 - **Gianni:** padre di Marta, 74 anni, 37 di tornio parallelo, in pensione, artrite e tosse. Nel 1978 «un geometra della sede» era stato messo sopra di lui.
 - **Ing. Gianluca Moretti:** 36 anni, viene da un gruppo automotive, Lean Six Sigma; responsabile «Direzione Operations & Produzione» di O.M.P. dal 2026.
 - **Amministratore delegato di O.M.P.:** senza nome.
@@ -1421,3 +1421,47 @@ Nuovo canone per i capitoli 1-4. I capitoli 5-9 e l'epilogo si allineano quando 
 - **L'iniziativa è di Marta:** domenica sera scrive a Sara per avere dieci minuti alle 8:15 con Moretti.
 - **Accordo del 26 gennaio:** istruzione operativa firmata da Moretti, Sara e Marta (autorità di fermo macchina sulle derive dei lotti speciali, registrazione sul MES, riporto congiunto a Operations). Moretti firma solo questo punto; appoggia per iscritto le 16 ore al mese di formazione e il budget di taratura, che vanno all'amministratore insieme a livello e indennità.
 - **Durante il brindisi** nel capannone gira il turno ridotto: le isole 3 e 4 lavorano in automatico.
+
+---
+
+## Decisioni dell'autore: riscrittura del capitolo 8 (29 novembre 2026)
+
+**Calendario:** lunedì 9 febbraio 2026 (biglietto alle 17:15, Andrea nell'ufficio vuoto alle 18:28, invio alle 23:44, mail alle 00:18 di martedì); martedì 10, ore 21:15 (Andrea ed Elena); mercoledì 11, ore 7:30 (Andrea e Luca).
+
+**Personaggi e dati:**
+- **Silvia:** moglie di Luca. **Sostituisce «Claudia»** del canone precedente, per non confonderla con Claudia Bignami. A dicembre 2025 la scuola non le ha rinnovato il contratto. Lunedì 9 passa a prendere Luca in ufficio e poi va da Mattia.
+- **Mattia:** figlio di Luca, gioca a basket.
+- **Luca:** lunedì 9 alle 16:00 ha un'emicrania con aura (lampi all'occhio sinistro, metà schermo sparita); il medico gli dice di non guidare e di stare al buio. **Nessuna cifra di pressione.** Il biglietto è vero ma incompleto.
+- **Andrea ed Elena:** casa sulle colline sopra Verona. Elena è l'avvocata dello studio di filiera e conosce i due soci da quindici anni.
+- **Zantedeschi:** commercialista storico di Omnia (ruolo confermato). C'è anche un revisore societario, senza nome.
+
+**Fatti:**
+- **Bando:** Bando Reti d'impresa, protocollo VR-2026-8891, contributo a fondo perduto da 180.000 euro per il MES di NexSys e la formazione in O.M.P.; ricevuta VR-2026-8891-CONF alle 23:44.
+- **Firme:** il portale regionale accetta la firma digitale disgiunta di un amministratore. La doppia firma dei capp. 1 e 3 è una regola interna di Omnia, che Andrea scavalca per chiudere da solo.
+- **Omnia:** dal 2010, con le fideiussioni firmate sulle case di famiglia.
+- **Accordo dell'11 febbraio:**
+  - mail congiunta delle 9 che ritira la convocazione del consiglio;
+  - due giorni di accertamenti medici per Luca, coperti da Enrico e dallo studio esterno;
+  - un'ora fissa ogni venerdì alle 16:30;
+  - nessun terzo in copia senza un incontro a due.
+- **Restano aperti:** la revisione dei patti parasociali entro trenta giorni (veto operativo, clausola per uscire dallo stallo) e la verifica di luglio sulla possibile separazione.
+
+---
+
+## Decisioni dell'autore: riscrittura del capitolo 9 (29 novembre 2026)
+
+**Calendario:** mercoledì 4 marzo 2026, ore 10:28 (incontro in mensa); ore 17:15 (tettoia); venerdì 6 marzo, ore 14:15-15:10 (sala del consiglio); sabato 7 marzo (straordinario volontario); da lunedì 9 marzo il caffè torna a 40 centesimi.
+
+**Personaggi e dati:**
+- **Dario Meneghelli:** 52 anni, compiuti a gennaio; in O.M.P. dal settembre 1998, alle rettifiche tangenziali; occhiali tenuti col nastro isolante. Ha visto quattro direttori, due casse integrazioni e cinque presentazioni (1999 Qualità Totale, 2006 produzione snella, 2018 corso sul benessere…).
+- **Davide:** passato a tempo indeterminato a gennaio 2026.
+- **Marta:** ha firmato a gennaio l'addendum sulla metrologia, quindi l'esito del 30 gennaio del cap. 7 è positivo.
+- **Silvano:** al 6 marzo è alle ultime tre settimane prima della pensione del 1° aprile.
+- **Amministratore delegato:** senza nome.
+
+**Fatti:**
+- **Progetto Fenice:** 15.000 euro di lancio; 18.000 euro di laboratori previsti nel 2026, spostati su aspiratori e raffrescatori (preventivi entro il 31 marzo, lavori entro il 30 maggio).
+- **Premio di produzione:** 2.600 euro a testa, congelati a novembre 2025. **1.300 euro in busta paga a maggio 2026**, alla certificazione delle consegne del primo trimestre, e 1.300 a settembre 2026.
+- **Aspiratori delle rettifiche:** rotti da ottobre 2025.
+- **Incontro mensile:** il primo lunedì lavorativo del mese alle 7, davanti al terminale di reparto, con l'amministratore, Moretti, Marta e i delegati.
+- **Halden:** sui lotti di serie la penale resta di 3.000 euro al giorno. L'addendum del cap. 4 l'aveva sospesa solo sulla pre-serie di dicembre.
