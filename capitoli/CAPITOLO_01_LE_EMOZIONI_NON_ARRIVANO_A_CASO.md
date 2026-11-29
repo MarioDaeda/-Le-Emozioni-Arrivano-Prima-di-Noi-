@@ -12,7 +12,7 @@ Era mercoledì 5 novembre e da un'ora si parlava di margini, tempi di rientro e 
 
 Quei numeri Andrea li aveva. Controllati la sera dopo cena, con il portatile accanto ai piatti da sparecchiare; ricontrollati alle sei e quaranta del mattino, con il caffè che si freddava accanto al mouse. Quarantacinque anni, l'azienda fondata in quattro nel 2010 e adesso trentadue persone, e una regola che si era dato da solo senza mai dirla a nessuno: non innamorarsi delle proprie idee.
 
-Ed era stanco. Una settimana a rispondere a banche, consulenti e responsabili d'area. Ogni verifica richiesta era un giorno in più, e ogni giorno in più allontanava la decisione e spingeva il cliente verso la porta di qualcun altro. Dormiva cinque ore da due settimane. La gastrite gli stava sotto lo sterno come un sassolino caldo, e venerdì aveva la firma con il Credito Padano.
+Ed era stanco. Una settimana a rispondere a banche, consulenti e responsabili d'area. Ogni verifica richiesta era un giorno in più, e ogni giorno in più allontanava la decisione e spingeva il cliente verso la porta di qualcun altro. Dormiva cinque ore da due settimane. La gastrite gli stava sotto lo sterno come un sassolino caldo, e venerdì aveva la firma in banca.
 
 Alle 10:17 Luca Marangon si sporse appena verso il tavolo. Quarantatré anni, socio paritetico al cinquanta per cento e responsabile operativo di Omnia: la precisione che in chiunque altro sarebbe stata una virtù, e in lui era anche qualcos'altro — la mano ferma sul grilletto. Guardò il prospetto e disse:
 
@@ -78,7 +78,7 @@ Che altro poteva significare?
 
 ## «Ha cercato di screditarmi»
 
-Quella sera Andrea raccontò tutto a Elena, in cucina. Lei impastava sulla spianatoia infarinata, le maniche del maglione tirate fin sopra il gomito, rientrata da un'ora da un consiglio a Vicenza che l'aveva lasciata con la mascella dura. Lui, ancora in camicia, camminava tra il tavolo e la finestra.
+Quella sera Andrea raccontò tutto a Elena, in cucina. Lei impastava sulla spianatoia infarinata, le maniche del maglione tirate fin sopra il gomito, rientrata da un'ora da un consiglio fuori sede che l'aveva lasciata con la mascella dura. Lui, ancora in camicia, camminava tra il tavolo e la finestra.
 
 Non cominciò dal progetto. Cominciò da Luca.
 
@@ -118,7 +118,7 @@ Andrea la guardò. Anche lei, adesso, sceglieva la postazione comoda: quella di 
 
 «Avresti dovuto sentire il tono.»
 
-«Probabile. Io però oggi ero a Vicenza, non nella tua sala riunioni. Cosa ti ricordi? Parole, volume, faccia. Dimmela con la faccia.»
+«Probabile. Io però oggi ero al consiglio, non nella tua sala riunioni. Cosa ti ricordi? Parole, volume, faccia. Dimmela con la faccia.»
 
 Andrea ricostruì. Luca non aveva sorriso. Non aveva alzato la voce. Aveva parlato dopo una pausa, con la mandibola tirata, diretto forse più del necessario.
 

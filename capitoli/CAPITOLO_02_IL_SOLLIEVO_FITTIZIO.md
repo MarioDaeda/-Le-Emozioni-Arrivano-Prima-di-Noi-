@@ -100,7 +100,7 @@ Silvano arrivò dalla navata con le braccia già larghe. «Sara mi ha detto che 
 
 Marta non rispose. Guardò l'orologio a parete: 19:50. Il suo turno era finito venti minuti prima. A casa c'era sua madre e la cena sul fuoco.
 
-Il lotto erano centottanta boccole. Il ritiro di LogiDistretto era prenotato per le sei del mattino. Senza quel nulla osta il centro non caricava il programma pezzo successivo, e senza i pezzi certificati il bilico partiva vuoto e la penale cominciava a correre.
+Il lotto erano centottanta boccole. Il ritiro del corriere era prenotato per le sei del mattino. Senza quel nulla osta il centro non caricava il programma pezzo successivo, e senza i pezzi certificati il bilico partiva vuoto e la penale cominciava a correre.
 
 Si tolse la giacca di flanella, rimise gli occhiali di protezione, prese l'alesametro e la lampada a led ed entrò nella cabina.
 
@@ -116,7 +116,7 @@ Alle 22:31 timbrò l'uscita. Tre ore di straordinario non programmato, con l'emu
 
 ## Il sugo sul fuoco
 
-Alle 21:18 la cucina di Sara a San Giovanni Lupatoto odorava di cipolla soffritta.
+Alle 21:18 la cucina di Sara odorava di cipolla soffritta.
 
 Matteo, nove anni, cancellava con troppa forza un triangolo isoscele sul quaderno a quadretti. Chiara, sei, cantilenava una filastrocca sul tappeto del soggiorno. Ai fornelli Roberto mescolava il sugo in una casseruola d'acciaio, quarantaquattro anni, ingegnere strutturista in uno studio associato, le mani grandi di chi misura ferri d'armatura nei cantieri.
 

@@ -14,7 +14,7 @@ Le uscite del 27 novembre erano sempre le stesse e non si spostavano: quarantuno
 
 Sul saldo disponibile quella sera c'erano dodicimilasettecentoquaranta euro e ventidue centesimi.
 
-Il conto economico, invece, era buono. NexSys chiudeva l'anno in utile, aveva brevetti depositati a Monaco e un contratto di rete che sulla carta la metteva al centro della filiera. Il problema non era quanto guadagnava. Era quando incassava: novanta giorni dalla fattura, centoventi se il collaudo slittava. Quarantaduemiladuecentocinquanta euro al mese di sbilancio tra ciò che usciva e ciò che entrava. Ogni mese la stessa cifra, ogni mese la stessa telefonata in banca.
+Il conto economico, invece, era buono. NexSys chiudeva l'anno in utile, aveva brevetti depositati e un contratto di rete che sulla carta la metteva al centro della filiera. Il problema non era quanto guadagnava. Era quando incassava: novanta giorni dalla fattura, centoventi se il collaudo slittava. Quarantaduemiladuecentocinquanta euro al mese di sbilancio tra ciò che usciva e ciò che entrava. Ogni mese la stessa cifra, ogni mese la stessa telefonata in banca.
 
 Tutto il castello poggiava su una trave: un fido ponte da trecentomila euro, deliberato in via preliminare dal gestore territoriale tre settimane prima. Mancava l'approvazione finale del Comitato Rischi, attesa entro le diciotto di quel venerdì.
 
@@ -35,7 +35,7 @@ Il cuore partì prima di tutto il resto, un colpo largo nelle tempie. Una vampat
 
 Non era un rinvio. Era la formula che si usa quando la pratica è già morta e nessuno vuole dirtelo al telefono il venerdì sera. Si erano accorti del blocco sulla linea di O.M.P. della settimana prima. Qualcuno aveva parlato. Andrea di Omnia aveva ritirato la lettera di patronage, e martedì non ci sarebbe stato nessun comitato: la banca avrebbe revocato gli affidamenti per giusta causa. Giovedì niente stipendi. La settimana dopo i fornitori del cloud avrebbero staccato le macchine virtuali, i clienti avrebbero sospeso i contratti, e a trent'anni, davanti a uno schermo azzurrognolo, sarebbe finita.
 
-Sette anni. Le notti sulla brandina accanto ai server quando erano in due in un garage a San Massimo. I diciotto assunti uno per uno, con la promessa che NexSys sarebbe rimasta un posto serio. La stima conquistata a fatica da uomini ruvidi come Andrea e Silvano, un contratto alla volta.
+Sette anni. Le notti sulla brandina accanto ai server quando erano in due in un garage. I diciotto assunti uno per uno, con la promessa che NexSys sarebbe rimasta un posto serio. La stima conquistata a fatica da uomini ruvidi come Andrea e Silvano, un contratto alla volta.
 
 Restò seduto quasi un'ora con il monitor spento, mentre l'ufficio si svuotava e le luci di piano si spegnevano a zone. Quando si alzò per scendere in garage, il ginocchio destro gli cedette per un attimo e dovette appoggiarsi allo stipite.
 
@@ -65,7 +65,7 @@ Alle otto di sabato aveva quattordici pagine, un foglio di calcolo e una PEC in 
 
 Domenica mattina il cielo sopra l'Adige era alto e scoperto, di un azzurro freddo. Niente nebbia. L'aria secca tagliava la faccia e portava via l'umidità dai cappotti.
 
-Sul sentiero di ghiaia a valle di San Zeno i pioppi erano nudi e il fiume correva basso, largo sulle rive di sassi bianchi. Marco camminava a strappi, la giacca a vento chiusa fino al mento, la mano destra in tasca intorno al telefono. Ogni trenta passi lo tirava fuori, sbloccava lo schermo, guardava la casella di posta. Sapeva che gli uffici della banca erano chiusi. Lo guardava lo stesso.
+Sul sentiero di ghiaia i pioppi erano nudi e il fiume correva basso, largo sulle rive di sassi bianchi. Marco camminava a strappi, la giacca a vento chiusa fino al mento, la mano destra in tasca intorno al telefono. Ogni trenta passi lo tirava fuori, sbloccava lo schermo, guardava la casella di posta. Sapeva che gli uffici della banca erano chiusi. Lo guardava lo stesso.
 
 Giulia gli teneva il passo, trentun anni, ricercatrice in biochimica, i capelli ramati raccolti sotto il berretto. Per due chilometri aveva ascoltato senza interrompere.
 
@@ -187,7 +187,7 @@ E la previsione catastrofica ha una sua capacità di autoavverarsi. Non per magi
 
 **Comportamento:** due notti quasi senza sonno; rilettura ossessiva della mail; quattordici pagine di diffida; foglio di emergenza con cinque licenziamenti; PEC di sospensione dei rilasci MES verso i partner di rete.
 
-**Conseguenza:** immediata, esaurimento e restringimento delle opzioni percepibili, tensione in casa. Possibile, se quei documenti fossero partiti: rottura con la banca proprio mentre serviva il suo credito, blocco dei rilasci verso O.M.P. e LogiDistretto, e una crisi di liquidità reale aggravata dalle mosse del suo amministratore.
+**Conseguenza:** immediata, esaurimento e restringimento delle opzioni percepibili, tensione in casa. Possibile, se quei documenti fossero partiti: rottura con la banca proprio mentre serviva il suo credito, blocco dei rilasci verso O.M.P., e una crisi di liquidità reale aggravata dalle mosse del suo amministratore.
 
 Il ventaglio si apre al secondo passaggio, come sempre. Ma qui c'è una particolarità: il fatto conteneva già un rischio vero. Non era una scena neutra. La differenza non sta nell'essere preoccupati o tranquilli. Sta nel **trattare il rischio come un rischio e l'esito come un'ipotesi**, invece di fonderli in una notizia sola.
 
@@ -211,7 +211,7 @@ Riconoscerli non ti toglie la paura e non mette soldi sul conto. Ti impedisce di
 
 ## Sala Verde
 
-Martedì 25 novembre, alle 14:48, Marco salì i tre gradini che portavano al piano dell'Area Crediti Imprese, in Corso Cavour.
+Martedì 25 novembre, alle 14:48, Marco salì i tre gradini che portavano al piano dell'Area Crediti Imprese.
 
 Abito blu, camicia stirata, borsa portadocumenti con il previsionale, i contratti di rete e la perizia. Nella moquette grigia i passi non facevano rumore. Quando le porte a vetri si aprirono con il sibilo pneumatico, la fitta acida tornò puntuale alla bocca dello stomaco e le dita si strinsero sull'impugnatura di pelle.
 
@@ -295,7 +295,7 @@ Alle 17:40 il saldo era trecentoquaranta euro e ventidue centesimi.
 
 Venerdì 28 alle 11:20 la banca accreditò i trecentomila. Marco pagò i fornitori sospesi, rientrò dal blocco credito e chiuse il mese.
 
-Il fornitore che non aveva concesso i due giorni tenne comunque la consegna della sensoristica per una settimana, e l'installazione a LogiDistretto slittò. Nessuno si licenziò, nessun cliente stracciò contratti, nessun server venne spento. Due persone, quel giovedì, tornarono a casa con la faccia di chi ha capito una cosa sull'azienda in cui lavora e non è sicuro che gli piaccia.
+Il fornitore che non aveva concesso i due giorni tenne comunque la consegna della sensoristica per una settimana, e l'installazione al cliente slittò. Nessuno si licenziò, nessun cliente stracciò contratti, nessun server venne spento. Due persone, quel giovedì, tornarono a casa con la faccia di chi ha capito una cosa sull'azienda in cui lavora e non è sicuro che gli piaccia.
 
 La volta dopo l'attesa avrebbe potuto riportargli la stessa morsa allo stomaco. Stavolta, però, tra la morsa e la risposta aveva una domanda da mettere in mezzo.
 

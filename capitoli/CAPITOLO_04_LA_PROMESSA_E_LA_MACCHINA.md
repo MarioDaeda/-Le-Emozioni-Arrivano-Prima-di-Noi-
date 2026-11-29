@@ -28,7 +28,7 @@ L'APS non gli dava il quadro delle quarantaquattro macchine. Gli dava quello che
 > **CAPACITÀ RESIDUA: 34 h — RISERVA GUASTI, NON PIANIFICABILE**
 > Manutenzioni programmate: **SOSPESE PER ECCESSO DI CARICO**
 
-Novantacinque virgola uno. Un numero che in una riunione sembrava tranquillo e in officina non lo era per niente, perché quelle trentaquattro ore non erano ore libere: erano l'ora che gli serviva se si scheggiava una placchetta, se saltava un rabbocco, se un tastatore gli dava una deriva e doveva rifare dodici pezzi. La coda Apex erano novanta ore di supporti già pagati in acconto, da finire e consegnare comunque, con il contratto quadro stracciato e le forniture spostate in Polonia.
+Novantacinque virgola uno. Un numero che in una riunione sembrava tranquillo e in officina non lo era per niente, perché quelle trentaquattro ore non erano ore libere: erano l'ora che gli serviva se si scheggiava una placchetta, se saltava un rabbocco, se un tastatore gli dava una deriva e doveva rifare dodici pezzi. La coda Apex erano novanta ore di supporti già pagati in acconto, da finire e consegnare comunque, con il contratto quadro stracciato e le forniture spostate altrove.
 
 Alle 07:22 la porta del gabbiotto si spalancò senza bussare.
 
@@ -40,7 +40,7 @@ Silvano non si alzò. Tenne la mano sul mouse. «Che regalo.»
 
 Fabio appoggiò la cartellina nera sul banco, mezzo sopra il registro utensili. Sul cartoncino, in rilievo, il marchio dei tedeschi dell'oleodinamica.
 
-«Halden Hydraulik. Chiuso venerdì sera a Francoforte. Trecento distributori in titanio grado 5, alta pressione. Centoquarantamila euro, margine al trentotto per cento. Ne recuperiamo un pezzo del buco Apex.»
+«Halden Hydraulik. Chiuso venerdì sera. Trecento distributori in titanio grado 5, alta pressione. Centoquarantamila euro, margine al trentotto per cento. Ne recuperiamo un pezzo del buco Apex.»
 
 I muscoli dietro il collo di Silvano si strinsero prima che lui avesse finito di leggere la prima riga.
 
@@ -100,11 +100,11 @@ Solo nel gabbiotto Silvano si lasciò cadere sulla sedia. Le mani tremavano. Ave
 
 ## La pressione sul tavolo di formica
 
-Lunedì sera, ore 20:45. La cucina a Zevio odorava di minestra riscaldata e alloro.
+Lunedì sera, ore 20:45. La cucina odorava di minestra riscaldata e alloro.
 
 Sulla tavola rotonda, sotto la tovaglia cerata a quadri, la ciotola di terracotta fumava e il cucchiaio era rimasto rovesciato accanto al tovagliolo. Silvano aveva la maglietta grigia scolorita e i pantaloni della tuta. Tra indice e medio teneva una sigaretta accesa. Aveva smesso sette anni prima, dopo l'infarto del fratello minore, e quel pomeriggio aveva comprato un pacchetto al distributore automatico dell'ospedale, senza decidere di comprarlo.
 
-Luisa lo guardò dalla stufa. Sessantaquattro anni, quarantadue di ospedale, gli ultimi trenta da caposala in terapia intensiva neurochirurgica a Borgo Trento. In pensione da quattordici mesi, e la domenica mattina si vestiva ancora alle sei per abitudine.
+Luisa lo guardò dalla stufa. Sessantaquattro anni, quarantadue di ospedale, gli ultimi trenta da caposala in terapia intensiva neurochirurgica. In pensione da quattordici mesi, e la domenica mattina si vestiva ancora alle sei per abitudine.
 
 Non disse niente della sigaretta. Andò all'armadio del corridoio, tirò fuori lo sfigmomanometro che teneva lì da quando il cardiologo gli aveva trovato la pressione alta, e tornò con la fascia in mano.
 
@@ -184,7 +184,7 @@ Nel modello cognitivo-motivazionale-relazionale di Richard Lazarus, ogni emozion
 2. **Ti senti colpito sul personale.** Il gesto dell'altro smette di essere un problema organizzativo e diventa una svalutazione del tuo ruolo, della tua fatica, del tuo gruppo.
 3. **Dai la colpa a una scelta volontaria.** È il passaggio più delicato. La rabbia cerca un responsabile che poteva fare altrimenti e ha voluto colpirti. A Silvano non bastava che Fabio avesse firmato una data impossibile: nella sua lettura, Fabio l'aveva fatto apposta.
 
-Il terzo passaggio è quello dove si apre il ventaglio, ed è anche quello dove la psicologia sociale ha descritto un errore che commetti tutti i giorni: l'**errore fondamentale di attribuzione**. Sotto pressione spieghi il gesto dell'altro con il suo carattere o la sua malafede, e i vincoli della sua giornata spariscono dallo sfondo. Il portafoglio vuoto di Fabio, gli ottanta giorni senza ordini, il premio legato al volume, la paura di tornare a Francoforte a dire di no: tutto questo non entra nella tua inquadratura. Entra solo la cravatta bordeaux.
+Il terzo passaggio è quello dove si apre il ventaglio, ed è anche quello dove la psicologia sociale ha descritto un errore che commetti tutti i giorni: l'**errore fondamentale di attribuzione**. Sotto pressione spieghi il gesto dell'altro con il suo carattere o la sua malafede, e i vincoli della sua giornata spariscono dallo sfondo. Il portafoglio vuoto di Fabio, gli ottanta giorni senza ordini, il premio legato al volume, la paura di tornare dal cliente a dire di no: tutto questo non entra nella tua inquadratura. Entra solo la cravatta bordeaux.
 
 Attenzione, perché qui il libro non ti chiede indulgenza. La lettura alternativa non è «avrà avuto le sue ragioni». Può essere che Fabio abbia azzardato sapendo di azzardare. L'attribuzione di colpa resta un'ipotesi tua finché non la verifichi, e a volte la verifica la confermerà. Il punto è un altro: **la violenza della reazione non è una prova.** Silvano sentiva il corpo in fiamme, e questo diceva che per lui era stato toccato un limite decisivo. Non diceva niente sul voler di Fabio.
 
@@ -262,7 +262,7 @@ Fabio tirò su la testa. «Quindi io sarei qui per—»
 
 Silvano spinse una copia della scheda verso il centro e guardò Fabio in faccia.
 
-«Fabio. Ieri ho sbagliato i modi. Ti chiedo scusa davanti a Sara per aver urlato e per aver buttato i fogli. Non dovevo farlo, e i miei ragazzi non dovevano vedere quella scena.» Fece una pausa breve. «Adesso lasciamo noi due da parte per cinque minuti. Venerdì a Francoforte, quando hai chiuso il 19 dicembre, che margine ti hanno lasciato sui lotti parziali e sui collaudi prima che scattasse la penale?»
+«Fabio. Ieri ho sbagliato i modi. Ti chiedo scusa davanti a Sara per aver urlato e per aver buttato i fogli. Non dovevo farlo, e i miei ragazzi non dovevano vedere quella scena.» Fece una pausa breve. «Adesso lasciamo noi due da parte per cinque minuti. Venerdì, quando hai chiuso il 19 dicembre, che margine ti hanno lasciato sui lotti parziali e sui collaudi prima che scattasse la penale?»
 
 Fabio non toccò il foglio. «In che senso sui lotti parziali.»
 
@@ -280,7 +280,7 @@ Silvano non arretrò. Spostò il foglio di due centimetri verso di lui.
 
 Fabio passò la mano sulla bocca. Poi aprì la cartellina, e la voce gli uscì più bassa.
 
-«Hanno la presentazione della gamma nuova ai concessionari, a Monaco, il 28 gennaio. Gli servono cinquanta pezzi entro Natale per montare i prototipi a Stoccarda. Gli altri duecentocinquanta sono per la serie, che parte a fine gennaio.»
+«Hanno la presentazione della gamma nuova ai concessionari, il 28 gennaio. Gli servono cinquanta pezzi entro Natale per montare i prototipi a Stoccarda. Gli altri duecentocinquanta sono per la serie, che parte a fine gennaio.»
 
 Silvano chiuse gli occhi un secondo. Cinquanta. Non trecento.
 

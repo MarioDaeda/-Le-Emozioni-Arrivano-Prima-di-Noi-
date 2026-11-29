@@ -56,4 +56,4 @@ E c'è una regola che vale dalla prima pagina all'ultima scheda del toolkit: **i
 
 ### Una nota necessaria
 
-Prima di partire, una cosa da mettere in chiaro. Le aziende di questo libro non esistono: Omnia, O.M.P., NexSys, LogiDistretto, i clienti tedeschi e le banche sono nomi inventati, e inventate sono le persone, le cifre e le vicende. Le dinamiche invece esistono eccome: chiunque abbia passato qualche anno tra officine e sale riunioni del Nord-Est riconoscerà pezzi di vita vera, ricomposti in una storia sola. Se ti ci ritrovi, non è un caso: è il mestiere. Ogni riferimento a imprese o persone realmente esistenti è da considerarsi casuale.
+Prima di partire, una cosa da mettere in chiaro. Le aziende di questo libro non esistono: Omnia, O.M.P., NexSys, i clienti tedeschi e le banche sono nomi inventati, e inventate sono le persone, le cifre e le vicende. Le dinamiche invece esistono eccome: chiunque abbia passato qualche anno tra officine e sale riunioni del Nord-Est riconoscerà pezzi di vita vera, ricomposti in una storia sola. Se ti ci ritrovi, non è un caso: è il mestiere. Ogni riferimento a imprese o persone realmente esistenti è da considerarsi casuale.
