@@ -1597,6 +1597,60 @@ Fino alla consultazione delle opere pertinenti, questi riferimenti restano **pro
 
 ---
 
+# 23G. Fonti entrate con la nuova teoria del capitolo 5 (29 novembre 2026)
+
+## CAM-001 — Camerer, Loewenstein e Weber, maledizione della conoscenza
+
+**Codice fonte:** `CAM-001`
+
+**Autore o autori:** Colin Camerer, George Loewenstein, Martin Weber
+
+**Anno:** 1989
+
+**Titolo:** *The curse of knowledge in economic settings: An experimental analysis*
+
+**Tipo di fonte:** articolo sperimentale
+
+**Editore o rivista:** *Journal of Political Economy*, 97(5), 1232-1254
+
+**DOI o identificativo:** 10.1086/261651
+
+**Stato della verifica:** dati bibliografici verificati (29 novembre 2026); da consultare integralmente.
+
+**Capitoli previsti:** 5 («Il controllo non è una delega»).
+
+**Affermazioni che può sostenere:** chi è meglio informato fatica a mettere da parte ciò che sa quando deve prevedere il giudizio di chi è meno informato; le forze di mercato riducono questo effetto, ma non lo eliminano.
+
+**Affermazioni che non deve sostenere:** che il fenomeno spieghi da solo gli errori di delega; misure dell'effetto in azienda (lo studio è di laboratorio, con partecipanti in compiti di previsione).
+
+---
+
+## POL-001 — Michael Polanyi, conoscenza tacita
+
+**Codice fonte:** `POL-001`
+
+**Autore o autori:** Michael Polanyi
+
+**Anno:** 1966
+
+**Titolo:** *The Tacit Dimension*
+
+**Tipo di fonte:** saggio filosofico (Terry Lectures)
+
+**Editore o rivista:** Garden City (NY), Doubleday, 1966; ristampa University of Chicago Press, 2009 (prefazione di Amartya Sen)
+
+**Stato della verifica:** dati bibliografici verificati (29 novembre 2026); da consultare.
+
+**Capitoli previsti:** 5.
+
+**Affermazioni che può sostenere:** «possiamo sapere più di quanto sappiamo dire»; una parte della competenza esperta non si traduce facilmente in regole esplicite.
+
+**Affermazioni che non deve sostenere:** risultati empirici o quantitativi (è un saggio teorico).
+
+**Note editoriali:** con queste due fonti la teoria del cap. 5 non usa più Lazarus; l'appraisal e le risorse percepite restano nel cap. 1.
+
+---
+
 # 24. Stato del documento
 
 Versione: **struttura iniziale e registro provvisorio**

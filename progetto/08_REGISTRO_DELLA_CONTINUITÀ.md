@@ -1483,3 +1483,50 @@ Nuovo canone per i capitoli 1-4. I capitoli 5-9 e l'epilogo si allineano quando 
 - Le tre regole di Andrea: vincoli per iscritto con la loro fonte; controllo a metà, con le correzioni fatte da Enrico; firma e presentazione di Enrico al comitato di metà gennaio.
 - La scheda dei vincoli ha cinque voci: risultato, vincoli e fonte, che cosa decide da solo, controllo a metà, due domande prima di riprenderti il lavoro.
 - L'asimmetria nel giudicare sé e gli altri si spiega qui; il cap. 8 la nomina e la richiama.
+
+---
+
+## Decisioni dell'autore dopo la revisione critica esterna (29 novembre 2026)
+
+Sostituiscono, dove in contrasto, le voci precedenti.
+
+**Capitolo 5 (riscritto):**
+- Il protagonista è **Luca Marangon**: l'accentratore tecnico-operativo. Nell'Atto II al posto di Elena c'è **Silvia**, che compare qui per la prima volta (prima del cap. 8). La cucina è «di casa Marangon». Enrico chiama Luca «Dottor Marangon».
+- In ottobre era stato **Andrea** a fargli notare che bloccava ogni firma per il gusto del dettaglio; Luca aveva risposto che era vero (coerente con il cap. 8: «per te ero il contabile noioso che blocca i tuoi progetti»).
+- Al Comitato di rete del 12 dicembre partecipano Andrea, Marco, **Giorgio Ferrari** per O.M.P. (non Sara), il consorzio e due funzionari della banca; è Andrea a ringraziare la struttura.
+- I tassi del 3% e del 5,85% sono quelli del **foglio condizioni delle linee di anticipo della rete**: nessun legame con il fido ponte di NexSys del cap. 3. Gli incassi si trovano nel **partitario clienti e nei contratti**. Tolta la frase «Dopo Apex le condizioni le hanno imposte loro».
+- Teoria: maledizione della conoscenza (Camerer, Loewenstein e Weber) e conoscenza tacita (Polanyi). Il richiamo all'asimmetria tra attore e osservatore resta; il cap. 8 ora dice «con Luca ed Enrico nel Capitolo 5».
+- Il cap. 6 dice «le regole concordate con Luca a dicembre».
+
+**Capitolo 3:** tolta la frase che anticipava il cap. 5 («quindici giorni dopo… un altro uomo»). Lo sbilancio di NexSys è «medio, perché i volumi crescevano più in fretta degli incassi».
+
+**Capitolo 2:**
+- Apex ha stracciato il contratto quadro **a settembre 2025**: la notizia compare ora anche qui.
+- Marta misura i grezzi al banco di misura accanto alla cabina.
+- Sara riconosce che Marta è rientrata dopo sei ore e mezza di riposo («non dovevi, e questo è un problema mio»).
+
+**Capitolo 4:**
+- Alle 7:22 del 1° dicembre Marta e Davide **non sono in reparto** (Marta fa il turno 10:30-19:30, Davide il pomeriggio): sull'isola 4 c'è il primo turno.
+- I piazzamenti e la taratura del primo lotto in titanio (**sei ore**) vengono tolti alla coda dei supporti Apex, che slitta di un giorno.
+
+**Capitolo 6:**
+- Sara è presente perché Luca l'ha convocata per il nodo dei premi di risultato.
+- I 142 bancali non sono più un «lotto pilota».
+- Il problema di magazzino sono i fasci spostati due volte, non i tre decimi «sulle forche».
+- Paolo non anticipa più la diagnosi sugli incentivi.
+
+**Capitolo 7:** Marta timbra l'uscita prima di lasciare il tesserino.
+
+**Capitolo 8:**
+- La relazione di LogiDistretto è rifiutata per formato; nessuna assistenza telefonica alle 21:40.
+- Andrea scrive di convocare «d'urgenza il consiglio di amministrazione» (non «straordinario»).
+- Le fideiussioni sono «personali».
+- Elena non riceve più la telefonata di Silvia e richiama la ricaduta di Andrea rispetto al cap. 1. Il malore di Luca si scopre solo mercoledì.
+- Il contratto a scuola di Silvia non è più nominato.
+
+**Capitolo 9:**
+- **Dario Meneghelli è delegato RSU** del reparto rettifiche.
+- Il premio di produzione era **sospeso sui parametri dell'integrativo**.
+- Ferrari apre la riunione con il vincolo (le rettifiche scoperte, la penale di Halden), poi fa autocritica.
+
+**Aperto:** l'esito della verifica sulla commessa Fasoli (cap. 1) va chiuso in un passaggio successivo, con una riga nel cap. 5 o nel cap. 8.

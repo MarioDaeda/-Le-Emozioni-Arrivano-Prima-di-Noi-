@@ -54,7 +54,7 @@ Per tenere insieme storie e metodo, ogni capitolo segue una struttura in cinque 
 
 **Atto V — Strumenti pratici e raccordo.** Ogni capitolo si chiude con ciò che ti serve il lunedì mattina: uno strumento operativo mirato («Mettilo in pratica»), tre punti fermi («Da ricordare») e il raccordo alla domanda del capitolo successivo.
 
-Una volta per tutte, qui e non in ogni capitolo: la mappa minima non è una teoria scientifica nuova, non è una formula rigida e non è uno strumento diagnostico. È una bussola costruita per questo libro, intrecciando contributi diversi. Nella realtà i passaggi si sovrappongono: il corpo orienta ciò che noti, il comportamento altrui riscrive il significato, una conseguenza alimenta l'emozione successiva. Spesso la sequenza la ricostruisci solo dopo, e con margini di incertezza. Come ogni cartina, omette dettagli per farti vedere una relazione che, durante l'esperienza, tende a restare compressa. Nei capitoli la useremo senza ripeterne ogni volta i limiti: valgono quelli scritti qui.
+La mappa minima non è una teoria scientifica nuova, non è una formula rigida e non è uno strumento diagnostico. È una bussola costruita per questo libro, intrecciando contributi diversi. Nella realtà i passaggi si sovrappongono: il corpo orienta ciò che noti, il comportamento altrui riscrive il significato, una conseguenza alimenta l'emozione successiva. Spesso la sequenza la ricostruisci solo dopo, e con margini di incertezza. Come ogni cartina, omette dettagli per farti vedere una relazione che, durante l'esperienza, tende a restare compressa. Nei capitoli la useremo senza ripeterne ogni volta i limiti: valgono quelli scritti qui.
 
 E c'è una regola che spiega il titolo di questo libro. Vale dalla prima pagina all'ultima scheda del toolkit: **il segnale del corpo è reale; la causa che gli attribuisci va verificata.** Il tuo corpo ha ragione sul fatto che qualcosa, in questo istante, ti sta pesando: la mandibola serrata, lo stomaco chiuso, la vampata al collo non stanno mentendo. «Tu» hai torto nel momento in cui promuovi quel segnale a sentenza sulle intenzioni di chi hai davanti o su quello che succederà domani. Non esistono due persone dentro di te, un corpo saggio e una mente sbagliata. Esiste una differenza netta tra un allarme affidabile su come stai e una storia fallibile su perché stai così. Tenere insieme queste due metà è il gesto pratico che questo libro ti chiede di allenare.
 
@@ -125,7 +125,7 @@ Cinzia raccolse i fogli con una lentezza da persona che non vuole essere ricorda
 
 «Non c'è nessun ritardo. C'è un ultimo controllo.»
 
-Lo disse e sentì la frase falsa in bocca. Dalla faccia degli altri capì che l'avevano sentita falsa anche loro.
+Lo disse e sentì la frase falsa in bocca. Dalla faccia degli altri gli parve che l'avessero sentita falsa anche loro.
 
 Il consulente chiese se dovesse preparare una versione aggiornata. «Non c'è niente da aggiornare.» Se ne accorse mentre lo diceva: due minuti prima accusava gli altri di scivolare via dai numeri, adesso i numeri era lui a non volerli più guardare.
 
@@ -267,7 +267,7 @@ Il secondo registro non usciva dalla testa della collega, che nessuno poteva apr
 
 Confondere «ho visto che ha abbassato gli occhi» con «ho visto che era d'accordo con Luca» nasconde il passaggio in cui un indizio diventa una conclusione. È lì che si infila quasi tutta la conflittualità d'ufficio: in un cambio di verbo che nessuno nota.
 
-Le parole di Luca erano un fatto. Il momento e il tono facevano parte del fatto, per quanto meno facili da inchiodare con precisione. Che Luca volesse proteggere l'azienda era una lettura possibile; che volesse indebolire Andrea, un'altra. Entrambe compatibili con la scena: proprio per questo non equivalenti, e non ugualmente probabili.
+Le parole di Luca erano un fatto. Il momento e il tono facevano parte del fatto, per quanto meno facili da inchiodare con precisione. Che Luca volesse proteggere l'azienda era una lettura possibile; che volesse indebolire Andrea, un'altra. Entrambe compatibili con la scena: ma non per questo equivalenti, né ugualmente probabili.
 
 Servivano altre informazioni. Plausibile non significa ancora accertato.
 
@@ -464,7 +464,7 @@ La cartellina arancione aveva cambiato posto quattro volte. Dall'angolo destro d
 
 La vibrazione sorda delle fresatrici a cinque assi saliva attraverso la soletta e arrivava alle gambe della sedia. Ci si abituava in una settimana, poi non la si sentiva più per anni, e ogni tanto tornava a galla in un pomeriggio come quello, quando l'edificio si svuotava e il battito delle macchine restava l'unica cosa viva al primo piano.
 
-Dalla finestra il reparto lavorazioni meccaniche era una distesa ordinata di carter blu. Centoventi dipendenti, quarantaquattro macchine utensili, tolleranze che scendevano ai due micron. Nel distretto l'officina passava per un orologio svizzero trapiantato nella pianura veronese, e per anni lo era stato. Ogni lotto per i tedeschi usciva certificato pezzo per pezzo, con una penale da ottocento euro all'ora di fermo linea cliente appesa al collo di tutti.
+Dalla finestra il reparto lavorazioni meccaniche era una distesa ordinata di carter blu. Centoventi dipendenti, quarantaquattro macchine utensili, tolleranze che scendevano ai due micron. Nel distretto l'officina passava per un orologio svizzero trapiantato nella pianura veronese, e per anni lo era stato. Poi, a settembre, Apex aveva stracciato il contratto quadro. Ogni lotto per i tedeschi usciva certificato pezzo per pezzo, con una penale da ottocento euro all'ora di fermo linea cliente appesa al collo di tutti.
 
 Erano le 16:24 di venerdì 14 novembre.
 
@@ -554,7 +554,7 @@ Marta non rispose. Guardò l'orologio a parete: 19:50. Il suo turno era finito v
 
 Il lotto erano centottanta boccole. Il ritiro del corriere era prenotato per le sei del mattino. Senza quel nulla osta il centro non caricava il programma pezzo successivo, e senza i pezzi certificati il bilico partiva vuoto e la penale cominciava a correre.
 
-Si tolse la giacca di flanella, rimise gli occhiali di protezione, prese l'alesametro e la lampada a led ed entrò nella cabina, sapendo che aveva davanti almeno tre ore di misurazioni a mano.
+Si tolse la giacca di flanella, rimise gli occhiali di protezione, prese l'alesametro e la lampada a led e si piazzò al banco di misura accanto alla cabina, sapendo che aveva davanti almeno tre ore di misurazioni a mano.
 
 «Il mandrino stanotte non si ferma», disse a Silvano, la voce come vetro rotto. «Misuro io i grezzi uno per uno e firmo col mio badge. Il ragazzo del terzo carica e vigila. Poi torno all'alba per la certificazione.»
 
@@ -706,7 +706,7 @@ Marta si asciugò le dita su uno straccio, lentamente, un dito alla volta.
 
 «Le scuse non mi tolgono il freddo di ieri notte dalle mani, Sara. Ho timbrato alle dieci e mezza ieri sera, tre ore di straordinario, e alle cinque ero di nuovo qui per il bilico.» Lo straccio finì sul banco. «Davide è un bravo ragazzo. Ma se non sa usare il MES sui cinque assi deve dirlo, e se ha la testa da un'altra parte le macchine non aspettano che suo padre guarisca. Qui i pezzi girano a centesimi. Se sbaglio io, l'azienda mi chiede i danni. Se sbaglia lui, voi dell'ufficio gli date una carezza e io faccio la notte.»
 
-«Hai ragione.»
+«Hai ragione. E sei rientrata dopo sei ore e mezza: non dovevi, e questo è un problema mio, non tuo.»
 
 «E poi c'è la carta.» Marta prese la cartellina dal banco e la aprì sul foglio degli scarti. «Questa l'ho compilata io. Se la archivi, lo so io. Non è che me ne accorgo tre settimane dopo quando mi richiamano i tedeschi.»
 
@@ -791,7 +791,7 @@ Le uscite del 27 novembre erano sempre le stesse e non si spostavano: quarantuno
 
 Sul saldo disponibile quella sera c'erano dodicimilasettecentoquaranta euro e ventidue centesimi.
 
-Il conto economico, invece, era buono. NexSys chiudeva l'anno in utile, aveva brevetti depositati e un contratto di rete che sulla carta la metteva al centro della filiera. Il problema non era quanto guadagnava, ma quando incassava: novanta giorni dalla fattura, centoventi se il collaudo slittava. Quarantaduemiladuecentocinquanta euro al mese di sbilancio tra ciò che usciva e ciò che entrava. Ogni mese la stessa cifra, ogni mese la stessa telefonata in banca.
+Il conto economico, invece, era buono. NexSys chiudeva l'anno in utile, aveva brevetti depositati e un contratto di rete che sulla carta la metteva al centro della filiera. Il problema non era quanto guadagnava, ma quando incassava: novanta giorni dalla fattura, centoventi se il collaudo slittava. Quarantaduemiladuecentocinquanta euro al mese di sbilancio medio tra ciò che usciva e ciò che entrava, perché i volumi crescevano più in fretta degli incassi. Ogni mese la stessa telefonata in banca.
 
 Tutto il castello poggiava su una trave: un fido ponte da trecentomila euro, già deliberato in via preliminare dal gestore territoriale con garanzia consortile all'ottanta per cento tre settimane prima. Mancava il visto finale del Comitato Rischi, atteso entro le diciotto di quel venerdì.
 
@@ -1020,8 +1020,6 @@ Alle 9:34 la controfirma arrivò. Nel verbale c'erano undici righe che delimitav
 
 Mercoledì alle sedici il Comitato sciolse la riserva e deliberò. Nel provvedimento c'era una riga che Marco lesse tre volte: tasso agevolato al tre per cento sulla sola quota di ricerca e sviluppo documentata; sul resto delle fatture anticipate, cinque virgola ottantacinque.
 
-Se la sarebbe ricordata, quella riga, quindici giorni dopo, quando un altro uomo l'avrebbe ignorata in un foglio di calcolo.
-
 ## Il giorno dei conti
 
 Giovedì 27 novembre, ore 08:40.
@@ -1050,7 +1048,7 @@ La volta dopo l'attesa avrebbe potuto riportargli la stessa morsa allo stomaco. 
 
 Questo strumento serve nei minuti in cui arriva una comunicazione ambigua — da una banca, da un cliente chiave, da un socio — e senti l'urgenza di mandare una PEC durissima, disdire un fornitore o tagliare di scatto.
 
-Prima di premere invio, imponi una **pausa tecnica di dodici ore** su qualsiasi comunicazione ostile e dividi un foglio in tre colonne:
+Prima di premere invio, imponi una **pausa tecnica di dodici ore** (o almeno di un'ora, se la scadenza è in giornata) su qualsiasi comunicazione formale o ostile e dividi un foglio in tre colonne:
 
 1. **Fatto presente.** Copia solo il testo esatto ricevuto, le date certe e i numeri di cassa reali. Se serve a raffreddare la testa, conta le parole della mail: ti costringe a guardare ciò che c'è scritto invece della tua versione.
 
@@ -1091,7 +1089,7 @@ Cuscinetto della testa. Non adesso, non domani. Sull'ergal tiene fino a Natale; 
 
 Si alzò puntando la mano sulla colonna e aspettò che il ginocchio destro smettesse di protestare. Sessantuno anni, quarantatré di officina, cominciati a diciotto su un tornio parallelo che aveva la leva del cambio consumata come un manico di coltello. Sulla mano sinistra le cicatrici bianche di una fresa saltata nel 1997. In fabbrica lo chiamavano la memoria dell'officina, e lui sapeva che quel soprannome aveva una data di scadenza: nella tasca interna del giaccone, piegata in quattro, c'era la lettera del patronato. Decorrenza pensione primo aprile 2026.
 
-Sul piazzale la brina aveva lasciato una patina bianca sui bancali accatastati e i carrelli tiravano righe d'acqua sull'asfalto. Dentro, l'aria sapeva di emulsione tiepida e di ghisa fredda. Quarantaquattro macchine: ventidue centri a cinque assi, dodici torni motorizzati, dieci rettifiche. Sull'isola 4 Marta stava caricando i grezzi con Davide accanto, e il ragazzo teneva l'alesametro come glielo aveva insegnato lei, con due dita sotto l'arco e non a pugno. L'affiancamento era finito venerdì. Le validazioni delle tre del pomeriggio erano arrivate tutti i giorni, puntuali. Marta non aveva più parlato di dimissioni, e non le aveva ritirate.
+Sul piazzale la brina aveva lasciato una patina bianca sui bancali accatastati e i carrelli tiravano righe d'acqua sull'asfalto. Dentro, l'aria sapeva di emulsione tiepida e di ghisa fredda. Quarantaquattro macchine: ventidue centri a cinque assi, dodici torni motorizzati, dieci rettifiche. Sull'isola 4 il primo turno stava caricando i grezzi. Da due settimane, nel pomeriggio, Davide teneva l'alesametro come glielo aveva insegnato Marta, con due dita sotto l'arco e non a pugno. L'affiancamento era finito venerdì. Le validazioni delle tre del pomeriggio erano arrivate tutti i giorni, puntuali. Marta non aveva più parlato di dimissioni, e non le aveva ritirate.
 
 Silvano salì la scaletta di ferro del gabbiotto vetrato, un metro e mezzo sopra il reparto, e accese il terminale della pianificazione.
 
@@ -1173,7 +1171,7 @@ Fabio indietreggiò sul ballatoio e scese i gradini a due a due. Raccolse i fogl
 
 La porta tagliafuoco si chiuse.
 
-Per dieci minuti nessuno ricaricò un bancale né chiuse un cambio pezzo. Sull'isola 4 Marta restò ferma con l'alesametro a mezz'aria, e gli altri guardavano da dietro le barriere fotoelettriche.
+Per dieci minuti nessuno ricaricò un bancale né chiuse un cambio pezzo. Sull'isola 4 l'operatore del primo turno restò fermo con l'alesametro a mezz'aria, e gli altri guardavano da dietro le barriere fotoelettriche.
 
 Solo nel gabbiotto Silvano si lasciò cadere sulla sedia. Le mani tremavano. Aveva difeso il reparto da un abuso. Su questo non aveva un dubbio.
 
@@ -1209,7 +1207,7 @@ Aprì il quaderno sotto la lampada al neon del banco da lavoro. Prima della pagi
 
 Li rilesse con la penna ferma sopra il foglio.
 
-Ventina di persone ferme a guardare sul corridoio — Marta, i due del primo, i carrellisti — per dieci minuti buoni. Fece il conto senza volerlo, come lo faceva da quarantatré anni: tre ore e venti di manodopera pagata buttate, più i cambi pezzo ritardati sulle isole. E che cosa avevano visto quei venti? Avevano visto il capofficina tirare un pugno sul banco, urlare «criminale» e buttare una cartellina macchiata di caffè sul ballatoio. Le schede dei tempi ciclo, quelle che dimostravano perché trecento pezzi in quindici giorni erano fisicamente impossibili, erano rimaste chiuse nel computer del gabbiotto. Non gliele aveva nemmeno stampate.
+Ventina di persone ferme a guardare sul corridoio — i due del primo turno, i carrellisti, quelli delle rettifiche — per dieci minuti buoni. Fece il conto senza volerlo, come lo faceva da quarantatré anni: tre ore e venti di manodopera pagata buttate, più i cambi pezzo ritardati sulle isole. E che cosa avevano visto quei venti? Avevano visto il capofficina tirare un pugno sul banco, urlare «criminale» e buttare una cartellina macchiata di caffè sul ballatoio. Le schede dei tempi ciclo, quelle che dimostravano perché trecento pezzi in quindici giorni erano fisicamente impossibili, erano rimaste chiuse nel computer del gabbiotto. Non gliele aveva nemmeno stampate.
 
 Se entrava domani mattina dall'amministratore a sventolare le dimissioni, Fabio aveva venti testimoni dell'aggressione e lui aveva solo la propria rabbia.
 
@@ -1357,7 +1355,7 @@ Fabio rientrò alle 14:41. Non sorrideva e non aveva l'aria di chi ha vinto.
 
 «Il buyer è disponibile in via preliminare a prendere quaranta pezzi entro il 18 dicembre, certificati, e altri dieci il 7 gennaio, con la serie a partire dal 19 gennaio in lotti settimanali. Ma non ha l'ultima parola da solo: la sospensione della penale passa dal loro ufficio legale entro venerdì 5, e sul prezzo pieno ha già messo le mani avanti — quasi certamente ci chiederanno almeno metà dello sconto di volume per spostare il grosso a gennaio.»
 
-«Quaranta pezzi sono trentatré ore e venti,» disse Silvano. «Su trentaquattro di riserva guasti. E vanno tutti sull'isola 4: la 3 ha il cuscinetto della testa che canta, sull'ergal tiene fino al 18 ma col titanio cede in due giorni.»
+«Quaranta pezzi sono trentatré ore e venti,» disse Silvano. «Su trentaquattro di riserva guasti. I piazzamenti e la taratura del primo lotto, sei ore, li tolgo alla coda Apex: quei supporti slittano di un giorno, ma sono già pagati. E vanno tutti sull'isola 4: la 3 ha il cuscinetto della testa che canta, sull'ergal tiene fino al 18 ma col titanio cede in due giorni.»
 
 «Vuol dire che non si può fare?»
 
@@ -1367,7 +1365,7 @@ Sara scrisse. Chi, cosa, entro quando, chi lo sa.
 
 Quando ebbero finito, sul foglio di carta da pacchi c'erano quattro righe e quattro punti ancora scoperti.
 
-**Quello che si poteva decidere subito.** Fabio manda la proposta di addendum al cliente entro mercoledì 3 per la risposta di venerdì 5, con dentro la clausola che il rischio sulla prima tranche è dichiarato. Silvano mette in macchina i quaranta pezzi sull'isola 4 — l'unica con la testa sana — azzerando quasi del tutto la riserva guasti di reparto, e prenota la sostituzione del cuscinetto dell'isola 3 per la fermata del 19 dicembre. Sara porta in approvazione all'amministratore i numeri aggiornati del margine e la procedura di fattibilità firmata dal capofficina prima di qualsiasi offerta con penali. Giovedì 4, alle sette, incontro con la RSU: presente Silvano, presente Fabio.
+**Quello che si poteva decidere subito.** Fabio manda la proposta di addendum al cliente entro mercoledì 3 per la risposta di venerdì 5, con dentro la clausola che il rischio sulla prima tranche è dichiarato. Silvano mette in macchina i quaranta pezzi sull'isola 4 — l'unica con la testa sana — azzerando quasi del tutto la riserva guasti di reparto e spostando di un giorno la coda dei supporti Apex per i piazzamenti, e prenota la sostituzione del cuscinetto dell'isola 3 per la fermata del 19 dicembre. Sara porta in approvazione all'amministratore i numeri aggiornati del margine e la procedura di fattibilità firmata dal capofficina prima di qualsiasi offerta con penali. Giovedì 4, alle sette, incontro con la RSU: presente Silvano, presente Fabio.
 
 **Quello che restava scoperto.** L'amministratore non aveva ancora visto né i numeri al trentaquattro per cento né la regola di fattibilità. L'ufficio legale di Stoccarda poteva respingere l'addendum o pretendere uno sconto che portava la commessa sotto il trentadue per cento, e nessuno in quella stanza sapeva se l'ordine sarebbe partito davvero. E la frase sui turni e sul capofficina troppo stanco, quella Fabio non l'aveva ritirata: aveva detto che l'aveva detta perché Silvano gli aveva dato del criminale davanti a tutto il reparto, che è una spiegazione e non è una scusa.
 
@@ -1420,29 +1418,29 @@ Il Capitolo 5 entra dentro quella fatica: **La solitudine dell'accentratore e la
 
 ## La cella F148
 
-Erano le 19:14 di giovedì 11 dicembre quando Andrea Vettori aprì la tabella riassuntiva che Enrico gli aveva spedito dieci minuti prima. Il prospetto diceva che il secondo trimestre chiudeva con quattrocentodiecimilacinquecento euro di cassa. Andrea lesse la riga due volte: era una cifra troppo alta per stare in piedi.
+Erano le 19:14 di giovedì 11 dicembre quando Luca Marangon aprì la tabella riassuntiva che Enrico gli aveva spedito dieci minuti prima. Il prospetto diceva che il secondo trimestre chiudeva con quattrocentodiecimilacinquecento euro di cassa. Luca lesse la riga due volte: era una cifra troppo alta per stare in piedi.
 
 La palazzina di Omnia Servizi Direzionali si era svuotata alle diciotto e trenta; al piano direzionale restavano due luci, quella dell'ufficio d'angolo e quella della postazione di Enrico De Marchi, l'analista assunto da tre mesi.
 
-Il giorno dopo, alle nove, nella sala del consorzio logistico, il Comitato di rete doveva approvare il Budget 2026. Al tavolo ci sarebbero stati Luca, Marco di NexSys, Sara per O.M.P. Precision, i rappresentanti del consorzio e due funzionari della banca. Un punto solo all'ordine del giorno: mostrare agli istituti di credito che la filiera reggeva dopo la perdita del contratto quadro Apex, con le nuove commesse tedesche e il circolante per le forniture di titanio.
+Il giorno dopo, alle nove, nella sala del consorzio logistico, il Comitato di rete doveva approvare il Budget 2026. Al tavolo ci sarebbero stati Andrea, Marco di NexSys, Giorgio Ferrari per O.M.P. Precision, i rappresentanti del consorzio e due funzionari della banca. Un punto solo all'ordine del giorno: mostrare agli istituti di credito che la filiera reggeva dopo la perdita del contratto quadro Apex, con le nuove commesse tedesche e il circolante per le forniture di titanio.
 
 Dormiva poco da novembre. E per la prima volta in quindici anni aveva lasciato a qualcun altro il modello previsionale di cassa della rete.
 
-Gliel'aveva fatto notare Luca a ottobre, con la solita economia di parole: Andrea bloccava ogni firma operativa per il gusto del dettaglio. Una società con trentadue persone non poteva avere un solo uomo capace di leggere un bilancio. Andrea aveva risposto che era vero. Poi aveva chiamato Enrico e gli aveva affidato il lavoro.
+Gliel'aveva fatto notare Andrea a ottobre, senza giri di parole: Luca bloccava ogni firma operativa per il gusto del dettaglio. Una società con trentadue persone non poteva avere un solo uomo capace di leggere un bilancio. Luca aveva risposto che era vero. Poi aveva chiamato Enrico e gli aveva affidato il lavoro.
 
 Ventisette anni, ingegneria gestionale, una velocità impressionante sul foglio di calcolo. Sulla carta era il ricambio che diceva di volere.
 
-Due colpi nocche-contro-vetro.
+Enrico bussò allo stipite della porta aperta.
 
-«Dottor Vettori? Il cruscotto è pronto. Posso collegarlo?»
+«Dottor Marangon? Il cruscotto è pronto. Posso collegarlo?»
 
-«Vieni. Siediti.» Andrea girò verso di lui il secondo monitor. «Domani abbiamo la banca e i capi di quattro aziende. Se i numeri ballano, ci fanno a fette prima del caffè.»
+«Vieni. Siediti.» Luca girò verso di lui il secondo monitor. «Domani abbiamo la banca e i capi di quattro aziende. Se i numeri ballano, ci fanno a fette prima del caffè.»
 
 «Non ballano.» Enrico collegò il portatile con un gesto sicuro. «Ho tolto tutte le tabelle statiche. Il grafico a cascata mostra il secondo trimestre: quattrocentodiecimilacinquecento euro di eccedenza netta.»
 
 Sul pannello le colonne salivano verdi, regolari, con una pendenza che sembrava una promessa.
 
-Andrea prese il mouse, aprì il foglio delle ipotesi e andò dritto alla cella F148. L'aria gli si fermò a metà gola.
+Luca prese il mouse, aprì il foglio delle ipotesi e andò dritto alla cella F148. L'aria gli si fermò a metà gola.
 
 «Che tasso hai messo sull'anticipo fatture?»
 
@@ -1452,19 +1450,19 @@ Andrea prese il mouse, aprì il foglio delle ipotesi e andò dritto alla cella F
 
 «Sessanta giorni fine mese. Quello del modello in archivio.»
 
-La mandibola di Andrea si chiuse. Il calore gli salì da dietro le orecchie verso le tempie, e la voce, quando uscì, era più bassa e più piatta di prima.
+La mandibola di Luca si chiuse. Il calore gli salì da dietro le orecchie verso le tempie, e la voce, quando uscì, era più bassa e più piatta di prima.
 
-«Enrico. Il tre per cento vale solo sulla quota di ricerca e sviluppo documentata. Sul resto delle fatture anticipate è cinque virgola ottantacinque. Sta nel provvedimento della banca sul fido ponte di fine novembre, una riga sotto l'altra.»
+«Enrico. Il tre per cento vale solo sulla quota di ricerca e sviluppo documentata. Sul resto delle fatture anticipate è cinque virgola ottantacinque. Sta nel foglio condizioni delle linee di anticipo, una riga sotto l'altra.»
 
 «Io ho usato il modello standard che c'era nella cartella condivisa e il tasso agevolato del piano.»
 
-«E i tedeschi non pagano a sessanta giorni. Novanta da fattura, centoventi quando il collaudo slitta — e quest'anno è slittato quasi sempre, sulla media storica fa centoquindici giorni. Dopo Apex le condizioni le hanno imposte loro.»
+«E i tedeschi non pagano a sessanta giorni. Novanta da fattura, centoventi quando il collaudo slitta — e quest'anno è slittato quasi sempre, sulla media storica fa centoquindici giorni.»
 
 Cambiò due celle e premette Invio.
 
 La colonna verde del secondo trimestre scese sotto l'asse dello zero. Da quattrocentodiecimilacinquecento euro di eccedenza a ottantottomiladuecento di scoperto. Quattrocentonovantottomilasettecento euro di differenza.
 
-Non era più una formula sbagliata. Nella testa di Andrea era già la scena di domani: la banca che rivedeva le linee, Luca che chiedeva di tornare a firmare tutto lui, l'officina che fermava gli acquisti di barre, Marco che fermava gli ordini di sensoristica. Se non governava lui ogni cifra, la rete si rompeva. Affidarsi voleva dire esporsi.
+Non era più una formula sbagliata. Nella testa di Luca era già la scena di domani: la banca che rivedeva le linee, Andrea che chiedeva di tornare a firmare tutto lui, l'officina che fermava gli acquisti di barre, Marco che fermava gli ordini di sensoristica. Se non governava lui ogni cifra, la rete si rompeva. Affidarsi voleva dire esporsi.
 
 *Faccio prima a farlo io.*
 
@@ -1474,7 +1472,7 @@ La mano destra non andò sulla tastiera. Prese il cavo dello schermo e lo stacc�
 
 Enrico arretrò sulla sedia. «Posso correggerle adesso. In mezz'ora cambio i parametri e—»
 
-«Tu non tocchi più un tasto.» Andrea aprì una cartella di lavoro vuota sul proprio monitor. «Questo file domani mattina fa chiudere i fidi a un'officina da centoventi persone.»
+«Tu non tocchi più un tasto.» Luca aprì una cartella di lavoro vuota sul proprio monitor. «Questo file domani mattina fa chiudere i fidi a un'officina da centoventi persone.»
 
 «Resto qui stanotte. Dividiamo i fogli, io faccio gli allegati.»
 
@@ -1484,13 +1482,13 @@ Il ragazzo si alzò. Le mani gli tremarono abbastanza da mancare due volte la ce
 
 Sulla barra di sistema l'orologio segnava le 19:35. Tredici ore e venticinque minuti all'apertura del tavolo.
 
-Andrea caricò la moka, inclinò la lampada sul tastierino e ricominciò da un foglio bianco. Entro le tre e mezza aveva riscritto il prospetto di cassa della rete e ricontrollato gli allegati uno per uno. A ogni riga che tornava, la frase si confermava: se vuoi che una cosa stia in piedi, la devi fare da solo.
+Luca caricò la moka, inclinò la lampada sul tastierino e ricominciò da un foglio bianco. Entro le tre e mezza aveva riscritto il prospetto di cassa della rete e ricontrollato gli allegati uno per uno. A ogni riga che tornava, la frase si confermava: se vuoi che una cosa stia in piedi, la devi fare da solo.
 
 ## Quello che gli aveva scritto
 
-Venerdì 12 dicembre, poco prima delle sei. La cucina della casa sulle colline sopra Verona era ancora buia; fuori il nevischio batteva sui vetri. Andrea era rientrato alle quattro con il cappotto addosso e il portatile aperto sul tavolo. Due tazze con il fondo incrostato, la stufa spenta, un mucchio di stampe appallottolate accanto al cestino.
+Venerdì 12 dicembre, poco prima delle sei. La cucina di casa Marangon era ancora buia; fuori il nevischio batteva sui vetri. Luca era rientrato alle quattro con il cappotto addosso e il portatile aperto sul tavolo. Due tazze con il fondo incrostato, la stufa spenta, un mucchio di stampe appallottolate accanto al cestino.
 
-Elena scese in vestaglia, mise l'acqua sul fuoco e tornò con una tazza di tè in due mani. Guardò il portatile, poi la faccia di lui.
+Silvia scese in vestaglia, mise l'acqua sul fuoco e tornò con una tazza di tè in due mani. Guardò il portatile, poi la faccia di lui.
 
 «A che ora è andato via Enrico, ieri sera?»
 
@@ -1500,55 +1498,53 @@ Elena scese in vestaglia, mise l'acqua sul fuoco e tornò con una tazza di tè i
 
 «Perché aveva sbagliato i tassi di tre punti e messo gli incassi a sessanta giorni.» L'irritazione gli salì alla gola. «Se non controllavo io quella riga, stamattina ci presentavamo con un buco da mezzo milione. Mi avrebbero massacrato. Ho passato la notte in bianco e il file è a posto. Ancora una volta.»
 
-Elena bevve un sorso e si appoggiò al bordo del tavolo, già di fretta per la giornata che cominciava. «Ma le carte della banca gliele avevi date?»
+Silvia bevve un sorso e si appoggiò al bordo del tavolo, già di fretta per la giornata che cominciava. «Ma le carte della banca gliele avevi date?»
 
-Andrea non rispose.
+Luca non rispose.
 
-«Il provvedimento di novembre, gli estratti conto, i contratti con i tedeschi: li aveva in mano?»
+«Il foglio condizioni, il partitario clienti, i contratti con i tedeschi: li aveva in mano?»
 
-Andrea aprì la posta sul portatile, cercò il messaggio di martedì scorso e girò lo schermo verso di lei, come se il testo potesse rispondere al posto suo.
+Luca aprì la posta sul portatile, cercò il messaggio di martedì scorso e girò lo schermo verso di lei, come se il testo potesse rispondere al posto suo.
 
 *Enrico, impostami una simulazione della liquidità di rete per il comitato di venerdì. Fai qualcosa di moderno e pulito.*
 
 Nient'altro. Nessun allegato.
 
-Elena lesse sullo schermo e rimase ferma un secondo più del necessario.
+Silvia lesse sullo schermo e rimase ferma un secondo più del necessario.
 
 «Quindi gli hai chiesto di indovinare.»
 
-«Non è che non gli ho dato i fogli per sbaglio.» Andrea sentì la propria voce alzarsi e non la fermò. «È che quelle cose le so da quindici anni. Non mi passa per la testa di scrivere a qualcuno che i tedeschi pagano a centoventi giorni. È come spiegare che l'acqua bagna.»
+«Non è che non gli ho dato i fogli per sbaglio.» Luca sentì la propria voce alzarsi e non la fermò. «È che quelle cose le so da quindici anni. Non mi passa per la testa di scrivere a qualcuno che i tedeschi pagano a centoventi giorni. È come spiegare che l'acqua bagna.»
 
 «A te.»
 
 «Se mollo il volante e loro sbagliano, la responsabilità davanti ai creditori è mia. Solo mia.» Posò le dita sul piano del tavolo. «Questo tu non me lo togli.»
 
-Elena non glielo tolse. Allungò una mano, abbassò lo schermo del portatile fino a chiuderlo, prese le chiavi dalla ciotola e si fermò sulla porta.
+Silvia non glielo tolse. Allungò una mano, abbassò lo schermo del portatile fino a chiuderlo, prese le chiavi dalla ciotola e si fermò sulla porta.
 
 «Fatti una doccia e cambiati la camicia. Alle nove ci vai tu.»
 
-Uscì. Andrea restò seduto davanti al portatile chiuso, con la domanda ancora aperta e nessuna risposta in quella cucina.
+Uscì. Luca restò seduto davanti al portatile chiuso, con la domanda ancora aperta e nessuna risposta in quella cucina.
 
 ## Il controllo non è una delega
 
 Fermati su una frase che in azienda si dice senza pensarci: «Faccio prima a farlo io».
 
-A volte è vera. Chi ha costruito un modello lo corregge in un decimo del tempo, e ci sono scadenze che non aspettano la didattica. Il problema comincia quando la frase smette di descrivere un'emergenza isolata e diventa il modo silenzioso con cui governi l'impresa.
+A volte è vera. Chi conosce un modello da anni lo corregge in un decimo del tempo, e ci sono scadenze che non aspettano la didattica. Il problema comincia quando la frase smette di descrivere un'emergenza isolata e diventa il modo silenzioso con cui governi il reparto o l'azienda.
 
-Uno scarto di mezzo milione a tredici ore dal tavolo con la banca è una minaccia reale, e la mandibola serrata di Andrea segnalava esattamente quel peso. Il salto indebito comincia un istante dopo, quando quell'allarme diventa la prova che Enrico non sia affidabile e che staccare il cavo sia l'unica uscita rimasta.
+Uno scarto di mezzo milione a tredici ore dal tavolo con la banca è una minaccia reale, e la mandibola serrata di Luca segnalava esattamente quel peso. Qui tornano due meccanismi che hai già incontrato. Il primo è la posta in gioco personale del Capitolo 1: la tenuta dei conti, il ruolo di chi non lascia passare un errore. Il secondo è il sollievo del Capitolo 2: riprendersi il file fa scendere l'ansia in pochi minuti, ma sposta il costo su due persone. Enrico non impara niente, e Luca passa la notte in bianco.
 
-Nel primo capitolo la proposta di Luca aveva toccato la sua competenza. Qui la posta in gioco era la stessa, con due funzionari di banca in più nella stanza. Nella tradizione dell'appraisal di Richard Lazarus una situazione ci muove quando intercetta ciò che per noi conta. Per Andrea erano in gioco il ruolo di chi tiene i numeri, la responsabilità verso la rete e quindici anni passati a dimostrare che il suo controllo bastava. Dentro quella lente, due parametri sbagliati diventavano la prova che senza di lui l'azienda crollava.
+Il salto decisivo, però, in una prima delega avviene prima ancora che arrivi l'errore.
 
-E le risorse disponibili, quella sera, non coincidevano con quelle percepite. Sul piano reale Andrea aveva almeno tre strade: correggere con Enrico in mezz'ora, correggere da solo spiegando l'indomani che cosa era mancato, oppure portare al comitato il punto scoperto e chiedere un aggiornamento mirato. Nella stanza, alle sette e venti, ne era rimasta una sola.
+Nel 1989 gli economisti Colin Camerer, George Loewenstein e Martin Weber hanno descritto, in una serie di esperimenti, un fenomeno noto come *maledizione della conoscenza* (*curse of knowledge*). Una volta che possiedi un'informazione, fai fatica a simulare il punto di vista di chi non ce l'ha: non riesci più a ricordare com'era non saperla. Così, quando un collaboratore nuovo sbaglia un parametro che per te è ovvio, il primo pensiero non è «non gliel'ho detto», ma «non ha testa» o «è troppo accademico».
 
-C'è poi un'asimmetria che in azienda costa più di qualunque errore di formula. L'errore di Enrico, Andrea lo ha spiegato con il carattere di Enrico: giovane, accademico, lontano dal mondo reale. Il proprio, quella notte, lo ha spiegato con la situazione: la scadenza, la banca, il sonno, la responsabilità. È lo stesso movimento che nel capitolo precedente aveva acceso Silvano davanti a una data impossibile. Quando giudichiamo gli altri tendiamo a vedere il gesto; quando giudichiamo noi, tutta la giornata che c'era dietro.
+C'è poi quello che il chimico e filosofo Michael Polanyi ha chiamato *conoscenza tacita*: sappiamo più di quanto riusciamo a dire. In quindici anni di azienda, una parte dei vincoli operativi si deposita nell'abitudine. Le eccezioni di una linea di anticipo fatture, i giorni reali di incasso di un cliente tedesco quando slitta un collaudo, il peso di una commessa sulla cassa: smettono di stare su un foglio e vivono solo nella tua testa.
 
-Ma lo snodo di questa storia resta soprattutto documentale.
+Per Luca il cinque virgola ottantacinque e i centoquindici giorni erano ovvi come l'acqua che bagna. Per Enrico, assunto da tre mesi, semplicemente non esistevano. Delegare significa trasferire un risultato insieme ai vincoli che lo rendono possibile. E i vincoli, in un'impresa, stanno in un foglio condizioni della banca, in un contratto di fornitura, in un partitario clienti. Se quei documenti restano nel tuo cassetto, chi riceve il compito non può indovinarli: usa i numeri che trova nella cartella condivisa. Enrico aveva fatto l'unica cosa sensata con i dati a cui aveva accesso.
 
-Delegare significa trasferire un risultato insieme ai vincoli che lo rendono possibile. E i vincoli, in un'impresa, stanno in un provvedimento della banca, in un contratto di fornitura, in una scheda dei tempi ciclo, in un estratto conto. Se restano nella testa di chi delega e non arrivano su un foglio, chi riceve il compito non può indovinarli: usa quelli che trova in archivio o che ha studiato. Enrico ha messo il tre per cento e i sessanta giorni perché erano i soli numeri a cui aveva accesso. Ha fatto l'unica cosa che poteva fare con quello che aveva.
+C'è infine un'asimmetria che pesa in ogni correzione fatta sotto scadenza. L'errore di Enrico, Luca lo ha spiegato con il profilo di Enrico: giovane, teorico, lontano dall'azienda. La propria durezza, quella sera, l'ha spiegata con la pressione del comitato. È lo stesso movimento che nel capitolo precedente aveva acceso Silvano davanti a una data impossibile. Quando giudichiamo gli altri tendiamo a vedere il gesto; quando giudichiamo noi, tutta la giornata che c'era dietro.
 
-Qui torna il meccanismo del secondo capitolo, e basta richiamarlo in una riga. Riprendersi il lavoro fa scendere l'ansia in pochi minuti: dà sollievo, ma sposta il costo su due persone — Enrico, che non ha imparato niente, e Andrea, che ha passato la notte in bianco.
-
-Il conto è tutto operativo. Un prospetto di cassa che sa aggiornare un solo uomo diventa una dipendenza, e trentadue persone che aspettano una firma diventano una coda. Ripetuta abbastanza volte, la frase «faccio prima io» fabbrica un'azienda che si ferma ogni volta che si ferma il fondatore.
+Il conto finale è tutto operativo. Un prospetto di cassa che sa aggiornare una sola persona diventa una dipendenza, e una struttura che aspetta un solo visto diventa una coda. Ripetuta abbastanza volte, la frase «faccio prima io» fabbrica un'azienda che si ferma ogni volta che si ferma chi la tiene in piedi.
 
 Questo non vuol dire che ogni delega funzioni, né che un errore grave si possa lasciare passare davanti alla banca: un tasso sbagliato va corretto prima delle nove. La differenza sta in come intervieni, e in che cosa resta in mano all'altro quando hai finito.
 
@@ -1556,19 +1552,19 @@ Questo non vuol dire che ogni delega funzioni, né che un errore grave si possa 
 
 **Fatto → significato attribuito → emozione → impulso → comportamento → conseguenza**
 
-**Fatto:** giovedì 11 dicembre, sera. Enrico presenta il modello di cassa della rete con tasso sull'anticipo fatture al 3% e incassi a 60 giorni. Le condizioni reali sono 5,85% fuori dalla quota di ricerca documentata e 90-120 giorni con collaudo (media storica 115 giorni). Il secondo trimestre passa da +410.500 a −88.200 euro. Andrea non gli aveva consegnato né il provvedimento bancario né gli estratti conto.
+**Fatto:** giovedì 11 dicembre, sera. Enrico presenta il modello di cassa della rete con tasso sull'anticipo fatture al 3% e incassi a 60 giorni. Le condizioni reali delle linee di anticipo sono 5,85% fuori dalla quota di ricerca documentata e 90-120 giorni con collaudo (media storica 115 giorni). Il secondo trimestre passa da +410.500 a −88.200 euro. Luca non gli aveva consegnato né il foglio condizioni della banca né il partitario clienti con i contratti tedeschi.
 
-**Significato attribuito:** se delego perdo il controllo; davanti alla banca e ai soci mi gioco quindici anni; per non rompere la rete devo tenere io ogni numero.
+**Significato attribuito:** se mollo il controllo, la rete si espone davanti alle banche. Questo ragazzo non capisce come gira un'azienda vera. Per tenere in piedi i conti devo fare tutto io.
 
-**Emozione:** allarme, con una quota di rabbia.
+**Emozione:** allarme, con una quota di irritazione.
 
 **Impulso:** togliere all'altro il lavoro e chiudere la stanza.
 
 **Comportamento:** cavo del monitor staccato, Enrico liquidato dicendo che faceva prima a rifarlo da zero e mandato a casa, prospetto riscritto da solo fino alle tre e mezza.
 
-**Conseguenza:** immediata, il file per le nove è pronto e Andrea ha passato la notte in bianco; Enrico esce dall'ufficio con le mani che tremavano. Possibile, se non corretta: il modello resta manutenibile da una sola persona e un analista assunto da tre mesi comincia a valutare se andarsene.
+**Conseguenza:** immediata, il file per le nove è pronto e Luca ha passato la notte in bianco; Enrico esce dall'ufficio con le mani che tremavano. Possibile, se non corretta: il modello resta manutenibile da una sola persona, e un analista assunto da tre mesi comincia a valutare se andarsene.
 
-Il fatto, qui, non era ambiguo: due parametri erano sbagliati davvero. La parte aggiunta da Andrea comincia prima, quando dà per scontato che Enrico conosca condizioni che non gli ha mai messo in mano.
+Il fatto, qui, non era ambiguo: due parametri erano sbagliati davvero. La parte aggiunta da Luca comincia prima, quando scambia un vincolo mai consegnato per un limite di chi aveva davanti.
 
 ## La domanda
 
@@ -1586,33 +1582,33 @@ Se la risposta è no, l'errore ha due autori, e uno dei due sei tu. È un'inform
 
 ## La stanza senza monitor
 
-Venerdì 12 dicembre, ore 15:45. Il Comitato di rete aveva approvato il Budget 2026. I funzionari della banca avevano confermato le linee in essere, Luca aveva ringraziato la struttura per la tenuta del prospetto di cassa. Nessuno aveva chiesto chi lo avesse scritto.
+Venerdì 12 dicembre, ore 15:45. Il Comitato di rete aveva approvato il Budget 2026. I funzionari della banca avevano confermato le linee in essere, Andrea aveva ringraziato la struttura per la tenuta del prospetto di cassa. Nessuno aveva chiesto chi lo avesse scritto.
 
-Andrea attraversò l'open space con una tazza in mano. Enrico era alla sua postazione, le cuffie spente intorno al collo, il cursore fermo sulla stessa pagina da un'ora. Le scapole gli scattarono verso le orecchie quando sentì i passi.
+Luca attraversò l'open space con una tazza in mano. Enrico era alla sua postazione, le cuffie spente intorno al collo, il cursore fermo sulla stessa pagina da un'ora. Le scapole gli scattarono verso le orecchie quando sentì i passi.
 
 «Enrico. Hai dieci minuti?»
 
 Il ragazzo prese il blocco e la penna e li tenne contro il petto con due mani.
 
-Nell'ufficio d'angolo Andrea non accese i monitor. Sul piano non c'erano fogli stampati.
+Nell'ufficio d'angolo Luca non accese i monitor. Sul piano non c'erano fogli stampati.
 
 «Siediti.»
 
-Enrico si sedette sulla punta della sedia. «Dottor Vettori, ho preparato il file per il passaggio di consegne all'amministrazione. Se ritiene che la mia presenza non sia più—»
+Enrico si sedette sulla punta della sedia. «Dottor Marangon, ho preparato il file per il passaggio di consegne all'amministrazione. Se ritiene che la mia presenza non sia più—»
 
-«Fermati un attimo.» Andrea appoggiò i palmi aperti sul legno. «Ieri sera ti ho staccato il cavo, ti ho detto che non avevi idea di come gira il mondo e ti ho mandato a casa. Non dovevo. Ti chiedo scusa per i modi.»
+«Fermati un attimo.» Luca appoggiò i palmi aperti sul legno. «Ieri sera ti ho staccato il cavo, ti ho detto che non avevi idea di come gira il mondo e ti ho mandato a casa. Non dovevo. Ti chiedo scusa per i modi.»
 
 Enrico batté le palpebre. «Ma i parametri erano sbagliati.»
 
-«Erano sbagliati. Non perché tu non sappia fare i conti.» Andrea si fermò, e la parte che veniva dopo gli costò più delle scuse. «Quando hai messo il tre per cento e i sessanta giorni, su che cosa ti sei basato?»
+«Erano sbagliati. Non perché tu non sappia fare i conti.» Luca si fermò, e la parte che veniva dopo gli costò più delle scuse. «Quando hai messo il tre per cento e i sessanta giorni, su che cosa ti sei basato?»
 
 La domanda chiedeva un processo, non una giustificazione.
 
-Enrico allentò la presa sul blocco. «Sul modello che c'era nella cartella condivisa e sulla riga del tasso agevolato del piano. Pensavo fossero i criteri validi per la rete.» Guardò il tavolo. «Il provvedimento del fido non l'ho mai visto. Nessuno me l'aveva dato.»
+Enrico allentò la presa sul blocco. «Sul modello che c'era nella cartella condivisa e sulla riga del tasso agevolato del piano. Pensavo fossero i criteri validi per la rete.» Guardò il tavolo. «Il foglio condizioni della banca non l'ho mai visto. Nessuno me l'aveva dato.»
 
-«Non te l'aveva dato nessuno perché io ho dato per scontato che tu sapessi quello che so io dopo quindici anni.» Andrea aprì il cassetto e tirò fuori la copia del provvedimento di fine novembre. La appoggiò accanto a un foglio bianco e prese la penna.
+«Non te l'aveva dato nessuno perché io ho dato per scontato che tu sapessi quello che so io dopo quindici anni.» Luca aprì il cassetto e tirò fuori il foglio condizioni delle linee di anticipo. La appoggiò accanto a un foglio bianco e prese la penna.
 
-«Il tre per cento sta qui.» Indicò la riga con il dito, senza girare il foglio verso di sé. «Vale solo sulla quota di ricerca documentata. Il resto è cinque virgola ottantacinque. Gli incassi li trovi negli estratti conto: novanta giorni, centoventi quando il collaudo slitta. Queste condizioni le ha scritte la banca, non le ho inventate io.»
+«Il tre per cento sta qui.» Indicò la riga con il dito, senza girare il foglio verso di sé. «Vale solo sulla quota di ricerca documentata. Il resto è cinque virgola ottantacinque. Gli incassi li trovi nel partitario clienti e nei contratti: novanta giorni, centoventi quando il collaudo slitta. Queste condizioni le ha scritte la banca, non le ho inventate io.»
 
 Scrisse tre regole sul foglio, una alla volta, leggendo ad alta voce quello che scriveva. Poi lo spinse verso Enrico.
 
@@ -1626,13 +1622,13 @@ Enrico lesse il foglio riga per riga. Non aveva l'aria di chi ha ricevuto un pre
 
 «Perché il file era giusto.»
 
-«Perché l'ho rifatto io.» Andrea lasciò la penna sul tavolo. «E questo è il problema, non la soluzione.»
+«Perché l'ho rifatto io.» Luca lasciò la penna sul tavolo. «E questo è il problema, non la soluzione.»
 
 Enrico piegò il foglio in due e lo mise nel blocco. «Lunedì alle otto.» Si alzò e uscì.
 
-Andrea non gli chiese che cosa avrebbe fatto del file che aveva preparato quella mattina. Non era una cosa che potesse decidere lui, e non aveva modo di sapere come sarebbe finita.
+Luca non gli chiese che cosa avrebbe fatto del file che aveva preparato quella mattina. Non era una cosa che potesse decidere lui, e non aveva modo di sapere come sarebbe finita.
 
-Alle quattro e mezzo l'open space si riempiva del brusio dei rendiconti prima del fine settimana. Andrea prese la borsa e spense la lampada. I due monitor restarono spenti. Il modello per il comitato di metà gennaio non era ancora aperto. Sul tavolo restavano un foglio con tre regole e la copia di un provvedimento che fino a ieri sera aveva tenuto per sé.
+Alle quattro e mezzo l'open space si riempiva del brusio dei rendiconti prima del fine settimana. Luca prese la borsa e spense la lampada. I due monitor restarono spenti. Il modello per il comitato di metà gennaio non era ancora aperto. Sul tavolo restavano un foglio con tre regole e un foglio condizioni che fino a ieri sera aveva tenuto per sé.
 
 ## Mettilo in pratica: la scheda dei vincoli
 
@@ -1640,7 +1636,7 @@ Questo foglio si compila in due minuti **prima** di affidare un lavoro, e si ril
 
 1. **Il risultato, in una riga.** Che cosa deve esistere, per chi, entro quando. Non «un modello moderno», ma «il prospetto di cassa per il comitato, con il secondo trimestre verificabile riga per riga».
 
-2. **I vincoli e la loro fonte.** Accanto a ogni vincolo scrivi il documento da cui viene: un provvedimento, un contratto, una scheda tempi, un estratto conto. Se non riesci a indicare il documento, quel vincolo vive solo nella tua testa: o trovi la fonte, o lo dichiari come tua ipotesi.
+2. **I vincoli e la loro fonte.** Accanto a ogni vincolo scrivi il documento da cui viene: un foglio condizioni, un contratto, una scheda tempi, un partitario clienti. Se non riesci a indicare il documento, quel vincolo vive solo nella tua testa: o trovi la fonte, o lo dichiari come tua ipotesi.
 
 3. **Che cosa decide da solo.** Il perimetro dell'autonomia: che cosa l'altro può modificare senza chiamarti, e che cosa deve portarti prima di chiudere.
 
@@ -1658,7 +1654,7 @@ Chiudi sempre con una verifica sola: **che cosa so io, oggi, che chi lavora con 
 
 **Dopo la correzione il lavoro deve tornare a chi lo porta.** Intervenire su un errore grave è tuo dovere; riprenderti per sempre la pratica è il modo più rapido per calmare la tua ansia e svuotare la tua squadra.
 
-Andrea ha scoperto che il pezzo mancante non era la competenza di Enrico: erano tre regole che non aveva mai scritto. Nel prossimo capitolo il conflitto si sposta tra due uffici, e nessuno dei due ha torto sui numeri: portano entrambi dati veri e li usano l'uno contro l'altro.
+Luca ha scoperto che il pezzo mancante non era la competenza di Enrico: erano tre regole che non aveva mai scritto. Nel prossimo capitolo il conflitto si sposta tra due uffici, e nessuno dei due ha torto sui numeri: portano entrambi dati veri e li usano l'uno contro l'altro.
 
 Che cosa succede quando un dato non serve più a capire, ma a vincere?
 
@@ -1674,7 +1670,7 @@ Alle 14:26 di mercoledì 14 gennaio, la sala riunioni al primo piano del polo lo
 
 Sotto il pavimento, le campate in calcestruzzo ospitavano scaffalature alte dodici metri e carrelli elevatori. C'erano bancali di metalli di O.M.P. Precision, accanto ai lotti di sensoristica di NexSys in attesa di partire per la Germania. Ogni volta che si apriva una baia sul piazzale, dalle bocchette entrava l'odore di gasolio e cartone umido.
 
-Attorno al tavolo grigio sedevano cinque persone. Al centro Luca Marangon, socio e responsabile operativo di Omnia Servizi, con il tablet aperto sul piano di rete. Alla sua destra c'era Sara, responsabile del personale di O.M.P. Accanto a lei, con il portatile, Enrico De Marchi: l'analista di Omnia incaricato dopo dicembre di tenere allineati i flussi numerici della filiera.
+Attorno al tavolo grigio sedevano cinque persone. Al centro Luca Marangon, socio e responsabile operativo di Omnia Servizi, con il tablet aperto sul piano di rete. Alla sua destra c'era Sara, responsabile del personale di O.M.P., che Luca aveva convocato perché sul tavolo c'era anche il nodo dei premi di risultato dei reparti. Accanto a lei, con il portatile, Enrico De Marchi: l'analista di Omnia incaricato dopo dicembre di tenere allineati i flussi numerici della filiera.
 
 La distanza vera nella stanza correva tra i due capi del tavolo.
 
@@ -1688,7 +1684,7 @@ All'ordine del giorno c'era il consuntivo del quarto trimestre per le forniture 
 
 Valerio si schiarì la voce e avviò la proiezione. Sullo schermo comparve un foglio di calcolo fittissimo, con le righe di sintesi evidenziate in verde: `REPORT_ACQUISTI_Q4.xlsx`.
 
-«I numeri sono chiari,» esordì Valerio, puntando il raggio rosso sul totale in fondo. «Dopo la perdita del contratto quadro Apex ho rinegoziato le forniture di barre trafilate. Abbiamo chiuso un accordo trimestrale con un nuovo fornitore fuori distretto, la Ferrometalli Sebina, tagliando i grossisti storici. I centoquarantadue bancali consegnati nel lotto pilota del quarto trimestre segnano un calo del costo medio dell'undici virgola quattro per cento. Proiettato sull'anno, significa settantottomilaquattrocento euro di minor costo d'acquisto per O.M.P. Il budget acquisti chiude sopra l'obiettivo fissato dalla direzione.»
+«I numeri sono chiari,» esordì Valerio, puntando il raggio rosso sul totale in fondo. «Dopo la perdita del contratto quadro Apex ho rinegoziato le forniture di barre trafilate. Abbiamo chiuso un accordo trimestrale con un nuovo fornitore fuori distretto, la Ferrometalli Sebina, tagliando i grossisti storici. I centoquarantadue bancali consegnati nel quarto trimestre segnano un calo del costo medio dell'undici virgola quattro per cento. Proiettato sull'anno, significa settantottomilaquattrocento euro di minor costo d'acquisto per O.M.P. Il budget acquisti chiude sopra l'obiettivo fissato dalla direzione.»
 
 Posò il puntatore sul tavolo, si sistemò gli occhiali e guardò Luca come chi ha appena messo in cassa un assegno circolare.
 
@@ -1719,7 +1715,7 @@ Due secondi dopo il foglio verde sparì, sostituito da una tabella a righe rosse
 
 Nella stanza calò il silenzio. Dal piazzale arrivò lo sfiato pneumatico di un bilico in manovra.
 
-Claudio puntò l'indice verso Valerio. «Questo è il tuo risparmio, Guidotti. Hai comprato barre di seconda scelta per far vedere all'amministratore che tagli i listini. Arrivano ovalizzate di tre decimi: nelle pinze dei torni di Silvano non passano. Ho ottantaquattro bancali fermi nelle campate 4 e 5 che ostruiscono le corsie dei carrelli. I camion dei clienti tedeschi aspettano ore sulla banchina e mi fatturano settanta euro l'ora di sosta passiva. Tu porti a casa il premio su settantottomila euro di sconto, e scarichi sul piazzale novantaduemila euro di costi vivi.»
+Claudio puntò l'indice verso Valerio. «Questo è il tuo risparmio, Guidotti. Hai comprato barre di seconda scelta per far vedere all'amministratore che tagli i listini. Arrivano ovalizzate di tre decimi: nelle pinze dei torni di Silvano non passano. Ho ottantaquattro bancali fermi nelle campate 4 e 5 che ostruiscono le corsie dei carrelli. I camion dei trasportatori aspettano ore sulla banchina e mi fatturano settanta euro l'ora di sosta passiva. Tu porti a casa il premio su settantottomila euro di sconto, e scarichi sul piazzale novantaduemila euro di costi vivi.»
 
 La gola di Valerio si chiuse di colpo. Il battito gli salì fino al colletto della camicia. Sotto il bordo del tavolo le dita strinsero la stoffa dei pantaloni.
 
@@ -1731,7 +1727,7 @@ Valerio si alzò, la voce salita di tono, e aprì sul portatile una cartella pro
 
 «Parli di costi occulti proprio tu, Marcolini?» disse, girando lo schermo verso Luca. «Allora guardiamo le ore di ritardo di carico accumulate dai tuoi turni a novembre. Guardiamo le dodici bolle perse perché sul piazzale non usate i terminali di NexSys come si deve. Hai ottantaquattro bancali fermi perché non sai gestire le corsie, e adesso usi il fornitore per coprire il tuo disordine.»
 
-«I miei ragazzi spostano fasci di barre con tre decimi di pancia che sbilanciano le forche!» ribatté Claudio, battendo il palmo sul tavolo. «Scendi tu sulle baie a scaricarli nelle corsie strette!»
+«I miei ragazzi spostano due volte ogni fascio che torna indietro dalla quarantena!» ribatté Claudio, battendo il palmo sul tavolo. «Scendi tu sulle baie a scaricarli nelle corsie strette!»
 
 «I certificati di collaudo della trafileria erano firmati all'origine!» rispose Valerio, battendo la mano sul fascicolo. «Se chi accetta il carico sulla rampa non controlla, non è un problema degli acquisti!»
 
@@ -1777,7 +1773,7 @@ Valerio abbassò lo sguardo sulla tovaglia di carta. Nella testa i due totali si
 
 «Meno quattordicimiladuecentocinquanta,» mormorò. «Sull'anno ci rimettiamo.»
 
-«E non hai contato le frese scheggiate in officina,» disse Paolo, riprendendo la forchetta. «Il guaio è che a te pagano il premio sul prezzo alla tonnellata, e scommetto che quell'altro lo pagano sulle baie libere. Finché vi tengono su due fogli separati, vi scannate per forza. Domani però scegli tu. O torni in sala a difendere le tue bolle contro i suoi magazzinieri, o chiedi a Luca di mettere tutti e due i costi sullo stesso foglio prima del prossimo ordine. Adesso mangia, che è freddo.»
+«E non hai contato le frese scheggiate in officina,» disse Paolo, riprendendo la forchetta. «Domani però scegli tu. O torni in sala a difendere le tue bolle contro i suoi magazzinieri, o chiedi a Luca di mettere tutti e due i costi sullo stesso foglio prima del prossimo ordine. Adesso mangia, che è freddo.»
 
 ## Quello che vedi è tutto ciò che c'è
 
@@ -1836,7 +1832,7 @@ E subito sotto la verifica pratica: **che cosa succede a valle della mia colonna
 
 Giovedì 15 gennaio, ore 11:15.
 
-Nella sala riunioni di Omnia non c'era nessuna chiavetta sul tavolo. Sullo schermo era aperto un solo modello. Enrico De Marchi l'aveva preparato la mattina presto, incrociando i vincoli di O.M.P. e LogiDistretto. Era il primo file di rete che presentava da solo dopo le regole concordate con Andrea a dicembre.
+Nella sala riunioni di Omnia non c'era nessuna chiavetta sul tavolo. Sullo schermo era aperto un solo modello. Enrico De Marchi l'aveva preparato la mattina presto, incrociando i vincoli di O.M.P. e LogiDistretto. Era il primo file di rete che presentava da solo dopo le regole concordate con Luca a dicembre.
 
 Luca sedeva al centro, Sara vicino alla porta. Valerio aveva di nuovo penna e taccuino allineati sul bordo, la mascella tesa; Claudio teneva i gomiti sul tavolo nella stessa felpa blu del giorno prima.
 
@@ -1868,7 +1864,7 @@ Sul tavolo fissarono quattro punti operativi e lasciarono chiari quelli ancora a
 
 Nell'atrio d'uscita Claudio si infilò le chiavi del piazzale in tasca e si fermò accanto a Valerio.
 
-«Guidotti, domani mattina alle sei e mezza passa sulle baie. Così vedi dal vivo cosa fa un fascio con tre decimi di pancia sulle forche di un carrello.»
+«Guidotti, domani mattina alle sei e mezza passa sulle baie. Così vedi dal vivo che cosa vuol dire spostare due volte ottantaquattro bancali in corsie strette.»
 
 Valerio chiuse la borsa. La tensione nelle spalle non era sparita, ma la voce uscì piana.
 
@@ -1951,7 +1947,7 @@ Marta arrivò davanti all'armadietto numero 14, nello spogliatoio deserto, e fec
 
 Dal ripiano in alto prese la cassetta di legno di faggio con i cardini d'ottone: la serie di micrometri centesimali che suo padre le aveva messo in mano il primo giorno di lavoro, nel settembre del 2004. Staccò dallo sportello la fotografia sbiadita dei suoi due figli da piccoli, con il nastro ingiallito agli angoli. Prese il taccuino nero con l'elastico, pieno di tabelle scritte a matita sulle derive termiche delle macchine da gennaio a luglio, mese per mese, che nessun manuale riportava.
 
-Infilò tutto nella borsa di tela verde. Lasciò lo sportello aperto, con il tesserino magnetico appeso al gancio.
+Infilò tutto nella borsa di tela verde. Timbrò l'uscita, poi lasciò lo sportello aperto, con il tesserino magnetico appeso al gancio.
 
 Uscì dal cancello mentre cominciava a piovere di traverso sulla zona industriale. Avviò la macchina senza voltarsi verso le finestre illuminate del primo piano. Lunedì mattina non sarebbe rientrata. I pezzi da pochi micron se li facesse girare l'ingegnere nuovo con le sue presentazioni.
 
@@ -2069,7 +2065,7 @@ Le scandì contando sulle dita, senza alzare il tono.
 
 Moretti annotò tre righe sul blocco e alzò la testa verso Sara. «Sul primo punto firmo oggi stesso: senza un presidio metrologico autonomo, gli audit tedeschi di primavera non li passiamo. Le ore di formazione e il budget di taratura li appoggio per iscritto, ma impegnano ore e spesa: decide l'amministratore, come sul livello e sulla retribuzione.»
 
-Sara appoggiò la penna sul fascicolo. «Ferrari rientra in sede alle undici. Non vi prometto un sì al telefono e non faccio ultimatum che poi ci si rivoltano contro. Quello che possiamo chiudere stamattina, prima delle nove, è l'istruzione operativa firmata da Gianluca e da me che ti assegna formalmente l'autorità di fermo impianto sulle derive di qualità. Alle undici porto io e Gianluca a Ferrari la proposta scritta su livello, indennità, ore di formazione e budget di taratura, con una scadenza chiara: risposta scritta entro venerdì 30.»
+Sara appoggiò la penna sul fascicolo. «Ferrari rientra in sede alle undici. Non vi prometto un sì al telefono e non faccio ultimatum che poi ci si rivoltano contro. Quello che possiamo chiudere stamattina, prima delle nove, è l'istruzione operativa firmata da Gianluca e da me che ti assegna formalmente l'autorità di fermo impianto sulle derive di qualità. Alle undici portiamo io e Gianluca a Ferrari la proposta scritta su livello, indennità, ore di formazione e budget di taratura, con una scadenza chiara: risposta scritta entro venerdì 30.»
 
 Marta guardò prima Sara, poi Moretti.
 
@@ -2143,13 +2139,13 @@ Andrea rimase fermo con il foglietto tra le dita.
 
 La mandibola si chiuse di scatto. Un calore acre gli salì lungo il collo fino alle tempie e il respiro si fermò a metà gola.
 
-Non era più una pratica in ritardo. Era il conto di quindici anni buttato su una scrivania vuota. Dal 2010 insieme, partiti con un tavolo di formica e quattro sedie di seconda mano, le fideiussioni firmate sulle case di famiglia, i mesi dopo la perdita di Apex. *Siamo soci al cinquanta per cento, dividiamo fatica e rischi.* E invece no: con centottantamila euro in scadenza a mezzanotte, Luca spegneva lo schermo per un allenamento di basket e un mal di testa. Nell'ultimo anno aveva sempre trovato una scusa per frenare, per uscire alle cinque, per lasciare la trincea a lui mentre si teneva metà degli utili.
+Non era più una pratica in ritardo. Era il conto di quindici anni buttato su una scrivania vuota. Dal 2010 insieme, partiti con un tavolo di formica e quattro sedie di seconda mano, le fideiussioni personali, i mesi dopo la perdita di Apex. *Siamo soci al cinquanta per cento, dividiamo fatica e rischi.* E invece no: con centottantamila euro in scadenza a mezzanotte, Luca spegneva lo schermo per un allenamento di basket e un mal di testa. Nell'ultimo anno aveva sempre trovato una scusa per frenare, per uscire alle cinque, per lasciare la trincea a lui mentre si teneva metà degli utili.
 
 Andrea chiuse il pugno sul biglietto giallo fino a ridurlo a una pallina di carta. Prese la cartellina azzurra e tornò nel proprio ufficio.
 
 ## La mail dopo mezzanotte
 
-Ci vollero cinque ore. Il portale regionale accettava la firma digitale disgiunta di uno dei due amministratori: Andrea firmò con la propria, da legale rappresentante, senza la seconda firma che la procedura interna di Omnia chiedeva per gli atti verso la rete. Il portale rifiutava i file fuori formato: Andrea dovette riaprire ogni prospetto ambientale, rigenerare gli allegati e ricaricare le firme una per una. Alle 21:40 il sistema bloccò il documento di LogiDistretto per un errore di certificato, costringendolo a tre chiamate al numero dell'assistenza regionale mentre i minuti correvano verso la chiusura.
+Ci vollero cinque ore. Il portale regionale accettava la firma digitale disgiunta di uno dei due amministratori: Andrea firmò con la propria, da legale rappresentante, senza la seconda firma che la procedura interna di Omnia chiedeva per gli atti verso la rete. Il portale rifiutava i file fuori formato: Andrea dovette riaprire ogni prospetto ambientale, rigenerare gli allegati e ricaricare le firme una per una. Alle 21:40 il sistema rifiutò anche la relazione di LogiDistretto, salvata in un formato non ammesso, e Andrea dovette convertirla e ricaricarla due volte mentre i minuti correvano verso la chiusura.
 
 Alle 23:44 — quindici minuti prima del blocco dei server — comparve la ricevuta di trasmissione: `VR-2026-8891-CONF`. Il bando era salvo.
 
@@ -2157,7 +2153,7 @@ Nel petto di Andrea non arrivò nessun sollievo. Restava solo un rancore lucido,
 
 Alle 00:18, invece di spegnere il computer, aprì la posta elettronica. Scrisse tre capoversi indirizzati a Luca. Nel campo della copia conoscenza inserì due indirizzi: il dottor Zantedeschi, commercialista storico di Omnia, e il revisore societario.
 
-*«Caro Luca, prendo atto che ieri alle 17:15 hai lasciato l'ufficio abbandonando una cartellina incompleta a poche ore dalla scadenza del bando da 180.000 euro, scaricando su di me il caricamento finale. Ho provveduto personalmente alle 23:44, evitando un danno grave alla società e alla rete. Constato che la condivisione paritetica delle responsabilità operative, presupposto del nostro 50%, è venuta meno. Provvederò a convocare un consiglio di amministrazione straordinario per rivedere le deleghe operative e i compensi di funzione. Cordiali saluti, Andrea.»*
+*«Caro Luca, prendo atto che ieri alle 17:15 hai lasciato l'ufficio abbandonando una cartellina incompleta a poche ore dalla scadenza del bando da 180.000 euro, scaricando su di me il caricamento finale. Ho provveduto personalmente alle 23:44, evitando un danno grave alla società e alla rete. Constato che la condivisione paritetica delle responsabilità operative, presupposto del nostro 50%, è venuta meno. Provvederò a convocare d'urgenza il consiglio di amministrazione per rivedere le deleghe operative e i compensi di funzione. Cordiali saluti, Andrea.»*
 
 Premette Invio. Spense il monitor e scese nel parcheggio gelato.
 
@@ -2187,9 +2183,9 @@ Elena scosse la testa, irritata. «Le cause tra soci al cinquanta per cento io l
 
 Andrea esitò. «No.»
 
-«E sai almeno com'è messo in questo periodo?» continuò lei. «Silvia mi ha chiamato oggi pomeriggio per un consiglio sul suo contratto — lo sai che a dicembre a scuola non gliel'hanno rinnovato, sì? — e mi ha detto che lunedì è passata a prendere Luca in ufficio, bianco come un cencio, e che a casa si è chiuso al buio. Ti sei chiesto mezzo secondo se stava male davvero, prima di fucilarlo davanti al commercialista?»
+«E sai almeno com'è messo in questo periodo?» continuò lei. «A novembre Luca ti ha chiesto una verifica esterna e tu hai deciso da solo che cosa voleva dire. Adesso stai rifacendo la stessa cosa. Ti sei chiesto mezzo secondo se stava male davvero, prima di fucilarlo davanti al commercialista?»
 
-Andrea rimase fermo. Del contratto di Silvia non si ricordava nemmeno. E non aveva composto il numero di Luca una sola volta in sei ore.
+Andrea rimase fermo. Non lo sapeva. E non aveva composto il numero di Luca una sola volta in sei ore.
 
 «Se uno sta male chiama,» disse, più piano. «Non lascia un post-it.»
 
@@ -2201,11 +2197,11 @@ Uscì dallo studio lasciandolo davanti alla finestra buia.
 
 Com'è che una società costruita in quindici anni arriva a un passo dalla liquidazione in sei ore, partendo da un biglietto giallo?
 
-Nel 1946 lo psicologo belga Albert Michotte mostrò un fatto sorprendente sulla percezione: quando vediamo un oggetto urtarne un altro che si mette in moto, non deduciamo la causalità con un ragionamento, ma la *vediamo* subito come un dato diretto. Daniel Kahneman, che riprende Michotte, ne ricava un'idea utile: la stessa immediatezza vale per le intenzioni. Davanti a un evento che ci colpisce, la mente tende a non vedere un incidente ambiguo, ma subito un'intenzione.
+Nel 1946 lo psicologo belga Albert Michotte mostrò un fatto sorprendente sulla percezione: quando vediamo un oggetto urtarne un altro che si mette in moto, non deduciamo la causalità con un ragionamento, ma la *vediamo* subito come un dato diretto. Daniel Kahneman riprende Michotte per la causalità fisica e osserva che un'immediatezza simile agisce spesso anche quando leggiamo le intenzioni altrui. Davanti a un evento che ci colpisce, la mente tende a non vedere un incidente ambiguo, ma subito un'intenzione.
 
 Andrea non ha letto «ufficio vuoto + emicrania + allegati da caricare». Ha visto un tradimento deliberato.
 
-A rendere quella lettura ancora più rigida può intervenire una tendenza che abbiamo visto con Andrea ed Enrico nel Capitolo 5, e che tra soci alla pari pesa di più: l'**asimmetria tra attore e osservatore**. Quando giudichi una tua mancanza o una tua durezza, hai davanti tutto il contesto interno — il sonno perso, la pressione delle banche, il peso della scadenza — e tendi a spiegarla con la situazione. Quando giudichi il tuo socio, vedi solo la sedia vuota e il biglietto: non hai accesso alla sua stanchezza, e così tendi a spiegare la sua assenza con il suo carattere (*disimpegnato, parassita, sleale*).
+A rendere quella lettura ancora più rigida può intervenire una tendenza che abbiamo visto con Luca ed Enrico nel Capitolo 5, e che tra soci alla pari pesa di più: l'**asimmetria tra attore e osservatore**. Quando giudichi una tua mancanza o una tua durezza, hai davanti tutto il contesto interno — il sonno perso, la pressione delle banche, il peso della scadenza — e tendi a spiegarla con la situazione. Quando giudichi il tuo socio, vedi solo la sedia vuota e il biglietto: non hai accesso alla sua stanchezza, e così tendi a spiegare la sua assenza con il suo carattere (*disimpegnato, parassita, sleale*).
 
 Qui entra il passaggio decisivo del modello di Richard Lazarus sulla responsabilità: **la differenza tra un limite e una colpa volontaria**. Lo stesso identico fatto — un bando da chiudere da soli a mezzanotte — produce due emozioni opposte a seconda della causa che gli attribuisci. Se lo leggi come scelta volontaria di un socio che si approfitta di te (*blame*), sale la rabbia punitiva e parte l'impulso di colpirlo. Se scopri che dietro c'era un cedimento fisico fuori dal suo controllo, la rabbia crolla e lascia posto a tutt'altro: allarme, senso di colpa, bisogno di capire.
 
@@ -2225,7 +2221,7 @@ Perché mettere terzi in copia (il commercialista, il revisore, l'avvocato) camb
 
 **Impulso:** colpire il socio sul piano formale e metterlo davanti a testimoni autorevoli.
 
-**Comportamento:** nessuna telefonata a Luca; chiusura solitaria del bando alle 23:44; invio alle 00:18 di una mail di contestazione con richiesta di consiglio straordinario, mettendo in copia il commercialista Zantedeschi e il revisore.
+**Comportamento:** nessuna telefonata a Luca; chiusura solitaria del bando alle 23:44; invio alle 00:18 di una mail di contestazione con richiesta di convocare d'urgenza il consiglio, mettendo in copia il commercialista Zantedeschi e il revisore.
 
 **Conseguenza:** immediata, Luca coinvolge il proprio legale e non si presenta in sede, i collaboratori avvertono la frattura. Possibile, se non rientrata: stallo societario al 50%, paralisi della firma di Omnia, sfiducia delle banche e danno alla filiera.
 
@@ -2239,7 +2235,7 @@ Prima di formalizzare un'accusa contro un socio o un pari, la domanda che devi p
 
 E subito sotto la verifica che impedisce i danni irreversibili: **prima di scrivere una riga con terzi in copia, gli ho mai chiesto a voce che cosa è successo?**
 
-**D'istinto:** «Prendo atto del tuo disimpegno e convoco il consiglio straordinario con il commercialista in copia.»
+**D'istinto:** «Prendo atto del tuo disimpegno e convoco d'urgenza il consiglio, con il commercialista in copia.»
 
 **In processo:** «Ieri ho chiuso io il bando alle 23:44. Domattina alle sette e mezza ci vediamo da soli in ufficio per capire che cosa è successo e come reggiamo i carichi.»
 
@@ -2271,7 +2267,7 @@ Nella stanza scese un silenzio pesante. L'immagine di Luca aggrappato al lavandi
 
 Restarono seduti quasi un'ora, mentre fuori il piazzale si riempiva di macchine. Non ne uscì un abbraccio né una pace fatta: ne uscirono quattro misure concrete e due nodi lasciati aperti con chiarezza.
 
-**Quello che partiva subito.** Alle nove, mail congiunta a Zantedeschi e al revisore per ritirare la richiesta di consiglio straordinario come disguido rientrato tra i soci. Luca si prendeva due giorni per gli accertamenti medici, mentre Enrico e lo studio esterno coprivano l'ordinario amministrativo. Istituzione di un'ora fissa ogni venerdì alle 16:30, a porte chiuse e senza schermi, per verificare carichi operativi e tenuta personale di entrambi. Regola secca e reciproca: nessuna comunicazione formale con terzi in copia su attriti interni senza un incontro a due prima.
+**Quello che partiva subito.** Alle nove, mail congiunta a Zantedeschi e al revisore per ritirare la richiesta di convocazione del consiglio come disguido rientrato tra i soci. Luca si prendeva due giorni per gli accertamenti medici, mentre Enrico e lo studio esterno coprivano l'ordinario amministrativo. Istituzione di un'ora fissa ogni venerdì alle 16:30, a porte chiuse e senza schermi, per verificare carichi operativi e tenuta personale di entrambi. Regola secca e reciproca: nessuna comunicazione formale con terzi in copia su attriti interni senza un incontro a due prima.
 
 **Quello che restava scoperto.** La fiducia tra i due soci restava incrinata, e nessuno dei due fece finta del contrario. Luca chiese di rivedere entro trenta giorni i patti parasociali con i rispettivi legali, introducendo un diritto di veto operativo sui nuovi carichi oltre la capacità della struttura e una clausola chiara di valutazione per uscire da un eventuale stallo al cinquanta per cento. Lo disse senza alzare la voce: «Proviamo fino all'estate. Se a luglio siamo tornati al ritmo di prima, ci sediamo a parlare di come separarci senza distruggere l'azienda.»
 
@@ -2341,7 +2337,7 @@ Ferrari deglutì. «Nessuno? Silvano? Marta? Dai, la trasparenza si costruisce p
 
 Dalla quarta fila stridette una sedia sul pavimento.
 
-Si alzò Dario Meneghelli. Cinquantadue anni compiuti a gennaio, ventotto passati alle rettifiche tangenziali di O.M.P. Aveva le braccia segnate da vecchie schegge di mola e gli occhiali da lettura tenuti insieme sul ponte con tre giri di nastro isolante nero. Nel reparto aveva visto passare quattro direttori, due casse integrazioni e cinque presentazioni aziendali con nomi nuovi.
+Si alzò Dario Meneghelli, delegato RSU del reparto rettifiche. Cinquantadue anni compiuti a gennaio, ventotto passati alle rettifiche tangenziali di O.M.P. Aveva le braccia segnate da vecchie schegge di mola e gli occhiali da lettura tenuti insieme sul ponte con tre giri di nastro isolante nero. Nel reparto aveva visto passare quattro direttori, due casse integrazioni e cinque presentazioni aziendali con nomi nuovi.
 
 Non prese il microfono che gli porgevano. Sollevò invece la borraccia blu tenendola per il collo con due dita sporche di grafite, e la fece girare lentamente come faceva con un perno appena uscito dalla rettifica.
 
@@ -2399,7 +2395,7 @@ Sara rimase ferma un secondo sotto la tettoia. La pioggia batteva regolare sulla
 
 «Sulla convention hai ragione tu,» disse alla fine, senza difendere la direzione. «Spendere quindicimila euro di agenzia mentre il premio è fermo e il caffè sale di quindici centesimi è stata una leggerezza grossa. Non provo neanche a giustificarla.»
 
-Dario socchiuse gli occhi dietro gli occhiali tenuti col nastro, sorpreso che lei non citasse il bilancio.
+Dario socchiuse gli occhi dietro gli occhiali tenuti col nastro e rimase zitto un istante.
 
 «Però c'è una cosa che il tuo scudo non vede,» continuò Sara, tenendo la voce ferma. «Stamattina hai avuto l'applauso. Nel pomeriggio nessuno delle rettifiche si è segnato per il sabato mattina, e lunedì abbiamo in uscita un lotto di serie per Halden: sulla serie la penale da tremila euro al giorno vale ancora. E i ragazzi nuovi come Davide — ventotto anni, passato a tempo indeterminato a gennaio, che sta imparando il mestiere adesso — guardano te e capiscono che qui dentro impegnarsi è da fessi. Il sarcasmo protegge il tuo stomaco oggi, Dario, ma trasforma il reparto in un posto morto per chi ci resta altri vent'anni.»
 
@@ -2481,7 +2477,7 @@ Da un lato sedevano Ferrari, Gianluca Moretti e Sara. Dall'altro Silvano — all
 
 L'aria nella stanza era stretta. Ferrari aveva la mascella rigida e non cercò scorciatoie.
 
-«Iniziamo dai fatti,» disse, tenendo lo sguardo sui fogli prima di alzarlo su Dario. «Mercoledì ho fatto un errore di tempi e di forma: ho lanciato un piano di comunicazione da quindicimila euro mentre avevamo ancora il premio fermo e il distributore del caffè aumentato. Non l'ho fatto per prendervi in giro — dopo Apex volevo dare un segnale che l'azienda riparte — ma sul reparto è arrivato nel modo peggiore. Detto questo, oggi abbiamo le rettifiche scoperte per il sabato mattina e lunedì rischiamo la penale con Halden.»
+«Iniziamo dai fatti,» disse, tenendo lo sguardo sui fogli prima di alzarlo su Dario. «Oggi abbiamo le rettifiche scoperte per sabato mattina, e lunedì rischiamo la penale con Halden. Per questo siamo qui. E mercoledì ho fatto un errore di tempi e di forma: ho lanciato un piano di comunicazione da quindicimila euro mentre il premio era ancora sospeso sui parametri dell'integrativo e il distributore del caffè aumentato. Non l'ho fatto per prendervi in giro — dopo Apex volevo dare un segnale che l'azienda riparte — ma sul reparto è arrivato nel modo peggiore.»
 
 Dario non sorrise. Teneva le mani grandi appoggiate sul tavolo. «Dottore, noi i conti li capiamo. Sappiamo cos'ha lasciato Apex. Quello che fa scattare il reparto non è la fatica: è sentirsi chiamare famiglia con una borraccia in mano mentre gli aspiratori sono rotti da ottobre e nessuno ci dice quando si sblocca il premio.»
 
@@ -2503,7 +2499,7 @@ Misero giù quattro punti su due fogli, senza frasi d'effetto.
 
 **Quello che partiva subito.** Disdetta della parte residua del contratto con l'agenzia e spostamento dei 18.000 euro su aspiratori e raffrescatori (preventivi entro il 31 marzo, fine lavori entro il 30 maggio). Ripristino del caffè a 40 centesimi da lunedì 9 marzo. Calendario scritto per il premio (1.300 euro in busta paga a maggio, alla certificazione delle consegne del primo trimestre; 1.300 a settembre). Incontro mensile di trenta minuti sui dati di produzione e incassi il primo lunedì lavorativo del mese alle sette, con Moretti, l'amministratore, Marta e i rappresentanti di reparto.
 
-**Quello che restava scoperto.** La fiducia non era tornata in meno di un'ora. Ferrari portava ancora addosso il fastidio della scena di mercoledì, e Dario sapeva che metà dell'officina avrebbe aspettato maggio per credere a una sola riga di quel foglio.
+**Quello che restava scoperto.** La fiducia non era tornata in meno di un'ora. Ferrari aveva ancora la mascella rigida quando firmò, e Dario disse chiaro che metà dell'officina avrebbe aspettato maggio per credere a una sola riga di quel foglio.
 
 Alle 15:10 Dario e Silvano ridiscesero la scala verso il capannone. L'odore di emulsione tiepida e il battito delle quarantaquattro macchine li investirono appena aperta la porta tagliafuoco.
 
@@ -2573,7 +2569,7 @@ Quando in riunione, in officina o davanti a una mail senti salire l'urgenza di r
 
 ### 1. Fermare il corpo (circa 0–30 secondi)
 
-Prima delle parole viene la postura. Pianta i piedi a terra e appoggia i palmi aperti sul tavolo o sulle ginocchia: tenere le mani aperte può aiutare a frenare l'impulso di battere sul piano o puntare il dito. Non parlare per trenta secondi. Fai due o tre espirazioni lente, più lunghe dell'inspirazione. Non ti farà sparire la tensione, ma può rallentare la spinta a reagire di scatto quanto basta per farti scegliere la prossima frase.
+Prima delle parole viene la postura. Pianta i piedi a terra e appoggia i palmi aperti sul tavolo o sulle ginocchia: tenere le mani aperte può aiutare a frenare l'impulso di battere sul piano o puntare il dito. Non parlare per una decina di secondi; se serve, usa una frase ponte: «Dammi un attimo, voglio rileggere il numero prima di rispondere.» Fai due o tre espirazioni lente, più lunghe dell'inspirazione. Non ti farà sparire la tensione, ma può rallentare la spinta a reagire di scatto quanto basta per farti scegliere la prossima frase.
 
 *Domanda interna:* «Il mio corpo mi sta segnalando un peso reale. Devo davvero parlare in questo secondo, o posso prendermi mezzo minuto?»
 
@@ -2597,11 +2593,23 @@ Rientra nella conversazione senza processi morali e senza ironia. Evita le doman
 
 *Formula base:* «Mettiamo i fatti su un foglio solo: che cosa manca esattamente qui per decidere, e quali vincoli non possiamo spostare?»
 
+## E se l'altro non apre la stanza?
+
+Nelle storie di questo libro, la domanda di processo trova quasi sempre qualcuno disposto a sedersi davanti ai numeri. Nella vita reale di un'azienda non va sempre così. A volte dall'altra parte del tavolo non c'è un collega sotto pressione o un socio stanco: c'è chi prende tempo apposta, scarica colpe in malafede o fa muro di gomma anche davanti ai fatti.
+
+Fermarsi in tempo non serve a farsi schiacciare, né a inseguire un accordo con chi non lo vuole. Serve a passare dalla reazione a caldo agli strumenti formali senza regalare all'altro il torto. Quando porti una domanda di processo e l'interlocutore continua a chiudere la stanza, segui tre passi.
+
+1. **Verifica una seconda volta su un solo dato.** Riformula la domanda stringendola al minimo: una cifra, una data, una consegna. Serve a distinguere una difesa iniziale, che spesso rientra in pochi minuti, da una chiusura reale.
+
+2. **Passa dal dialogo alla verbalizzazione.** Se l'altra persona continua ad attaccare, svicolare o negare l'evidenza, smetti di cercare consenso. Chiudi l'incontro senza alzare i toni e metti per iscritto solo i fatti osservabili: che cosa era atteso, che cosa manca, quale limite operativo non puoi superare e che cosa succede alla scadenza. Nessun aggettivo sulle intenzioni.
+
+3. **Attiva le tutele a mente fredda.** Procedure interne, clausole contrattuali, deleghe, RSU, patti parasociali, consulenza legale: esistono proprio per i casi in cui la conversazione non basta. Una diffida scritta alle due di notte, sotto adrenalina, ti espone. Un atto formale preparato il mattino dopo, su fatti verificati, ti protegge.
+
 ---
 
 ## Le nove schede tascabili
 
-Ogni scheda riassume una delle nove fratture viste nel libro su tre livelli: **Io** (il segnale nel corpo), **L'altro** (il punto cieco relazionale) e **Il processo** (la mossa concreta sul tavolo).
+Ogni scheda riassume una delle nove fratture viste nel libro su tre livelli: **Io** (il segnale nel corpo), **L'altro** (il punto cieco relazionale) e **Il processo** (la mossa concreta sul tavolo). Chiude ogni scheda la coppia di frasi del capitolo: quella che ha chiuso la stanza e quella che l'ha riaperta.
 
 ### Scheda 1 — Il controllo vissuto come sfiducia
 *Riferimento: Capitolo 1 — Andrea e Luca, Omnia Servizi Direzionali*
@@ -2610,7 +2618,7 @@ Ogni scheda riassume una delle nove fratture viste nel libro su tre livelli: **I
 * **Io:** riconosci la tensione (mandibola, calore al viso, voglia di chiudere subito la discussione) come difesa del tuo ruolo, non come prova di malafede altrui.
 * **L'altro:** chi chiede un controllo può temere di esporsi su una cifra importante senza avere gli stessi elementi che hai tu.
 * **Il processo:** separa il livello di relazione dai numeri; isola le sole voci dubbie, fissa un budget e una scadenza per la verifica e scrivi la regola per le decisioni future.
-* **Domanda:** «Quale rischio concreto stai cercando di evitare, e quali dati mancano ancora prima di decidere?»
+* **D'istinto → In processo:** «Non si fida più di me e mi sta screditando davanti a tutti.» → «Quale rischio concreto sta cercando di evitare, e quali dati mancano ancora sul tavolo?»
 
 ### Scheda 2 — Il sollievo che sposta il carico
 *Riferimento: Capitolo 2 — Sara, Davide e Marta, O.M.P. Precision*
@@ -2619,7 +2627,7 @@ Ogni scheda riassume una delle nove fratture viste nel libro su tre livelli: **I
 * **Io:** distingui ciò che ti fa stare meglio adesso (piacevole) da ciò che risolve il turno (utile). Il sollievo segnala la fine del tuo imbarazzo, non la fine del problema.
 * **L'altro:** chi ha una difficoltà personale ha bisogno di supporto chiaro dentro regole trasparenti; chi eredita il turno dopo ha diritto di sapere subito se resta scoperto.
 * **Il processo:** applica le **tre caselle del rinvio** prima di chiudere la porta: chi copre oggi, entro quale data e ora si riapre la pratica, chi altro va avvisato subito (a partire da chi ha aperto la segnalazione).
-* **Domanda:** «Sulla pratica ci torniamo lunedì, ma il lavoro continua: chi copre oggi, e chi lo deve sapere?»
+* **D'istinto → In processo:** «Stai tranquillo, per oggi non metto niente a verbale. Vai a casa, ci pensiamo lunedì.» → «Sul verbale ci torniamo lunedì. Adesso però il turno continua: chi firma i collaudi di oggi prima che parta il bilico?»
 
 ### Scheda 3 — Il panico prima della risposta
 *Riferimento: Capitolo 3 — Marco Vantini, NexSys*
@@ -2628,7 +2636,7 @@ Ogni scheda riassume una delle nove fratture viste nel libro su tre livelli: **I
 * **Io:** il corpo può reagire con un allarme simile davanti a un buco di cassa reale e davanti a una revoca solo immaginata. La stretta allo stomaco conferma il carico presente, non l'esito futuro.
 * **L'altro:** un rinvio istruttorio o una richiesta documentale può dipendere da una regola di conformità interna, non da un rifiuto già deciso.
 * **Il processo:** usa il **filtro a tre colonne** (*fatto presente · rischio plausibile · esito dato per certo*); cancella dalle bozze ogni frase nata dalla terza colonna e sospendi l'invio finché non hai la risposta alla verifica.
-* **Domanda:** «Che cosa manca, esattamente, perché possiate decidere?»
+* **D'istinto → In processo:** «È finita, martedì ci chiudono i fidi. Mando la diffida prima che mi affondino.» → «Che cosa manca, esattamente, sulla perizia perché il Comitato possa decidere martedì?»
 
 ### Scheda 4 — La promessa impossibile e la rabbia di reparto
 *Riferimento: Capitolo 4 — Silvano e Fabio, O.M.P. Precision*
@@ -2637,16 +2645,16 @@ Ogni scheda riassume una delle nove fratture viste nel libro su tre livelli: **I
 * **Io:** il calore della rabbia segnala che è stato toccato un limite reale del lavoro; colpire la persona invece del vincolo fa pagare il conto (fermi, testimoni, torto spostato) al tuo stesso reparto.
 * **L'altro:** dietro una firma azzardata possono esserci mesi di portafoglio vuoto, pressione sui volumi e paura di perdere il cliente, non per forza un piano contro di te.
 * **Il processo:** usa la scheda **Limite vs Posizione**. Metti sul tavolo i limiti fisici e legali come dati fissi (ore macchina, velocità di taglio, riposo settimanale) e tratta sulle posizioni (pre-serie, lotti parziali, date, penali).
-* **Domanda:** «Quanto ti serve davvero subito, e con quali risorse lo facciamo senza superare i limiti?»
+* **D'istinto → In processo:** «Hai promesso l'impossibile per il tuo premio: prendi le carte e sparisci.» → «Quanti pezzi ti servono davvero subito, e con quali ore li facciamo?»
 
 ### Scheda 5 — La prima delega e il riflesso del «faccio prima io»
-*Riferimento: Capitolo 5 — Andrea ed Enrico, Omnia Servizi Direzionali*
+*Riferimento: Capitolo 5 — Luca Marangon ed Enrico De Marchi, Omnia Servizi Direzionali*
 
 * **Quando scatta:** un collaboratore consegna un lavoro con parametri sbagliati sotto scadenza, e senti la spinta a strappargli tutto di mano e rifarlo di notte.
 * **Io:** riprenderti il file calma subito l'ansia da controllo, ma trasforma un errore correggibile in una dipendenza permanente da una sola persona.
 * **L'altro:** chi riceve un compito non può indovinare vincoli, tassi o prassi che vivono solo nella tua testa dopo anni di mestiere.
 * **Il processo:** compila la **scheda dei vincoli** prima di delegare (risultato, vincoli con la loro fonte, che cosa decide da solo, controllo a metà, due domande prima di riprenderti il lavoro). Se l'errore nasce da un vincolo mai dato per iscritto, correggi insieme e restituisci la firma.
-* **Domanda:** «Questo vincolo non te l'avevo messo per iscritto: eccolo. Lo correggi tu e mi dici che cosa ti serve per la prossima volta?»
+* **D'istinto → In processo:** «Faccio prima a farlo io.» → «Il tasso è scritto qui, su questa riga. Cambialo tu e dimmi che cosa ti serve per non sbagliarlo la prossima volta.»
 
 ### Scheda 6 — Due tabelle vere, una perdita sola
 *Riferimento: Capitolo 6 — Valerio e Claudio, O.M.P. e LogiDistretto*
@@ -2655,7 +2663,7 @@ Ogni scheda riassume una delle nove fratture viste nel libro su tre livelli: **I
 * **Io:** nota quanto l'attaccamento al tuo premio o al tuo budget ti spinga a vedere solo i vantaggi del tuo file e solo gli errori di quello altrui.
 * **L'altro:** il collega non difende un capriccio; spesso difende un altro indicatore su cui l'azienda lo valuta.
 * **Il processo:** chiudi i file separati e compila la **scheda del costo completo** su un solo schermo (acquisto + conformità + magazzino + impatto in produzione). Se i premi dei due reparti si danneggiano a vicenda, porta il nodo in direzione.
-* **Domanda:** «Il mio foglio misura una cosa e il tuo un'altra: quali righe mettiamo nello stesso conto per vedere il saldo reale?»
+* **D'istinto → In processo:** «I miei numeri escono dal gestionale e sono inattaccabili: il disordine sul piazzale è un problema tuo.» → «Il mio foglio misura il prezzo d'acquisto e il tuo il magazzino: mettiamo le due righe nello stesso conto e vediamo cosa ci manca ancora.»
 
 ### Scheda 7 — La promessa taciuta che si spezza
 *Riferimento: Capitolo 7 — Marta e Gianluca Moretti, O.M.P. Precision*
@@ -2664,7 +2672,7 @@ Ogni scheda riassume una delle nove fratture viste nel libro su tre livelli: **I
 * **Io:** l'esclusione può pesare nel corpo come una ferita reale; il ritiro silenzioso però logora il tuo mestiere prima ancora di colpire l'azienda.
 * **L'altro:** un nuovo responsabile arrivato da fuori può avere competenze complementari alle tue e bisogno del tuo presidio tecnico per non fare danni.
 * **Il processo:** usa la **mappa del patto esplicito**. Separa le aspettative verbali dal valore concreto che reggi ogni giorno e porta al tavolo richieste verificabili (autorità di firma, inquadramento, tempo protetto) con una scadenza di risposta.
-* **Domanda:** «Lasciamo fuori le promesse a voce: che cosa reggo ogni giorno, con quale autorità scritta e con quale riconoscimento?»
+* **D'istinto → In processo:** «Ventidue anni buttati: me ne vado senza dire niente e vediamo come fanno senza di me.» → «Lasciamo fuori le promozioni morali. Qui sul tavolo c'è un punto tecnico preciso: chi ha l'autorità scritta di fermare le macchine quando le quote scappano, e con quale inquadramento?»
 
 ### Scheda 8 — Il gelo tra soci alla pari
 *Riferimento: Capitolo 8 — Andrea e Luca, Omnia Servizi Direzionali*
@@ -2673,7 +2681,7 @@ Ogni scheda riassume una delle nove fratture viste nel libro su tre livelli: **I
 * **Io:** la stanchezza accumulata fa leggere ogni vuoto come un tradimento; scrivere di notte con terzi in copia rischia di trasformare una crisi gestibile in un contenzioso.
 * **L'altro:** dietro una porta chiusa o un biglietto sbrigativo può esserci un limite fisico o familiare che l'altro non si sente più al sicuro di nominare davanti a te.
 * **Il processo:** applica le **quattro verifiche prima di scrivere a un socio** (telecamera, punto cieco, voce prima della copia conoscenza, carichi sul tavolo). Fissa un controllo periodico breve sulla tenuta dei carichi e regole chiare per gestire gli stalli.
-* **Domanda:** «L'urgenza l'ho chiusa io. Prima di scrivere a chiunque, vediamoci da soli: che cosa è successo, e che carico reggiamo davvero?»
+* **D'istinto → In processo:** «Prendo atto del tuo disimpegno e convoco d'urgenza il consiglio, con il commercialista in copia.» → «Ieri ho chiuso io il bando alle 23:44. Domattina alle sette e mezza ci vediamo da soli in ufficio per capire che cosa è successo e come reggiamo i carichi.»
 
 ### Scheda 9 — Il cinismo di reparto
 *Riferimento: Capitolo 9 — Dario, Sara e la direzione, O.M.P. Precision*
@@ -2682,25 +2690,7 @@ Ogni scheda riassume una delle nove fratture viste nel libro su tre livelli: **I
 * **Io:** se guidi, controlla l'irritazione di vederti smontato in pubblico; se lavori in reparto, verifica se il sarcasmo ti sta proteggendo da una delusione o ti sta bloccando una trattativa concreta.
 * **L'altro:** il cinismo di fabbrica nasce spesso da promesse mancate e contraddizioni materiali accumulate negli anni, non da cattiva volontà.
 * **Il processo:** applica le **quattro verifiche prima di chiedere fiducia**: nomina i debiti aperti, elimina le contraddizioni visibili tra spese e manutenzioni, sostituisci gli slogan con date, cifre e verifiche mensili sui numeri reali.
-* **Domanda:** «Mettiamo via le slide: quali conti aperti possiamo chiudere con date verificabili?»
-
----
-
-## Le nove frasi che chiudono la stanza — e come riscriverle
-
-Le parole usate sotto tensione non descrivono soltanto il conflitto: spesso lo producono. Quando una frase chiude la porta alla verifica, l'altra persona smette di guardare il problema e comincia a difendere se stessa. Ecco le nove che hai già sentito nel libro, una per capitolo, accanto alla frase che ha riaperto la stanza.
-
-| Cap. | D'istinto | Che cosa rompe | In processo |
-| :---: | :--- | :--- | :--- |
-| **1** | «Non si fida più di me e mi sta screditando davanti a tutti.» | Trasforma una richiesta di verifica in un'accusa da respingere. | «Quale rischio concreto sta cercando di evitare, e quali dati mancano ancora sul tavolo?» |
-| **2** | «Stai tranquillo, per oggi non metto niente a verbale. Vai a casa, ci pensiamo lunedì.» | Ti dà sollievo subito e lascia scoperto il turno dopo. | «Sul verbale ci torniamo lunedì. Adesso però il turno continua: chi firma i collaudi di oggi prima che parta il bilico?» |
-| **3** | «È finita, martedì ci chiudono i fidi. Mando la diffida prima che mi affondino.» | Tratta un rinvio come un rifiuto, e rischia di provocarlo. | «Che cosa manca, esattamente, sulla perizia perché il Comitato possa decidere martedì?» |
-| **4** | «Hai promesso l'impossibile per il tuo premio: prendi le carte e sparisci.» | Colpisce la persona invece del vincolo e sposta il torto dalla tua parte. | «Quanti pezzi ti servono davvero subito, e con quali ore li facciamo?» |
-| **5** | «Faccio prima a farlo io.» | Trasforma un errore correggibile in dipendenza dal fondatore. | «Il tasso è scritto qui, su questa riga. Cambialo tu e dimmi che cosa ti serve per non sbagliarlo la prossima volta.» |
-| **6** | «I miei numeri escono dal gestionale e sono inattaccabili: il disordine sul piazzale è un problema tuo.» | Usa una tabella vera ma parziale come una clava. | «Il mio foglio misura il prezzo d'acquisto e il tuo il magazzino: mettiamo le due righe nello stesso conto e vediamo cosa ci manca ancora.» |
-| **7** | «Ventidue anni buttati: me ne vado senza dire niente e vediamo come fanno senza di me.» | Lascia il valore del tuo lavoro senza una riga scritta. | «Lasciamo fuori le promozioni morali. Qui sul tavolo c'è un punto tecnico preciso: chi ha l'autorità scritta di fermare le macchine quando le quote scappano, e con quale inquadramento?» |
-| **8** | «Prendo atto del tuo disimpegno e convoco il consiglio straordinario con il commercialista in copia.» | Chiude ogni uscita dignitosa e spinge l'altro verso l'avvocato. | «Ieri ho chiuso io il bando alle 23:44. Domattina alle sette e mezza ci vediamo da soli in ufficio per capire che cosa è successo e come reggiamo i carichi.» |
-| **9** | «È il solito disfattismo di chi rema contro» / «Tanto ci fregano un'altra volta: lasciamoli fare da soli.» | Da una parte zittisce chi segnala le contraddizioni, dall'altra rinuncia a trattare. | «Mettiamo via le slide e guardiamo i tre conti aperti: i premi bloccati, gli aspiratori e le consegne del mese. Che cosa possiamo mettere per iscritto con date verificabili?» |
+* **D'istinto → In processo:** «È il solito disfattismo di chi rema contro» / «Tanto ci fregano un'altra volta: lasciamoli fare da soli.» → «Mettiamo via le slide e guardiamo i tre conti aperti: i premi bloccati, gli aspiratori e le consegne del mese. Che cosa possiamo mettere per iscritto con date verificabili?»
 
 ---
 
@@ -2712,7 +2702,7 @@ Le parole usate sotto tensione non descrivono soltanto il conflitto: spesso lo p
 | **2** | Richiamo evitato e carico spostato | Nodo allo stomaco, poi sollievo fittizio | Valenza vs utilità, coping, evitamento e ricompensa del sollievo *(Tamir, Lazarus & Folkman, Vervliet)* | Questa decisione mi sta dando un sollievo immediato o sta risolvendo la situazione materiale? | Le tre caselle del rinvio |
 | **3** | Mail ambigua e cassa scoperta | Cuore in gola, fitta acida, insonnia | Cervello predittivo applicato alle emozioni, stress e incertezza *(Barrett, de Berker)* | A che cosa sta reagendo il mio corpo adesso: a un fatto presente, a un rischio plausibile o a un esito che sto dando per accertato? | Filtro a tre colonne |
 | **4** | Promessa commerciale e macchina satura | Calore dietro la nuca, fischio alle orecchie | Rabbia e colpa volontaria, errore fondamentale di attribuzione *(Lazarus)* | Questa rabbia mi sta spingendo a colpire un colpevole o a difendere un limite reale del lavoro? | Scheda Limite vs Posizione |
-| **5** | Prima delega e ripresa del controllo | Aria ferma in gola, mandibola chiusa | Appraisal, risorse percepite, asimmetria nel giudicare sé e gli altri, sollievo che sposta il costo *(Lazarus; cfr. Capitolo 2)* | Sto correggendo un errore che non posso lasciare passare, o sto togliendo il lavoro per far scendere la mia ansia? | Scheda dei vincoli |
+| **5** | Prima delega e ripresa del controllo | Aria ferma in gola, mandibola chiusa | Maledizione della conoscenza, conoscenza tacita, sollievo che sposta il costo *(Camerer, Loewenstein & Weber; Polanyi; cfr. Capitoli 1-2)* | Sto correggendo un errore che non posso lasciare passare, o sto togliendo il lavoro per far scendere la mia ansia? | Scheda dei vincoli |
 | **6** | Dati parziali e incentivi opposti | Gola chiusa, battito al collo | WYSIATI, euristica dell'affetto, incentivi disallineati *(Kahneman, Slovic, Watzlawick)* | Sto usando questo dato per capire quanto costa davvero all'azienda, o per vincere una battaglia di reparto? | Scheda del costo completo |
 | **7** | Riconoscenza negata e patto taciuto | Peso freddo allo sterno, ginocchia deboli | Contratto psicologico, dolore sociale, perdita irrevocabile *(Rousseau, Eisenberger & Lieberman, Lazarus)* | Sto ancora aspettando il conto di una promessa che nessuno ha firmato, o sto trattando il valore reale del mio lavoro? | Mappa del patto esplicito |
 | **8** | Assenza del socio sotto scadenza | Mandibola chiusa, calore alle tempie | Percezione immediata di causalità, asimmetria attore-osservatore, colpa vs limite *(Michotte, Kahneman, Lazarus)* | Sto leggendo la fatica o il limite dell'altro come un tradimento deliberato nei miei confronti? | Quattro verifiche prima di scrivere a un socio |
