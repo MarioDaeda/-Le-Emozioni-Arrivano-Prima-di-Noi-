@@ -256,17 +256,17 @@ Silvano prese la penna e girò la scheda dei tempi ciclo sul retro, dove aveva s
 
 «E allora?»
 
-«Manca una riga. L'utensile. Sul grado 5 le placchette e le frese le consumo pezzo per pezzo: cinquemilaseicento euro sull'ordine, li ho stimati sul consumo di novembre. Nel tuo foglio sono finiti nelle spese generali. Non sono spese generali: sono materia che brucio per fare i tuoi pezzi.»
+«Mancano due righe. Sei ore per il primo piazzamento e la taratura, a ottantaquattro euro l'ora: cinquecentoquattro euro. Poi c'è l'utensile. Sul grado 5 le placchette e le frese le consumo pezzo per pezzo: cinquemilaseicento euro sull'ordine, li ho stimati sul consumo di novembre. Nel tuo foglio sono finiti nelle spese generali. Non sono spese generali: sono materia che brucio per fare i tuoi pezzi.»
 
 Fabio prese la penna e fece la sottrazione sull'angolo del taccuino. Rimase con la punta appoggiata sulla carta.
 
-«Quarantasettemilaseicento,» disse. «Trentaquattro per cento.»
+«Quarantasettemilanovantasei,» disse. «Trentatré virgola sessantaquattro per cento.»
 
-«Trentaquattro,» confermò Silvano. «E se perdiamo il prezzo pieno scendiamo appena sotto il trentadue.»
+«Trentaquattro, arrotondato,» confermò Silvano. «E se perdiamo il prezzo pieno con lo sconto intero scendiamo sotto il trentadue.»
 
 Sara scrisse la cifra sotto l'intestazione COSA, poi alzò la testa.
 
-«La direzione ci ha già dato una soglia del trentacinque per cento sui nuovi ordini speciali: i numeri aggiornati li portiamo oggi all'amministratore, decide lui se firmare al trentaquattro o rinegoziare il prezzo. Io porto la proposta di procedura: nessuna offerta con penali esce senza la firma di fattibilità dell'officina.»
+«La direzione ci ha già dato una soglia del trentacinque per cento sui nuovi ordini speciali: i numeri aggiornati li portiamo oggi all'amministratore, deve autorizzare la proposta di addendum e dirci fin dove possiamo scendere sul prezzo. Io porto la proposta di procedura: nessuna offerta con penali esce senza la firma di fattibilità dell'officina.»
 
 Fabio guardò l'orologio e si alzò. «Sono le due, a Stoccarda rientrano dalla pausa adesso. Esco e chiamo.»
 
@@ -286,9 +286,9 @@ Sara scrisse. Chi, cosa, entro quando, chi lo sa.
 
 Quando ebbero finito, sul foglio di carta da pacchi c'erano quattro righe e quattro punti ancora scoperti.
 
-**Quello che si poteva decidere subito.** Fabio manda la proposta di addendum al cliente entro mercoledì 3 per la risposta di venerdì 5, con dentro la clausola che il rischio sulla prima tranche è dichiarato. Silvano mette in macchina i quaranta pezzi sull'isola 4 — l'unica con la testa sana — azzerando quasi del tutto la riserva guasti di reparto e spostando di un giorno la coda dei supporti Apex per i piazzamenti, e prenota la sostituzione del cuscinetto dell'isola 3 per la fermata del 19 dicembre. Sara porta in approvazione all'amministratore i numeri aggiornati del margine e la procedura di fattibilità firmata dal capofficina prima di qualsiasi offerta con penali. Giovedì 4, alle sette, incontro con la RSU: presente Silvano, presente Fabio.
+**Quello che si poteva decidere subito.** Fabio prepara la proposta di addendum e, con il via libera dell'amministratore, la manda al cliente entro mercoledì 3 per la risposta di venerdì 5, con dentro la clausola che il rischio sulla prima tranche è dichiarato. Silvano mette in macchina i quaranta pezzi sull'isola 4 — l'unica con la testa sana — azzerando quasi del tutto la riserva guasti di reparto e spostando di un giorno la coda dei supporti Apex per i piazzamenti, e prenota la sostituzione del cuscinetto dell'isola 3 per la fermata del 19 dicembre. Sara porta in approvazione all'amministratore i numeri aggiornati del margine e la procedura di fattibilità firmata dal capofficina prima di qualsiasi offerta con penali. Giovedì 4, alle sette, incontro con la RSU: presente Silvano, presente Fabio.
 
-**Quello che restava scoperto.** L'amministratore non aveva ancora visto né i numeri al trentaquattro per cento né la regola di fattibilità. L'ufficio legale di Stoccarda poteva respingere l'addendum o pretendere uno sconto che portava la commessa sotto il trentadue per cento, e nessuno in quella stanza sapeva se l'ordine sarebbe partito davvero. E la frase sui turni e sul capofficina troppo stanco, quella Fabio non l'aveva ritirata: aveva detto che l'aveva detta perché Silvano gli aveva dato del criminale davanti a tutto il reparto, che è una spiegazione e non è una scusa.
+**Quello che restava scoperto.** L'amministratore non aveva ancora visto né i numeri al trentaquattro per cento né la regola di fattibilità. L'ufficio legale di Stoccarda poteva respingere l'addendum o pretendere uno sconto che portava la commessa sotto il trentadue per cento, e nessuno in quella stanza sapeva a quali condizioni avrebbero dovuto eseguire l'ordine già preso. E la frase sui turni e sul capofficina troppo stanco, quella Fabio non l'aveva ritirata: aveva detto che l'aveva detta perché Silvano gli aveva dato del criminale davanti a tutto il reparto, che è una spiegazione e non è una scusa.
 
 Silvano non gliela chiese. Uscì dalla sala con le sue copie sotto il braccio e le spalle che tiravano ancora.
 
@@ -314,7 +314,7 @@ Prendi un foglio e dividilo in quattro righe prima di aprire la porta:
 
 3. **Costo della mia reazione.** Scrivi in una riga che cosa rischi di rompere tu se alzi i toni o sbatti i fogli (ore perse, testimoni, procedimento disciplinare, perdita di credibilità). Quel conto lo paghi tu, non chi hai davanti.
 
-4. **Domanda di apertura.** Prepara una sola domanda che sposti subito la conversazione sulla riga 2: *«Quale quota serve davvero subito, e su quali vincoli possiamo trattare?»*
+4. **Domanda di apertura.** Prepara una sola domanda che sposti subito la conversazione sulla riga 2: *«Quale quota serve davvero subito, e che cosa possiamo spostare tra lotti e date?»*
 
 In riunione metti sul tavolo la riga 1 come dato fisso e apri la riga 2 come terreno di scambio. Valuta il risultato da ciò che hai reso verificabile, anche se poi la trattativa non si chiude come volevi.
 

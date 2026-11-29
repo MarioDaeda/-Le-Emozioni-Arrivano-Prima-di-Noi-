@@ -196,7 +196,9 @@ Valerio prese la penna e controllò i conti sul bordo del taccuino. «Quarantase
 
 Sul tavolo fissarono quattro punti operativi e lasciarono chiari quelli ancora aperti.
 
-**Quello che partiva subito.** Stop agli ordini ulteriori alla Sebina e trattativa per il reso o il cambio delle partite inadatte. Entro venerdì pomeriggio, verifica congiunta nelle campate 4 e 5, con Valerio, Claudio e Silvano insieme. Da una parte i fasci recuperabili con una sgrossatura; dall'altra quelli da rendere. Richiesta di conferma scritta e di un lotto prova alle Trafilerie Venete. Infine la scheda unica di costo sul gestionale di rete, obbligatoria prima di chiudere qualsiasi nuovo fornitore. Valerio ritirò la mail ai suoi buyer: le tabelle degli acquisti sarebbero passate da quella scheda, senza presentazioni separate in comitato.
+**Quello che partiva subito.** Stop agli ordini ulteriori alla Sebina e trattativa per il reso o il cambio delle partite inadatte. Entro venerdì pomeriggio, verifica congiunta nelle campate 4 e 5, con Valerio, Claudio e Silvano insieme. Da una parte i fasci recuperabili con una sgrossatura; dall'altra quelli da rendere.
+
+Richiesta di conferma scritta e di un lotto prova alle Trafilerie Venete. Infine la scheda unica di costo sul gestionale di rete, obbligatoria prima di chiudere qualsiasi nuovo fornitore. Valerio ritirò la mail ai suoi buyer: le tabelle degli acquisti sarebbero passate da quella scheda, senza presentazioni separate in comitato.
 
 **Quello che restava scoperto.** La chiusura anticipata con la Sebina poteva aprire un contenzioso sulle forniture già in corso. Gli ottantaquattro bancali, poi, sarebbero rimasti in corsia finché il fornitore non avesse accettato il reso, e nessuno aveva ancora deciso se la sgrossatura dei fasci recuperabili l'avrebbe pagata O.M.P. o LogiDistretto. Il prezzo delle Trafilerie Venete era ancora una simulazione da confermare in trattativa. E la revisione dei premi di risultato restava sulla scrivania degli amministratori, senza garanzia di approvazione prima della primavera.
 

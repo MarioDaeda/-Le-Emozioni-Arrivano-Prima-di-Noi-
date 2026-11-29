@@ -68,7 +68,7 @@ Sara si fermò a due passi, stringendo il cappotto. «Nessuna lettera, Dario. Vo
 
 Dario fece una mezza risata dal naso. «Smontare cosa? Le slide col nome dell'uccello che risorge? O la borraccia da quattro euro?»
 
-«Non era solo una borraccia,» rispose Sara, e la stanchezza le incrinò la voce. «Sono quattro mesi che qui dentro si combatte per tenere in piedi le consegne e gli stipendi. Marta a gennaio ha firmato per seguire i ragazzi sulla metrologia; Silvano è al suo ultimo mese prima della pensione e sta reggendo il titanio; Moretti sta rimettendo in fila gli audit tedeschi. C'era bisogno di ripartire, e tu con una battuta hai rimesso tutto il reparto contro.»
+«Non era solo una borraccia,» rispose Sara, e la stanchezza le incrinò la voce. «Sono quattro mesi che qui dentro si combatte per tenere in piedi le consegne e gli stipendi. Marta a gennaio ha firmato l'istruzione sul fermo macchina; Silvano è al suo ultimo mese prima della pensione e sta reggendo il titanio; Moretti sta rimettendo in fila gli audit tedeschi. C'era bisogno di ripartire, e tu con una battuta hai rimesso tutto il reparto contro.»
 
 Dario aspirò l'ultima boccata, spense il mozzicone sul bordo del fusto e lo infilò nel posacenere di latta appeso al pilastro. Poi fece un passo verso di lei. Il tono ironico sparì del tutto.
 

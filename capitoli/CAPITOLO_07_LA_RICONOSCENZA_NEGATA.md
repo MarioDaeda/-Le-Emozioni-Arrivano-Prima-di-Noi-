@@ -58,7 +58,9 @@ Sabato pomeriggio, ore 15:20.
 
 Sull'argine sterrato del canale l'aria era umida e ferma. L'acqua scura scorreva pesante verso le griglie della centrale, e i platani spogli sparivano a metà tronco nella nebbia.
 
-Marta sedeva sulla panchina di pietra dentro il giaccone impermeabile, il cappuccio tirato su e le mani affondate nelle tasche. Accanto a lei sedeva suo padre Gianni, settantaquattro anni, cappotto vecchio chiuso fino al collo, berretto di lana scura. Trentasette anni di tornio parallelo prima della pensione. Le nocche gonfie d'artrite, e un filo di tosse secca che tornava a intervalli regolari.
+Marta sedeva sulla panchina di pietra dentro il giaccone impermeabile, il cappuccio tirato su e le mani affondate nelle tasche. Accanto a lei sedeva suo padre Gianni, settantaquattro anni, cappotto vecchio chiuso fino al collo, berretto di lana scura. Trentasette anni di tornio parallelo prima della pensione.
+
+Le nocche gonfie d'artrite, e un filo di tosse secca che tornava a intervalli regolari.
 
 Marta aveva gli occhi rossi e parlava guardando l'acqua.
 
@@ -100,7 +102,7 @@ Qui sta il bivio decisivo. Quel peso freddo nello sterno di Marta non stava ment
 
 Se nessuno guarda in faccia il contratto psicologico tradito, in officina nasce il guasto più costoso e più difficile da misurare: il **disimpegno silenzioso**. La persona resta formalmente al suo posto, ma ritira la propria intelligenza dal reparto. Smette di sentire la vibrazione che precede la rottura di una fresa, smette di correggere i ragazzi, smette di avvertire il nuovo arrivato prima che inciampi.
 
-È una rivincita che si ritorce prima di tutto su chi la pratica. Ti fa restare ogni giorno dentro un posto che disprezzi. E logora l'unica cosa che l'azienda non può comprare né toglierti: la padronanza del tuo lavoro.
+Questo ritiro può ritorcersi anche contro chi lo pratica. Ti fa restare ogni giorno dentro un posto che disprezzi. E logora l'unica cosa che l'azienda non può comprare né toglierti: la padronanza del tuo lavoro.
 
 ## La mappa minima
 
@@ -190,7 +192,7 @@ Non era tornata la fiducia di prima, e forse non sarebbe tornata mai più nella 
 
 Una promessa non mantenuta brucia: una promozione sfumata, un incarico dato a un esterno, un sacrificio non riconosciuto. Se senti salire la spinta a chiuderti nel silenzio o a «tirare i remi in barca», fermati. Prendi un foglio prima di decidere qualsiasi mossa. Quattro righe per passare dal credito morale al negoziato concreto.
 
-1. **La promessa taciuta che si è rotta.** Scrivi con onestà che cosa ti aspettavi in cambio della tua fedeltà o delle tue ore extra, e controlla se esiste un documento firmato che lo preveda. Se esiste solo a voce, chiamalo per nome: era un'aspettativa, non un contratto.
+1. **La promessa e ciò che ti aspettavi.** Che cosa ti era stato detto, da chi e con quali parole? Che cosa avevi dedotto tu? Se esiste un documento, rileggi il passaggio che riguarda il tuo ruolo.
 
 2. **Il valore che oggi reggi da solo.** Elenca due o tre attività critiche che l'azienda dà per scontate e che oggi stanno in piedi grazie alla tua esperienza (controlli, clienti difficili, guasti risolti fuori turno, formazione informale).
 

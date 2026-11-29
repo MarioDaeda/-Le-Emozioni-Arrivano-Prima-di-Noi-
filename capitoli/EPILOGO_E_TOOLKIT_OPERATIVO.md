@@ -10,11 +10,13 @@ All'inizio avevamo messo a confronto due idee di impresa. Il **Modello A** tratt
 
 Dopo nove capitoli, il filo che li tiene insieme sta in tre punti semplici.
 
-1. **Il tuo corpo ha ragione su come stai.** La mandibola serrata di Andrea, il nodo allo stomaco di Sara, la fitta acida di Marco, il calore dietro la nuca di Silvano, il peso freddo nello sterno di Marta: nessuno di questi segnali è inventato. Registrano un carico, un conflitto di valori, una scadenza o una frattura reale. Ignorarli non li fa sparire; li sposta sul turno dopo.
+1. **Il tuo corpo ha ragione su come stai.** La mandibola serrata di Andrea, il nodo allo stomaco di Sara, la fitta acida di Marco, il calore dietro la nuca di Silvano, il peso freddo nello sterno di Marta: nessuno di questi segnali è inventato. Ti dicono che qualcosa ti pesa. Per capire se c'entrano il carico di lavoro, una scadenza o una promessa mancata, devi tornare ai fatti. Ignorarli non li fa sparire; li sposta sul turno dopo.
 
 2. **La storia che costruisci sopra quel segnale va verificata.** La tensione fisica ti avvisa che qualcosa conta, ma non dimostra che il tuo socio voglia screditarti, che la banca abbia già detto di no, che un collega ti stia sabotando o che la tua ansia sia un buon motivo per riprenderti tutto il lavoro. «Tu no» significa questo: il segnale è reale, la sentenza che ne ricavi a caldo spesso non è ancora accertata.
 
-3. **Il margine sta nello spazio tra il segnale e la mossa.** Guidare un'impresa o un reparto non significa restare freddi davanti a una crisi. Significa fermarsi abbastanza a lungo da accendere la telecamera sui fatti, cercare che cosa manca dallo schermo e portare sul tavolo una domanda di processo al posto di una condanna.
+3. **Il margine sta nello spazio tra il segnale e la mossa.** Guidare un'impresa o un reparto non significa restare freddi davanti a una crisi.
+
+Significa fermarsi abbastanza a lungo da accendere la telecamera sui fatti, cercare che cosa manca dallo schermo e portare sul tavolo una domanda di processo al posto di una condanna.
 
 Gli strumenti che seguono raccolgono quel margine in forma rapida, da tenere sulla scrivania o in tasca quando la stanza si scalda.
 
@@ -66,7 +68,7 @@ Fermarsi in tempo non serve a farsi schiacciare, né a inseguire un accordo con 
 
 ## Le nove schede tascabili
 
-Ogni scheda riassume una delle nove fratture viste nel libro su tre livelli: **Io** (il segnale nel corpo), **L'altro** (il punto cieco relazionale) e **Il processo** (la mossa concreta sul tavolo). Chiude ogni scheda la coppia di frasi del capitolo: la frase, o il pensiero, che ha chiuso la stanza e quella che l'ha riaperta.
+Ogni scheda riassume una delle nove fratture viste nel libro su tre livelli: **Io** (il segnale nel corpo), **L'altro** (il punto cieco relazionale) e **Il processo** (la mossa concreta sul tavolo). Ogni scheda si chiude con due esempi: la reazione d'istinto e una domanda che puoi usare per riaprire il confronto.
 
 ### Scheda 1 — Il controllo vissuto come sfiducia
 *Riferimento: Capitolo 1 — Andrea e Luca, Omnia Servizi Direzionali*
@@ -100,7 +102,7 @@ Ogni scheda riassume una delle nove fratture viste nel libro su tre livelli: **I
 *Riferimento: Capitolo 4 — Silvano e Fabio, O.M.P. Precision*
 
 * **Quando scatta:** le vendite portano un ordine con tempi e penali incompatibili con la capacità delle macchine, e in officina esplode la voglia di punire il colpevole.
-* **Io:** il calore della rabbia segnala che è stato toccato un limite reale del lavoro; colpire la persona invece del vincolo fa pagare il conto (fermi, testimoni, torto spostato) al tuo stesso reparto.
+* **Io:** quando senti salire la rabbia, chiediti quale limite temi sia stato superato. Con quale dato puoi verificarlo?
 * **L'altro:** dietro una firma azzardata possono esserci mesi di portafoglio vuoto, pressione sui volumi e paura di perdere il cliente, non per forza un piano contro di te.
 * **Il processo:** usa la scheda **Limite vs Posizione**. Metti sul tavolo i limiti fisici e legali come dati fissi (ore macchina, velocità di taglio, riposo settimanale) e tratta sulle posizioni (pre-serie, lotti parziali, date, penali).
 * **D'istinto → In processo:** «Hai promesso l'impossibile per il tuo premio: prendi le carte e sparisci.» → «Quanti pezzi ti servono davvero subito, e con quali ore li facciamo?»
@@ -110,7 +112,7 @@ Ogni scheda riassume una delle nove fratture viste nel libro su tre livelli: **I
 
 * **Quando scatta:** un collaboratore consegna un lavoro con parametri sbagliati sotto scadenza, e senti la spinta a strappargli tutto di mano e rifarlo di notte.
 * **Io:** riprenderti il file calma subito l'ansia da controllo, ma trasforma un errore correggibile in una dipendenza permanente da una sola persona.
-* **L'altro:** chi riceve un compito non può indovinare vincoli, tassi o prassi che vivono solo nella tua testa dopo anni di mestiere.
+* **L'altro:** quale documento devo passargli e quale valutazione dobbiamo provare a fare insieme?
 * **Il processo:** compila la **scheda dei vincoli** prima di delegare (risultato, vincoli con la loro fonte, che cosa decide da solo, controllo a metà, due domande prima di riprenderti il lavoro). Se l'errore nasce da un vincolo mai dato per iscritto, correggi insieme e restituisci la firma.
 * **D'istinto → In processo:** «Faccio prima a farlo io.» → «Il tasso è scritto qui, su questa riga. Cambialo tu e dimmi che cosa ti serve per non sbagliarlo la prossima volta.»
 
@@ -129,7 +131,7 @@ Ogni scheda riassume una delle nove fratture viste nel libro su tre livelli: **I
 * **Quando scatta:** anni di dedizione e promesse verbali vengono smentiti da un organigramma nuovo, e sale la tentazione di chiudersi nel silenzio o nel disimpegno.
 * **Io:** l'esclusione può pesare nel corpo come una ferita reale; il ritiro silenzioso però logora il tuo mestiere prima ancora di colpire l'azienda.
 * **L'altro:** un nuovo responsabile arrivato da fuori può avere competenze complementari alle tue e bisogno del tuo presidio tecnico per non fare danni.
-* **Il processo:** usa la **mappa del patto esplicito**. Separa le aspettative verbali dal valore concreto che reggi ogni giorno e porta al tavolo richieste verificabili (autorità di firma, inquadramento, tempo protetto) con una scadenza di risposta.
+* **Il processo:** usa la **mappa del patto esplicito**. Distingui le parole che ti erano state dette da ciò che ne avevi dedotto. Descrivi il valore concreto che reggi ogni giorno e porta al tavolo richieste verificabili (autorità di firma, inquadramento, tempo protetto) con una scadenza di risposta.
 * **D'istinto → In processo:** «Ventidue anni buttati: me ne vado senza dire niente e vediamo come fanno senza di me.» → «Lasciamo fuori le promozioni morali. Qui sul tavolo c'è un punto tecnico preciso: chi ha l'autorità scritta di fermare le macchine quando le quote scappano, e con quale inquadramento?»
 
 ### Scheda 8 — Il gelo tra soci alla pari
@@ -164,7 +166,7 @@ Ogni scheda riassume una delle nove fratture viste nel libro su tre livelli: **I
 | **6** | Dati parziali e incentivi opposti | Gola chiusa, battito al collo | WYSIATI, euristica dell'affetto, incentivi disallineati *(Kahneman, Slovic, Watzlawick)* | Sto usando questo dato per capire quanto costa davvero all'azienda, o per vincere una battaglia di reparto? | Scheda del costo completo |
 | **7** | Riconoscenza negata e patto taciuto | Peso freddo allo sterno, ginocchia deboli | Contratto psicologico, dolore sociale, perdita irrevocabile *(Rousseau, Eisenberger & Lieberman, Lazarus)* | Sto ancora aspettando il conto di una promessa che nessuno ha firmato, o sto trattando il valore reale del mio lavoro? | Mappa del patto esplicito |
 | **8** | Assenza del socio sotto scadenza | Mandibola chiusa, calore alle tempie | Percezione immediata di causalità, asimmetria attore-osservatore, colpa vs limite *(Michotte, Kahneman, Lazarus)* | Sto leggendo la fatica o il limite dell'altro come un tradimento deliberato nei miei confronti? | Quattro verifiche prima di scrivere a un socio |
-| **9** | Retorica aziendale e sarcasmo operaio | Mascella ferma, nodo allo stomaco | Cinismo organizzativo, contratto psicologico, distanziamento *(Dean, Brandes & Dharwadkar, Rousseau, Lazarus & Folkman)* | Questo cinismo sta proteggendo da una nuova delusione, o sta impedendo di verificare se oggi esistono condizioni concrete su cui trattare? | Quattro verifiche prima di chiedere fiducia |
+| **9** | Retorica aziendale e sarcasmo operaio | Mascella ferma, nodo allo stomaco | Cinismo organizzativo, contratto psicologico, distanziamento *(Dean, Brandes & Dharwadkar, Rousseau, Lazarus & Folkman)* | Questo cinismo mi sta proteggendo da una nuova delusione, o sta impedendo di verificare se oggi esistono condizioni concrete su cui trattare? | Quattro verifiche prima di chiedere fiducia |
 
 ---
 

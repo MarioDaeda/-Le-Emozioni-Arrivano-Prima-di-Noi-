@@ -88,7 +88,7 @@ Nel 1946 lo psicologo belga Albert Michotte mostrò un fatto sorprendente sulla 
 
 Andrea non ha letto «ufficio vuoto + emicrania + allegati da caricare». Ha visto un tradimento deliberato.
 
-A rendere quella lettura ancora più rigida può intervenire una tendenza che abbiamo visto con Luca ed Enrico nel Capitolo 5, e che tra soci alla pari pesa di più: l'**asimmetria tra attore e osservatore**. Quando giudichi una tua mancanza o una tua durezza, hai davanti tutto il contesto interno — il sonno perso, la pressione delle banche, il peso della scadenza — e tendi a spiegarla con la situazione. Quando giudichi il tuo socio, vedi solo la sedia vuota e il biglietto: non hai accesso alla sua stanchezza, e così tendi a spiegare la sua assenza con il suo carattere (*disimpegnato, parassita, sleale*).
+A rendere quella lettura ancora più rigida può intervenire la stessa **asimmetria tra attore e osservatore** che abbiamo visto con Luca ed Enrico nel Capitolo 5. Della propria serata Andrea conosceva ogni ora passata sul portale. Di quella di Luca aveva visto la sedia vuota e letto il biglietto. Quanto fosse costato a Luca arrivare fino alle cinque, Andrea non glielo aveva chiesto.
 
 Qui entra il passaggio decisivo del modello di Richard Lazarus sulla responsabilità: **la differenza tra un limite e una colpa volontaria**. Lo stesso identico fatto — un bando da chiudere da soli a mezzanotte — produce due emozioni opposte a seconda della causa che gli attribuisci. Se lo leggi come scelta volontaria di un socio che si approfitta di te (*blame*), sale la rabbia punitiva e parte l'impulso di colpirlo. Se scopri che dietro c'era un cedimento fisico fuori dal suo controllo, la rabbia crolla e lascia posto a tutt'altro: allarme, senso di colpa, bisogno di capire.
 
@@ -154,7 +154,9 @@ Nella stanza scese un silenzio pesante. L'immagine di Luca aggrappato al lavandi
 
 Restarono seduti quasi un'ora, mentre fuori il piazzale si riempiva di macchine. Non ne uscì un abbraccio né una pace fatta: ne uscirono quattro misure concrete e due nodi lasciati aperti con chiarezza.
 
-**Quello che partiva subito.** Alle nove, mail congiunta a Zantedeschi e al revisore per ritirare la richiesta di convocazione del consiglio come disguido rientrato tra i soci. Luca si prendeva due giorni per gli accertamenti medici, mentre Enrico e lo studio esterno coprivano l'ordinario amministrativo. Istituzione di un'ora fissa ogni venerdì alle 16:30, a porte chiuse e senza schermi, per verificare carichi operativi e tenuta personale di entrambi. Regola secca e reciproca: nessuna comunicazione formale con terzi in copia su attriti interni senza un incontro a due prima.
+**Quello che partiva subito.** Alle nove, mail congiunta a Zantedeschi e al revisore per ritirare la richiesta di convocazione del consiglio come disguido rientrato tra i soci. Luca si prendeva due giorni per gli accertamenti medici, mentre Enrico e lo studio esterno coprivano l'ordinario amministrativo. Istituzione di un'ora fissa ogni venerdì alle 16:30, a porte chiuse e senza schermi, per verificare carichi operativi e tenuta personale di entrambi.
+
+Regola secca e reciproca: nessuna comunicazione formale con terzi in copia su attriti interni senza un incontro a due prima.
 
 **Quello che restava scoperto.** La fiducia tra i due soci restava incrinata, e nessuno dei due fece finta del contrario. Luca chiese di rivedere entro trenta giorni i patti parasociali con i rispettivi legali, introducendo un diritto di veto operativo sui nuovi carichi oltre la capacità della struttura e una clausola chiara di valutazione per uscire da un eventuale stallo al cinquanta per cento. Lo disse senza alzare la voce: «Proviamo fino all'estate. Se a luglio siamo tornati al ritmo di prima, ci sediamo a parlare di come separarci senza distruggere l'azienda.»
 

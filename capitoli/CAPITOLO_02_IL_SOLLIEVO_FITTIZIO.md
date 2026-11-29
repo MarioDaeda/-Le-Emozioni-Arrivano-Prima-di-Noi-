@@ -164,7 +164,9 @@ La prima: quanto è piacevole quello che sento adesso? La seconda: quanto mi ser
 
 In psicologia la prima riguarda la valenza edonica di uno stato emotivo, cioè come ti fa stare. La seconda riguarda la sua utilità rispetto a uno scopo. Sono due assi indipendenti, e la risposta alla prima non contiene la seconda.
 
-Il sollievo di Sara era reale. Il nodo allo stomaco era sceso davvero: il corpo registrava con esattezza che il disagio immediato nella stanza era appena finito. L'errore stava nel passo successivo, leggere quel segnale di tregua come la prova di aver risolto il problema operativo: *ho sistemato*.
+Il sollievo di Sara era reale. Il nodo allo stomaco era sceso davvero: il corpo registrava con esattezza che il disagio immediato nella stanza era appena finito.
+
+L'errore stava nel passo successivo, leggere quel segnale di tregua come la prova di aver risolto il problema operativo: *ho sistemato*.
 
 Chiamiamo **fittizio** quel sollievo per una ragione precisa: la sensazione nella pancia è vera, mentre la soluzione che sembra annunciare è finta.
 

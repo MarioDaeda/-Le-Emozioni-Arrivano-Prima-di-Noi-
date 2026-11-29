@@ -20,13 +20,13 @@ Così prendi la parola in riunione, sbatti una cartellina sul tavolo o ti chiudi
 
 Questo libro nasce per smontare l'idea che le emozioni siano «scorie» o difetti da correggere con la forza di volontà. Trattare un'emozione come un disturbo da spegnere è come pretendere che un centro a cinque assi fresi il titanio senza scaldarsi. Se ignori il calore, bruci il tagliente e mandi il pezzo a scarto.
 
-Nel concreto, le emozioni sono segnali utili, da verificare prima di fidarsene. Quando una reazione esplode in azienda, non hai davanti una malattia. Pensa alla rabbia di un capofficina, alla paura per la cassa che brucia o al cinismo di un operaio alla quarta convention aziendale. Hai davanti il sintomo di una frattura organizzativa: ruoli confusi, una promessa tradita, un vuoto di guida che nessuno nomina.
+Nel concreto, le emozioni sono segnali utili, da verificare prima di fidarsene. Quando una reazione esplode in azienda, non hai davanti una malattia. Pensa alla rabbia di un capofficina, alla paura per la cassa che brucia o al cinismo di un operaio alla quarta convention aziendale. Dietro quella reazione può esserci una frattura organizzativa: ruoli confusi, una promessa tradita, un vuoto di guida che nessuno nomina.
 
 Il libro ti dà il modo di fermarti prima di dire la frase che non puoi più ritirare. Tre mosse pratiche: guardare la scena come una telecamera, isolare la mappa minima della reazione, passare dal giudizio alle domande. Prima con te stesso, poi con l'altro, infine nella stanza. Ogni capitolo le applica a una scena diversa del lavoro.
 
 ### 2. Oltre le emozioni isolate: fratture organizzative e persone intere
 
-Se l'emozione è un sintomo, di che cosa parla davvero? Quasi tutti i manuali sulle emozioni in azienda scelgono la via più comoda. Mettono in fila un elenco astratto, un capitolo per ciascuna (La Paura, La Rabbia, L'Invidia), e chiudono con la ricetta pronta: «Come gestire la rabbia in cinque passi».
+Quando un'emozione emerge sul lavoro, che cosa vale la pena verificare? Quasi tutti i manuali sulle emozioni in azienda scelgono la via più comoda. Mettono in fila un elenco astratto, un capitolo per ciascuna (La Paura, La Rabbia, L'Invidia), e chiudono con la ricetta pronta: «Come gestire la rabbia in cinque passi».
 
 Non solo serve a poco. Può fare danni. Nella vita reale di un'impresa non esiste «la rabbia» in provetta, staccata dal lavoro. Esiste la rabbia di Silvano, capofficina della O.M.P. Precision. Vede saltare i turni delle macchine già sature fino a Natale, perché il direttore commerciale ha promesso una consegna impossibile senza dirgli nulla. Guardala da vicino: in quel momento non c'è un'emozione astratta. C'è un confine rotto tra vendita e officina. C'è la paura di perdere faccia davanti agli operai e il peso di sentirsi trattato come un ingranaggio muto.
 
