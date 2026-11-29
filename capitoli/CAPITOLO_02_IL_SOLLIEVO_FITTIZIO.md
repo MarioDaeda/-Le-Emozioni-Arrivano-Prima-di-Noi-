@@ -6,11 +6,11 @@
 
 ## La cartellina arancione
 
-La cartellina arancione aveva cambiato posto quattro volte. Dall'angolo destro della scrivania al centro esatto, dal centro al bordo, di nuovo al centro. Sara se ne accorse alla quarta e lasciò la mano dov'era, sul cartoncino, come se qualcuno potesse vederla attraverso la porta.
+La cartellina arancione aveva cambiato posto quattro volte. Dall'angolo destro della scrivania al centro esatto, dal centro al bordo, di nuovo al centro. Sara se ne accorse alla quarta e lasciò la mano dov'era, sul cartoncino, imbarazzata come se qualcuno potesse vederla attraverso la porta.
 
 Il ronzio delle fresatrici a cinque assi saliva attraverso la soletta e arrivava alle gambe della sedia. Ci si abituava in una settimana, poi non lo si sentiva più per anni, e ogni tanto tornava a galla in un pomeriggio come quello, quando l'edificio si svuotava e il rumore restava l'unica cosa viva al primo piano.
 
-Dalla finestra il reparto lavorazioni meccaniche era una distesa ordinata di carter blu. Centoventi dipendenti, quarantaquattro macchine utensili, tolleranze che scendevano ai due micron. Nel distretto l'officina passava per un orologio svizzero trapiantato nella pianura veronese, e per anni lo era stato. Poi Apex Industrial Group aveva stracciato il contratto quadro e spostato le forniture in Polonia, lasciando un vuoto da 3,2 milioni di euro, e l'orologio aveva continuato a girare sotto sforzo. Ogni lotto per i tedeschi di Rheinau Automation usciva certificato pezzo per pezzo, con una penale da ottocento euro all'ora di fermo linea cliente appesa al collo di tutti.
+Dalla finestra il reparto lavorazioni meccaniche era una distesa ordinata di carter blu. Centoventi dipendenti, quarantaquattro macchine utensili, tolleranze che scendevano ai due micron. Nel distretto l'officina passava per un orologio svizzero trapiantato nella pianura veronese, e per anni lo era stato. Ogni lotto per i tedeschi usciva certificato pezzo per pezzo, con una penale da ottocento euro all'ora di fermo linea cliente appesa al collo di tutti.
 
 Erano le 16:24 di venerdì 14 novembre.
 
@@ -26,7 +26,7 @@ Due colpi nocche-contro-vetro. Brevi, esitanti.
 
 Davide spinse la porta tenendola per il bordo metallico, come se temesse di fare rumore. Ventotto anni, una triennale in ingegneria dei materiali presa da studente lavoratore e un tempo determinato che scadeva tra cinquantadue giorni. La casacca blu da collaudatore era pulita ma stropicciata sul petto, il tesserino magnetico pendeva storto dalla tasca. Teneva gli occhi sulle punte delle scarpe antinfortunistiche. La barba di due giorni gli cresceva a chiazze e sotto gli occhi aveva due solchi scuri.
 
-«Silvano mi ha detto di salire. Che avevi i tabulati della Rheinau.»
+«Silvano mi ha detto di salire.»
 
 Sara indicò la poltroncina nera. «Siediti, Davide.»
 
@@ -40,7 +40,7 @@ Davide aveva le pupille larghe e il respiro corto, alto nel petto, e le parole c
 
 Il pomo d'Adamo gli scattò lungo la gola.
 
-«Lo so dei pezzi di mercoledì, Sara. Ho visto Silvano al banco prima di salire. Non volevo.» Le dita si strinsero sulla stoffa dei pantaloni. «Mio padre ieri era a Borgo Trento. Terzo ciclo. È stato male tutta la notte, mia madre non ha la patente, domattina alle sette lo devo portare io per i prelievi e poi torno per il turno delle quattordici. Non dormo da martedì. Davanti al tastatore mi girava la testa, le quote ballavano sullo schermo. Il materiale ve lo ripago a rate dalla busta paga.»
+«Lo so dei pezzi di mercoledì, Sara. Ho visto Silvano al banco prima di salire. Non volevo.» Le dita si strinsero sulla stoffa dei pantaloni. «Mio padre ieri era in ospedale. Terzo ciclo. È stato male tutta la notte, mia madre non ha la patente, domattina alle sette lo devo portare io per i prelievi e poi torno per il turno delle quattordici. Non dormo da martedì. Davanti al tastatore mi girava la testa, le quote ballavano sullo schermo. Il materiale ve lo ripago a rate dalla busta paga.»
 
 Prese fiato e la frase dopo uscì tutta d'un fiato, come una cosa imparata.
 
