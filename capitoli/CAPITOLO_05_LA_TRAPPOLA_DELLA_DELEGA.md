@@ -8,9 +8,9 @@ Erano le 19:14 di giovedì 11 dicembre quando Andrea Vettori aprì la tabella ri
 
 La palazzina di Omnia Servizi Direzionali si era svuotata alle diciotto e trenta; al piano direzionale restavano due luci, quella dell'ufficio d'angolo e quella della postazione di Enrico De Marchi, l'analista assunto da tre mesi.
 
-Il giorno dopo, alle nove, nella sala del consorzio logistico, il Comitato di rete doveva approvare il Budget 2026. Al tavolo ci sarebbero stati Luca, Marco di NexSys, Sara per O.M.P. Precision, i rappresentanti del consorzio e due funzionari della Banca Popolare del Distretto. Un punto solo all'ordine del giorno: mostrare agli istituti di credito che la filiera reggeva dopo la perdita del contratto quadro Apex, con le nuove commesse tedesche e il circolante per le forniture di titanio.
+Il giorno dopo, alle nove, nella sala del consorzio logistico, il Comitato di rete doveva approvare il Budget 2026. Al tavolo ci sarebbero stati Luca, Marco di NexSys, Sara per O.M.P. Precision, i rappresentanti del consorzio e due funzionari della banca. Un punto solo all'ordine del giorno: mostrare agli istituti di credito che la filiera reggeva dopo la perdita del contratto quadro Apex, con le nuove commesse tedesche e il circolante per le forniture di titanio.
 
-Quarantacinque anni, l'azienda fondata in quattro nel 2010 e adesso trentadue persone, un tavolo di formica e quattro sedie di seconda mano all'inizio. Dormiva poco da novembre. E per la prima volta in quindici anni aveva lasciato a qualcun altro il modello previsionale di cassa della rete.
+Dormiva poco da novembre. E per la prima volta in quindici anni aveva lasciato a qualcun altro il modello previsionale di cassa della rete.
 
 Gliel'aveva fatto notare Luca a ottobre, con la solita economia di parole: Andrea bloccava ogni firma operativa per il gusto del dettaglio. Una società con trentadue persone non poteva avere un solo uomo capace di leggere un bilancio. Andrea aveva risposto che era vero. Poi aveva chiamato Enrico e gli aveva affidato il lavoro.
 
@@ -38,7 +38,7 @@ Andrea prese il mouse, aprì il foglio delle ipotesi e andò dritto alla cella F
 
 La mandibola di Andrea si chiuse. Il calore gli salì da dietro le orecchie verso le tempie, e la voce, quando uscì, era più bassa e più piatta di prima.
 
-«Enrico. Il tre per cento vale solo sulla quota di ricerca e sviluppo documentata. Sul resto delle fatture anticipate è cinque virgola ottantacinque. Sta nel provvedimento della banca di fine novembre, una riga sotto l'altra.»
+«Enrico. Il tre per cento vale solo sulla quota di ricerca e sviluppo documentata. Sul resto delle fatture anticipate è cinque virgola ottantacinque. Sta nel provvedimento della banca sul fido ponte di fine novembre, una riga sotto l'altra.»
 
 «Io ho usato il modello standard che c'era nella cartella condivisa e il tasso agevolato del piano.»
 
@@ -48,7 +48,7 @@ Cambiò due celle e premette Invio.
 
 La colonna verde del secondo trimestre scese sotto l'asse dello zero. Da quattrocentodiecimilacinquecento euro di eccedenza a ottantottomiladuecento di scoperto. Quattrocentonovantottomilasettecento euro di differenza.
 
-Non era più una formula sbagliata. Nella testa di Andrea era già la scena di domani: la banca che rivedeva le linee, Luca che chiedeva di tornare a firmare tutto lui, l'officina che fermava gli acquisti di barre, Marco che non pagava la sensoristica. Se non governava lui ogni cifra, la rete si rompeva. Affidarsi voleva dire esporsi.
+Non era più una formula sbagliata. Nella testa di Andrea era già la scena di domani: la banca che rivedeva le linee, Luca che chiedeva di tornare a firmare tutto lui, l'officina che fermava gli acquisti di barre, Marco che fermava gli ordini di sensoristica. Se non governava lui ogni cifra, la rete si rompeva. Affidarsi voleva dire esporsi.
 
 *Faccio prima a farlo io.*
 
@@ -124,7 +124,7 @@ Nel primo capitolo la proposta di Luca aveva toccato la sua competenza. Qui la p
 
 E le risorse disponibili, quella sera, non coincidevano con quelle percepite. Sul piano reale Andrea aveva almeno tre strade: correggere con Enrico in mezz'ora, correggere da solo spiegando l'indomani che cosa era mancato, oppure portare al comitato il punto scoperto e chiedere un aggiornamento mirato. Nella stanza, alle sette e venti, ne era rimasta una sola.
 
-C'è poi un'asimmetria che in azienda costa più di qualunque errore di formula. L'errore di Enrico, Andrea lo ha spiegato con il carattere di Enrico: giovane, accademico, lontano dal mondo reale. Il proprio, quella notte, lo ha spiegato con la situazione: la scadenza, la banca, il sonno, la responsabilità. È lo stesso movimento che nel capitolo precedente aveva acceso Silvano davanti a una data impossibile. Quando giudichiamo gli altri vediamo il gesto; quando giudichiamo noi vediamo tutta la giornata che c'era dietro.
+C'è poi un'asimmetria che in azienda costa più di qualunque errore di formula. L'errore di Enrico, Andrea lo ha spiegato con il carattere di Enrico: giovane, accademico, lontano dal mondo reale. Il proprio, quella notte, lo ha spiegato con la situazione: la scadenza, la banca, il sonno, la responsabilità. È lo stesso movimento che nel capitolo precedente aveva acceso Silvano davanti a una data impossibile. Quando giudichiamo gli altri tendiamo a vedere il gesto; quando giudichiamo noi, tutta la giornata che c'era dietro.
 
 Ma lo snodo di questa storia resta soprattutto documentale.
 
@@ -212,11 +212,11 @@ Enrico lesse il foglio riga per riga. Non aveva l'aria di chi ha ricevuto un pre
 
 «Perché l'ho rifatto io.» Andrea lasciò la penna sul tavolo. «E questo è il problema, non la soluzione.»
 
-Enrico piegò il foglio in due e lo mise nel blocco. «Lunedì alle otto.»
+Enrico piegò il foglio in due e lo mise nel blocco. «Lunedì alle otto.» Si alzò e uscì.
 
-Si alzò, strinse la mano e uscì. Andrea non gli chiese che cosa avrebbe fatto del file che aveva preparato quella mattina. Non era una cosa che potesse decidere lui, e non aveva modo di sapere come sarebbe finita.
+Andrea non gli chiese che cosa avrebbe fatto del file che aveva preparato quella mattina. Non era una cosa che potesse decidere lui, e non aveva modo di sapere come sarebbe finita.
 
-Alle quattro e mezzo l'open space si riempiva del brusio dei rendiconti prima del fine settimana. Andrea prese la borsa e spense la lampada. I due monitor restarono spenti. Il modello per il comitato di metà gennaio non era ancora aperto, e sul tavolo restavano un foglio con tre regole e la copia di un provvedimento che fino a ieri sera aveva tenuto per sé.
+Alle quattro e mezzo l'open space si riempiva del brusio dei rendiconti prima del fine settimana. Andrea prese la borsa e spense la lampada. I due monitor restarono spenti. Il modello per il comitato di metà gennaio non era ancora aperto. Sul tavolo restavano un foglio con tre regole e la copia di un provvedimento che fino a ieri sera aveva tenuto per sé.
 
 ## Mettilo in pratica: la scheda dei vincoli
 
@@ -242,7 +242,7 @@ Chiudi sempre con una verifica sola: **che cosa so io, oggi, che chi lavora con 
 
 **Dopo la correzione il lavoro deve tornare a chi lo porta.** Intervenire su un errore grave è tuo dovere; riprenderti per sempre la pratica è il modo più rapido per calmare la tua ansia e svuotare la tua squadra.
 
-Andrea ha scoperto che il pezzo mancante non era la competenza di Enrico: erano tre regole che non aveva mai scritto. Nel prossimo capitolo il conflitto si sposta tra pari, e nessuno dei due ha torto sui numeri: due uffici che portano entrambi dati veri e li usano l'uno contro l'altro.
+Andrea ha scoperto che il pezzo mancante non era la competenza di Enrico: erano tre regole che non aveva mai scritto. Nel prossimo capitolo il conflitto si sposta tra due uffici, e nessuno dei due ha torto sui numeri: portano entrambi dati veri e li usano l'uno contro l'altro.
 
 Che cosa succede quando un dato non serve più a capire, ma a vincere?
 
