@@ -257,7 +257,7 @@ Sul caso di Sara gira così.
 
 **Comportamento:** Sara sposta la cartellina, dice che oggi non mette nulla a verbale, congeda il ragazzo, chiama il capofficina senza assegnare i controlli scoperti e non avvisa chi aveva firmato la segnalazione.
 
-**Conseguenza:** immediata, Davide esce rincuorato e Sara sente una distensione che scambia per la scelta giusta. Differita, alle 19:42 il centro va in blocco per assenza di firma digitale; Marta fa tre ore di straordinario non programmato e rientra all'alba; la consegna Rheinau resta appesa a un bilico; tra officina e ufficio del personale si apre una crepa.
+**Conseguenza:** immediata, Davide esce rincuorato e Sara sente una distensione che scambia per la scelta giusta. Differita, alle 19:42 il centro va in blocco per assenza di firma digitale; Marta fa tre ore di straordinario non programmato e rientra all'alba; la consegna resta appesa a un bilico; tra officina e ufficio del personale si apre una crepa.
 
 Il punto in cui si apre il ventaglio non è il fatto. È il secondo passaggio, e in particolare una parola sola: *oggi*. Sara si era detta che non metteva nulla a verbale **oggi**, e nel giro di tre minuti quel rinvio era diventato, nella sua testa e nella telefonata a Silvano, un fascicolo chiuso.
 
@@ -341,7 +341,7 @@ Marta restò a fissare il banco per qualche secondo.
 
 Due ore dopo Sara rientrò a casa.
 
-Marta non aveva ritirato niente. Davide doveva ancora ascoltare la proposta e dire la sua. L'indennità era una riga su un modulo che l'amministratore non aveva ancora visto. La commessa Rheinau restava un sentiero stretto su cui l'azienda avrebbe camminato per i sei mesi successivi, e adesso c'era anche una capotecnica che valutava se andarsene.
+Marta non aveva ritirato niente. Davide doveva ancora ascoltare la proposta e dire la sua. L'indennità era una riga su un modulo che l'amministratore non aveva ancora visto. La commessa restava un sentiero stretto su cui l'azienda avrebbe camminato per i sei mesi successivi, e adesso c'era anche una capotecnica che valutava se andarsene.
 
 Mentre saliva le scale, però, la stretta allo stomaco non c'era più. Non era la leggerezza facile del giorno prima. Era una calma asciutta, un po' amara, che non prometteva niente.
 
