@@ -58,7 +58,7 @@ Sabato pomeriggio, ore 15:20.
 
 Sull'argine sterrato del canale l'aria era umida e ferma. L'acqua scura scorreva pesante verso le griglie della centrale, e i platani spogli sparivano a metà tronco nella nebbia.
 
-Marta sedeva sulla panchina di pietra dentro il giaccone impermeabile, il cappuccio tirato su e le mani affondate nelle tasche. Accanto a lei sedeva suo padre Gianni, settantaquattro anni, cappotto vecchio chiuso fino al collo, berretto di lana scura. Trentasette anni di tornio parallelo prima della pensione; le nocche gonfie d'artrite e un filo di tosse secca che tornava a intervalli regolari.
+Marta sedeva sulla panchina di pietra dentro il giaccone impermeabile, il cappuccio tirato su e le mani affondate nelle tasche. Accanto a lei sedeva suo padre Gianni, settantaquattro anni, cappotto vecchio chiuso fino al collo, berretto di lana scura. Trentasette anni di tornio parallelo prima della pensione. Le nocche gonfie d'artrite, e un filo di tosse secca che tornava a intervalli regolari.
 
 Marta aveva gli occhi rossi e parlava guardando l'acqua.
 
@@ -84,13 +84,13 @@ Restarono seduti altri cinque minuti nella nebbia, senza aggiungere niente. Il r
 
 ## Il patto che nessuno ha firmato
 
-Quello che ha colpito Marta nella sala del brindisi non era una questione di orgoglio ferito. Era la rottura improvvisa di ciò che Denise Rousseau ha chiamato **contratto psicologico**: l'insieme di promesse non scritte di lealtà, reciprocità e riconoscimento che legano una persona alla propria azienda.
+Quello che ha colpito Marta nella sala del brindisi non era una questione di orgoglio ferito. Era la rottura improvvisa di quello che Denise Rousseau ha chiamato **contratto psicologico**. È l'insieme di promesse non scritte di lealtà, reciprocità e riconoscimento che legano una persona alla propria azienda.
 
-In molte PMI il contratto psicologico regge metà della fabbrica. Nessuno scrive sul contratto collettivo che devi restare tre ore oltre il turno con le mani nell'emulsione gelata, o che devi annotare su un taccuino personale le derive termiche delle macchine per vent'anni. Lo fai perché dentro quel patto implicito c'è una contropartita silenziosa: *io reggo la baracca quando brucia; tu, quando arriva il momento di decidere chi guida, riconosci chi sono.*
+In molte PMI il contratto psicologico regge metà della fabbrica. Nessuno scrive sul contratto collettivo che devi restare tre ore oltre il turno con le mani nell'emulsione gelata. Nessuno ti chiede per contratto di annotare su un taccuino personale le derive termiche delle macchine per vent'anni. Lo fai perché dentro quel patto implicito c'è una contropartita silenziosa: *io reggo la baracca quando brucia; tu, quando arriva il momento di decidere chi guida, riconosci chi sono.*
 
 Quando quel patto salta — e salta in pubblico, davanti a una slide e a un bicchiere di prosecco — il colpo non arriva solo come una delusione astratta. Può arrivare anche nel corpo.
 
-Gli studi di neuroimmagine di Naomi Eisenberger e Matthew Lieberman sull'esclusione sociale hanno mostrato che essere tagliati fuori o svalutati dal gruppo di appartenenza attiva alcune delle aree coinvolte nella componente spiacevole del dolore fisico. Tra queste ci sono la corteccia cingolata anteriore e l'insula. La ricerca successiva ha discusso quanto quella sovrapposizione sia esatta sul piano neurale, ma suggerisce una cosa utile per chi lavora in azienda: un'esclusione pubblica si può sentire nel corpo, non è una semplice «suscettibilità».
+Naomi Eisenberger e Matthew Lieberman hanno studiato l'esclusione sociale con la risonanza magnetica. Essere tagliati fuori o svalutati dal proprio gruppo attiva alcune delle aree coinvolte nella componente spiacevole del dolore fisico. Tra queste ci sono la corteccia cingolata anteriore e l'insula. La ricerca successiva ha discusso quanto quella sovrapposizione sia esatta. Suggerisce comunque una cosa utile per chi lavora in azienda: un'esclusione pubblica si può sentire nel corpo, non è una semplice «suscettibilità».
 
 E nota la differenza rispetto al Capitolo 4. Davanti a un sopruso percepito come affrontabile, Silvano era esploso nella rabbia, cercando uno scontro frontale. Marta, invece, si è chiusa nel silenzio, sentendo cedere le gambe e la voce.
 
@@ -98,9 +98,9 @@ Il modello dell'appraisal di Richard Lazarus aiuta a capire perché. La rabbia c
 
 Qui sta il bivio decisivo. Quel peso freddo nello sterno di Marta non stava mentendo: le stava segnalando con precisione che un patto durato ventidue anni si era spezzato. E che la formula della «promozione morale» la lasciava con tutto il carico operativo e zero potere formale. La conclusione che rischiava di trascinarla giù era un'altra: credere che quell'organigramma cancellasse il valore del suo mestiere, o che sparire in silenzio fosse l'unica risposta dignitosa.
 
-Quando il contratto psicologico tradito non viene guardato in faccia, in officina genera il guasto più costoso e più difficile da misurare: il **disimpegno silenzioso**. La persona resta formalmente al suo posto, ma ritira la propria intelligenza dal reparto. Smette di sentire la vibrazione che precede la rottura di una fresa, smette di correggere i ragazzi, lascia che il nuovo arrivato inciampi per dimostrare che aveva ragione lei.
+Se nessuno guarda in faccia il contratto psicologico tradito, in officina nasce il guasto più costoso e più difficile da misurare: il **disimpegno silenzioso**. La persona resta formalmente al suo posto, ma ritira la propria intelligenza dal reparto. Smette di sentire la vibrazione che precede la rottura di una fresa, smette di correggere i ragazzi, lascia che il nuovo arrivato inciampi per dimostrare che aveva ragione lei.
 
-È una rivincita che si ritorce prima di tutto su chi la pratica. Ti fa restare ogni giorno dentro un posto che disprezzi, logorando l'unica cosa che l'azienda non può comprare né toglierti — la padronanza del tuo lavoro.
+È una rivincita che si ritorce prima di tutto su chi la pratica. Ti fa restare ogni giorno dentro un posto che disprezzi. E logora l'unica cosa che l'azienda non può comprare né toglierti: la padronanza del tuo lavoro.
 
 ## La mappa minima
 
@@ -108,7 +108,7 @@ Quando il contratto psicologico tradito non viene guardato in faccia, in officin
 
 **Fatto:** venerdì 23 gennaio, ore 16:42. Proiezione dell'organigramma 2026: Gianluca Moretti nominato responsabile Operations, Marta indicata come coordinatore turni e manutenzione. L'amministratore le dice in disparte che non possono toglierla dalle macchine e parla di «promozione morale».
 
-**Significato attribuito:** ventidue anni di sacrifici non valgono niente; mi hanno usata finché serviva e poi messa sotto un esterno; la mia dignità in questa fabbrica è finita.
+**Significato attribuito:** ventidue anni di sacrifici non valgono niente. Mi hanno usata finché serviva e poi messa sotto un esterno. La mia dignità in questa fabbrica è finita.
 
 **Emozione:** dolore da esclusione, delusione profonda, senso di perdita irreparabile.
 
@@ -116,13 +116,13 @@ Quando il contratto psicologico tradito non viene guardato in faccia, in officin
 
 **Comportamento:** posa il bicchiere senza parlare, prende i micrometri e il taccuino dall'armadietto, lascia il tesserino appeso allo sportello aperto ed esce prima della fine del turno.
 
-**Conseguenza:** immediata, prostrazione per tutto il fine settimana e rottura della lealtà verso l'azienda. Possibile, se mantenuta lunedì: abbandono improvviso o sabotaggio silenzioso, perdita del presidio tecnico sui lotti critici e uscita dall'azienda senza aver negoziato il proprio reale valore.
+**Conseguenza:** immediata, prostrazione per tutto il fine settimana e rottura della lealtà verso l'azienda. Possibile, se la scelta resta quella anche lunedì: un abbandono improvviso o un sabotaggio silenzioso. L'officina perde il presidio tecnico sui lotti critici, e Marta esce senza aver negoziato quanto vale davvero.
 
 Il fatto era duro e concreto, non un malinteso. La parte da verificare era la conclusione che sembrava obbligata: che tra subire in silenzio e buttare via ventidue anni non esistesse una terza strada.
 
 ## La domanda
 
-Quando scopri che una promessa non scritta è stata disattesa e senti salire la voglia di ritirarti in silenzio o di «lasciare che si schiantino», la domanda che ti serve è questa:
+Capita di scoprire che una promessa non scritta è stata disattesa, e di sentire la voglia di ritirarti in silenzio o di «lasciare che si schiantino». Allora la domanda che ti serve è questa:
 
 > **Sto ancora aspettando il conto di una promessa che nessuno ha firmato, o sto trattando il valore reale del mio lavoro?**
 
@@ -138,7 +138,7 @@ Lunedì 26 gennaio, ore 08:15.
 
 La domenica sera Marta aveva scritto a Sara: *Domani alle 8:15, dieci minuti, prima del turno. Con l'ingegnere, se c'è.*
 
-Lunedì il custode le aprì il cancello. Allo spogliatoio riprese il tesserino dallo sportello e se lo agganciò al taschino della tuta pulita; il taccuino nero era nella tasca. Non era ancora l'ora del suo turno centrale, ma quella conversazione non poteva aspettare le dieci e mezza.
+Lunedì il custode le aprì il cancello. Allo spogliatoio riprese il tesserino dallo sportello e se lo agganciò al taschino della tuta pulita. Il taccuino nero era nella tasca. Non era ancora l'ora del suo turno centrale, ma quella conversazione non poteva aspettare le dieci e mezza.
 
 Nell'ufficio del personale Sara aveva davanti il fascicolo di Marta. Alla sua sinistra sedeva Gianluca Moretti, con un blocco note aperto e il tablet spento sulle ginocchia. Quando Marta bussò ed entrò, Moretti si alzò subito e le tese la mano.
 
@@ -188,7 +188,7 @@ Non era tornata la fiducia di prima, e forse non sarebbe tornata mai più nella 
 
 ## Mettilo in pratica: la mappa del patto esplicito
 
-Quando senti bruciare una promessa non mantenuta — una promozione sfumata, un incarico dato a un esterno, un sacrificio non riconosciuto — e senti salire la spinta a chiuderti nel silenzio o a «tirare i remi in barca», fermati. Prendi un foglio prima di decidere qualsiasi mossa. Quattro righe per passare dal credito morale al negoziato concreto.
+Una promessa non mantenuta brucia: una promozione sfumata, un incarico dato a un esterno, un sacrificio non riconosciuto. Se senti salire la spinta a chiuderti nel silenzio o a «tirare i remi in barca», fermati. Prendi un foglio prima di decidere qualsiasi mossa. Quattro righe per passare dal credito morale al negoziato concreto.
 
 1. **La promessa taciuta che si è rotta.** Scrivi con onestà che cosa ti aspettavi in cambio della tua fedeltà o delle tue ore extra, e controlla se esiste un documento firmato che lo preveda. Se esiste solo a voce, chiamalo per nome: era un'aspettativa, non un contratto.
 
@@ -204,7 +204,7 @@ Quando senti bruciare una promessa non mantenuta — una promozione sfumata, un 
 
 **Il ritiro silenzioso e il disimpegno puniscono prima di tutto chi li mette in atto.** Smettere di curare il proprio mestiere per rivalsa logora la tua dignità professionale prima ancora di danneggiare l'azienda.
 
-**Il rispetto in azienda regge sulle righe firmate, non sulle pacche sulle spalle.** Dire addio alle promesse implicite del passato è il passaggio necessario per negoziare da pari a pari il prezzo reale di ciò che sai fare.
+**Il rispetto in azienda regge sulle righe firmate, non sulle pacche sulle spalle.** Per negoziare da pari a pari il prezzo reale di ciò che sai fare, devi prima lasciar andare le promesse implicite del passato.
 
 Qui Marta ha dovuto separare il dolore di un patto non scritto dal valore del proprio mestiere, per portarlo su un foglio firmato.
 

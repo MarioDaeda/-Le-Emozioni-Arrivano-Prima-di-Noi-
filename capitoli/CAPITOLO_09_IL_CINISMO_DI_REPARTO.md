@@ -6,7 +6,7 @@
 
 Alle 10:28 di mercoledì 4 marzo, la mensa di O.M.P. Precision non sapeva più di pane e minestra. Sapeva di spray al bergamotto spruzzato dai diffusori a parete sopra l'odore di olio emulsionato delle tute.
 
-I tavoli in formica erano stati addossati ai muri. Al centro c'erano un'ottantina di sedie pieghevoli disposte a semicerchio davanti a una pedana grigia e a due faretti a led. In sala sedevano il primo turno, i tecnici e gli uffici; sulle isole automatiche in capannone era rimasto il presidio minimo per non fermare le lavorazioni. Sul telo di fondo campeggiava la nuova grafica aziendale:
+I tavoli in formica erano stati addossati ai muri. Al centro c'erano un'ottantina di sedie pieghevoli disposte a semicerchio davanti a una pedana grigia e a due faretti a led. In sala sedevano il primo turno, i tecnici e gli uffici. Sulle isole automatiche in capannone era rimasto il presidio minimo per non fermare le lavorazioni. Sul telo di fondo campeggiava la nuova grafica aziendale:
 
 > **INCONTRO GENERALE O.M.P. PRECISION 2026–2029**
 > *Progetto Fenice — La fabbrica agile e il valore condiviso*
@@ -28,7 +28,7 @@ L'amministratore deglutì. «Nessuno? Silvano? Marta? Dai, la trasparenza si cos
 
 Dalla quarta fila stridette una sedia sul pavimento.
 
-Si alzò Dario Meneghelli. Cinquantadue anni compiuti a gennaio, ventotto passati alle rettifiche tangenziali di O.M.P., le braccia segnate da vecchie schegge di mola e gli occhiali da lettura tenuti insieme sul ponte con tre giri di nastro isolante nero. Nel reparto aveva visto passare quattro direttori, due casse integrazioni e cinque presentazioni aziendali con nomi nuovi.
+Si alzò Dario Meneghelli. Cinquantadue anni compiuti a gennaio, ventotto passati alle rettifiche tangenziali di O.M.P. Aveva le braccia segnate da vecchie schegge di mola e gli occhiali da lettura tenuti insieme sul ponte con tre giri di nastro isolante nero. Nel reparto aveva visto passare quattro direttori, due casse integrazioni e cinque presentazioni aziendali con nomi nuovi.
 
 Non prese il microfono che gli porgevano. Sollevò invece la borraccia blu tenendola per il collo con due dita sporche di grafite, e la fece girare lentamente come faceva con un perno appena uscito dalla rettifica.
 
@@ -108,7 +108,7 @@ Davanti a una scena come quella della mensa, chi guida un'azienda corre subito a
 
 È una spiegazione comoda, ma quasi sempre sbaglia bersaglio.
 
-Nel 1998 James Dean, Pamela Brandes e Ravi Dharwadkar hanno descritto il **cinismo organizzativo** non come un difetto di carattere dei singoli lavoratori, ma come un atteggiamento appreso dentro la storia dell'impresa. Lo scompongono in tre pezzi che stanno sempre insieme:
+Nel 1998 James Dean, Pamela Brandes e Ravi Dharwadkar hanno descritto il **cinismo organizzativo**. Per loro non è un difetto di carattere dei singoli lavoratori, ma un atteggiamento che si impara dentro la storia dell'impresa. Lo scompongono in tre pezzi che stanno sempre insieme:
 
 1. la convinzione che l'azienda manchi di integrità, cioè che le parole del vertice siano smentite sistematicamente dai fatti;
 
@@ -116,15 +116,15 @@ Nel 1998 James Dean, Pamela Brandes e Ravi Dharwadkar hanno descritto il **cinis
 
 3. comportamenti critici e sarcastici usati per smontare pubblicamente la retorica della direzione.
 
-Il terreno da cui nasce è lo stesso che abbiamo incontrato nel Capitolo 7 con Denise Rousseau: la **rottura ripetuta del contratto psicologico**. Quando un'impresa chiede dedizione, flessibilità e senso di appartenenza, ma poi sospende i premi e trascura la manutenzione di base mentre spende in immagine, il conto emotivo si accumula anno dopo anno.
+Il terreno da cui nasce è lo stesso che abbiamo incontrato nel Capitolo 7 con Denise Rousseau: la **rottura ripetuta del contratto psicologico**. Un'impresa chiede dedizione, flessibilità e senso di appartenenza. Poi sospende i premi e trascura la manutenzione di base, mentre spende in immagine. Anno dopo anno, il conto emotivo si accumula.
 
 Qui entra una chiave precisa dello stress e del coping descritta da Richard Lazarus e Susan Folkman. Davanti a situazioni che le persone percepiscono come cronicamente fuori dal proprio controllo — «tanto non cambia mai niente» — una risposta frequente è il **distanziamento emotivo**. Abbassi le aspettative, ritiri la fiducia, ti rifugi nell'ironia.
 
 È una forma di anestesia protettiva. Dario non deride la borraccia per cattiveria: la deride per non rischiare una sesta delusione. Se parti già convinto che chi sale sul palco ti prenderà in giro, quando la promessa salta non ti fa più male.
 
-E vale anche dall'altra parte della pedana. Sul palco il rischio era vero: l'azienda poteva bloccarsi davanti a una consegna critica. L'errore del vertice è stato leggere il sarcasmo del reparto come ostilità da stroncare sul palco, invece che come il conto arretrato di contraddizioni materiali mai sanate.
+E vale anche dall'altra parte della pedana. Sul palco il rischio era vero: l'azienda poteva bloccarsi davanti a una consegna critica. L'errore del vertice è stato leggere il sarcasmo del reparto come ostilità da stroncare sul palco. Era invece il conto arretrato di contraddizioni materiali mai sanate.
 
-Il guaio del cinismo è che funziona nel breve periodo e avvelena nel medio. Ti protegge il fegato oggi, ma spegne chi è appena entrato, blocca il passaggio del mestiere e può rendere più probabile proprio il fallimento che il cinico aveva previsto.
+Il guaio del cinismo è che funziona nel breve periodo e avvelena nel medio. Ti protegge il fegato oggi. Ma spegne chi è appena entrato, blocca il passaggio del mestiere e può rendere più probabile proprio il fallimento che il cinico aveva previsto.
 
 E contro il cinismo una cosa non funziona quasi mai: alzare il volume degli slogan. Quando la fiducia è a zero, ogni parola in più suona come una presa in giro. L'unico linguaggio che regge è quello dei fatti verificabili: togliere le contraddizioni visibili, pagare o calendarizzare i debiti aperti, mettere sul tavolo numeri controllabili.
 
@@ -132,7 +132,7 @@ E contro il cinismo una cosa non funziona quasi mai: alzare il volume degli slog
 
 **Fatto → significato attribuito → emozione → impulso → comportamento → conseguenza**
 
-**Fatto:** mercoledì 4 marzo, ore 10:28. La direzione spende 15.000 euro per lanciare il «Progetto Fenice» con video e borracce, chiedendo spirito di famiglia, mentre il premio di produzione da 2.600 euro è congelato da novembre, gli aspiratori delle rettifiche sono rotti da ottobre e il caffè al distributore è salito da 40 a 55 centesimi.
+**Fatto:** mercoledì 4 marzo, ore 10:28. La direzione spende 15.000 euro per lanciare il «Progetto Fenice» con video e borracce, e chiede spirito di famiglia. Intanto il premio di produzione da 2.600 euro è congelato da novembre, gli aspiratori delle rettifiche sono rotti da ottobre e il caffè al distributore è salito da 40 a 55 centesimi.
 
 **Significato attribuito:** per Dario e il reparto, è l'ennesima farsa ipocrita di chi chiede sacrifici e rimangia la parola; per l'amministratore, è disfattismo organizzato contro il rilancio dell'azienda.
 
@@ -148,7 +148,7 @@ Lo snodo non è la battuta di Dario: è la distanza accumulata tra la retorica s
 
 ## La domanda
 
-Quando in azienda ti trovi davanti al sarcasmo di un reparto — o quando sei tu a rifugiarti nella battuta cinica del «tanto sono tutti uguali» — la domanda che sposta la stanza è questa:
+Può capitarti di trovarti davanti al sarcasmo di un reparto, o di rifugiarti tu nella battuta cinica del «tanto sono tutti uguali». In entrambi i casi la domanda che sposta la stanza è questa:
 
 > **Questo cinismo sta proteggendo da una nuova delusione, o sta impedendo di verificare se oggi esistono condizioni concrete su cui trattare?**
 
@@ -200,13 +200,13 @@ Dario si mise in tasca la copia piegata del foglio firmato e guardò le sue rett
 
 «Senti, Silvano,» disse senza voltarsi. «Domattina alle sei e mezza ci sono anch'io per finire quelle sedi. Non per la famiglia industriale: perché quel lotto va consegnato a due micron.»
 
-Quel pomeriggio, per la mattina di sabato 7 marzo, si iscrisse volontariamente solo una parte degli addetti alle rettifiche e ai cinque assi: quanto bastava a chiudere il lotto di Halden senza penali, non un ritorno all'entusiasmo.
+Quel pomeriggio, per la mattina di sabato 7 marzo, si iscrisse volontariamente solo una parte degli addetti alle rettifiche e ai cinque assi. Bastava a chiudere il lotto di Halden senza penali, ma non era un ritorno all'entusiasmo.
 
 Silvano posò una mano breve sulla spalla di Dario, nel suo ultimo mese da capofficina, e tornò verso le isole. Il sarcasmo non era sparito dal reparto, ma quel venerdì aveva smesso di bastare come unica risposta.
 
 ## Mettilo in pratica: quattro verifiche prima di chiedere fiducia a un reparto
 
-Questo strumento serve in due direzioni: a chi guida prima di annunciare un piano o un rilancio, e a chi lavora in reparto quando sente salire la voglia di demolire tutto con una battuta.
+Questo strumento serve in due direzioni. A chi guida, prima di annunciare un piano o un rilancio. A chi lavora in reparto, quando sente salire la voglia di demolire tutto con una battuta.
 
 Prima di salire su un palco — o prima di rispondere con il sarcasmo — metti per iscritto quattro verifiche:
 
@@ -226,8 +226,8 @@ Prima di salire su un palco — o prima di rispondere con il sarcasmo — metti 
 
 **La fiducia torna solo attraverso fatti verificabili.** Date certe, numeri aperti e riparazione delle contraddizioni materiali valgono più di qualsiasi discorso motivazionale.
 
-Qui il percorso delle nove fratture organizzative si chiude: siamo passati dal sospetto tra due soci in sala riunioni fino all'anestesia difensiva di un intero stabilimento.
+Qui il percorso delle nove fratture organizzative si chiude. Siamo passati dal sospetto tra due soci in sala riunioni fino all'anestesia difensiva di un intero stabilimento.
 
-Resta la domanda pratica che conta davvero lunedì mattina, quando la stanza si scalda e hai pochi secondi prima di dire o scrivere qualcosa che non puoi più ritirare: come tieni insieme tutto questo metodo in un solo colpo d'occhio?
+Resta la domanda pratica che conta davvero il lunedì mattina. La stanza si scalda e hai pochi secondi prima di dire o scrivere qualcosa che non puoi più ritirare: come tieni insieme tutto questo metodo in un solo colpo d'occhio?
 
 Le ultime pagine raccolgono il filo del libro e consegnano gli strumenti pronti all'uso: **Epilogo e Toolkit operativo.**

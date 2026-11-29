@@ -6,15 +6,15 @@
 
 Alle 14:26 di mercoledì 14 gennaio, la sala riunioni al primo piano del polo logistico di LogiDistretto vibrava appena a ogni passaggio dei bilici sulla bilancia a ponte esterna.
 
-Sotto il pavimento, le campate in calcestruzzo ospitavano scaffalature alte dodici metri, carrelli elevatori e bancali di metalli provenienti da O.M.P. Precision accanto ai lotti di sensoristica di NexSys in attesa di spedizione verso la Germania. Ogni volta che si apriva una baia sul piazzale, dalle bocchette entrava l'odore di gasolio e cartone umido.
+Sotto il pavimento, le campate in calcestruzzo ospitavano scaffalature alte dodici metri e carrelli elevatori. C'erano bancali di metalli di O.M.P. Precision, accanto ai lotti di sensoristica di NexSys in attesa di partire per la Germania. Ogni volta che si apriva una baia sul piazzale, dalle bocchette entrava l'odore di gasolio e cartone umido.
 
 Attorno al tavolo grigio sedevano cinque persone. Al centro Luca Marangon, socio e responsabile operativo di Omnia Servizi, con il tablet aperto sul piano di rete. Alla sua destra c'era Sara, responsabile del personale di O.M.P. Accanto a lei, con il portatile, Enrico De Marchi: l'analista di Omnia incaricato dopo dicembre di tenere allineati i flussi numerici della filiera.
 
 La distanza vera nella stanza correva tra i due capi del tavolo.
 
-A sinistra sedeva Valerio Guidotti, quarantanove anni, responsabile dell'ufficio acquisti di O.M.P. da oltre dieci anni. Magro, capelli cortissimi, occhiali a giorno, aveva allineato penna, taccuino e puntatore laser paralleli al bordo del tavolo. Il suo premio di risultato annuale dipendeva da un solo indicatore: la riduzione percentuale del costo unitario delle materie prime rispetto al listino storico.
+A sinistra sedeva Valerio Guidotti, quarantanove anni, responsabile dell'ufficio acquisti di O.M.P. da oltre dieci anni. Magro, capelli cortissimi, occhiali a giorno, aveva allineato penna, taccuino e puntatore laser paralleli al bordo del tavolo. Il suo premio di risultato dipendeva da un solo indicatore: quanto calava il costo unitario delle materie prime rispetto al listino storico.
 
-All'estremo opposto sedeva Claudio Marcolini, quarantasei anni, direttore operativo di LogiDistretto. Spalle larghe, barba ispida, quindici anni di gestione banchine prima di arrivare al polo del distretto, felpa tecnica blu scuro con la zip mezza aperta. Il suo premio, all'opposto, era legato alla rotazione rapida delle baie, alla saturazione ordinata del magazzino e all'azzeramento delle soste passive degli autisti terzi.
+All'estremo opposto sedeva Claudio Marcolini, quarantasei anni, direttore operativo di LogiDistretto. Spalle larghe, barba ispida, quindici anni di gestione banchine prima di arrivare al polo del distretto, felpa tecnica blu scuro con la zip mezza aperta. Il suo premio, all'opposto, dipendeva da quanto in fretta giravano le baie, da quanto pieno e ordinato restava il magazzino e da quante ore di sosta toglieva agli autisti terzi.
 
 All'ordine del giorno c'era il consuntivo del quarto trimestre per le forniture di barre in acciaio destinate ai torni e ai centri di Silvano, per i lotti meccanici da barra di Rheinau Automation.
 
@@ -55,9 +55,9 @@ Nella stanza calò il silenzio. Dal piazzale arrivò lo sfiato pneumatico di un 
 
 Claudio puntò l'indice verso Valerio. «Questo è il tuo risparmio, Guidotti. Hai comprato barre di seconda scelta per far vedere all'amministratore che tagli i listini. Arrivano ovalizzate di tre decimi: nelle pinze dei torni di Silvano non passano. Ho ottantaquattro bancali fermi nelle campate 4 e 5 che ostruiscono le corsie dei carrelli. I camion dei clienti tedeschi aspettano ore sulla banchina e mi fatturano settanta euro l'ora di sosta passiva. Tu porti a casa il premio su settantottomila euro di sconto, e scarichi sul piazzale novantaduemila euro di costi vivi.»
 
-La gola di Valerio si chiuse di colpo. Il battito gli salì fino al colletto della camicia; sotto il bordo del tavolo le dita strinsero la stoffa dei pantaloni.
+La gola di Valerio si chiuse di colpo. Il battito gli salì fino al colletto della camicia. Sotto il bordo del tavolo le dita strinsero la stoffa dei pantaloni.
 
-Nella stanza non restava più una questione di barre. A fuoco c'era solo Claudio in piedi davanti a Luca e Sara: un collega che aveva preparato un'imboscata pubblica per smontargli dieci anni di credibilità e fargli saltare il premio.
+Nella stanza non restava più una questione di barre. A fuoco c'era solo Claudio in piedi davanti a Luca e Sara. Un collega che aveva preparato un'imboscata pubblica per smontargli dieci anni di credibilità e fargli saltare il premio.
 
 L'impulso partì prima di qualsiasi controllo: rispondere sullo stesso piano, aprire il proprio archivio riservato e rovesciare il torto dall'altra parte.
 
@@ -124,15 +124,15 @@ Nella sala di LogiDistretto non c'era una tabella vera contro una tabella falsa.
 1. la fornitura della Sebina costava davvero meno, e il certificato di origine era in regola;
 2. l'ovalizzazione di tre decimi, fuori dalla tolleranza dei torni, aveva davvero mandato in quarantena più di metà dei bancali e fermato gli autisti sul piazzale.
 
-Il meccanismo cognitivo che trasforma mezzo conto in una certezza assoluta è stato chiamato da Daniel Kahneman **WYSIATI** (*What You See Is All There Is* — quello che vedi è tutto ciò che c'è). Il pensiero rapido lavora sui frammenti che ha davanti, li cuce nella storia più coerente possibile ed è quasi cieco rispetto a ciò che manca dal quadro. Non valuta la completezza delle informazioni assenti: valuta quanto suona solida la storia costruita con i dati presenti.
+Daniel Kahneman ha dato un nome al meccanismo che trasforma mezzo conto in una certezza: **WYSIATI** (*What You See Is All There Is* — quello che vedi è tutto ciò che c'è). Il pensiero rapido lavora sui frammenti che ha davanti e li cuce nella storia più coerente possibile. A ciò che manca dal quadro è quasi cieco. Non si chiede che cosa manca: si chiede quanto suona solida la storia costruita con i dati presenti.
 
 Per Valerio il gestionale acquisti conteneva il prezzo franco partenza: quella era l'azienda intera. Per Claudio il monitor di magazzino mostrava le corsie ostruite e gli autisti fermi: quella era l'azienda intera. E una volta costruita la propria lettura, entra in gioco il bias di conferma. Ciascuno cerca negli archivi solo i numeri che rafforzano la propria tesi, e scarta il resto come scusa dell'altro reparto.
 
-Su questo terreno pesa anche ciò che Paul Slovic ha descritto come **euristica dell'affetto**: quando valuti una scelta, la reazione emotiva che ti suscita orienta quanto pesi benefici e rischi. Se un'operazione ti fa sentire competente e tutela il tuo premio, tendi a vedere grandi benefici e rischi trascurabili. Se una scelta altrui ti mette nei guai sul piazzale, vedi solo danni e nessun vincolo legittimo dietro.
+Su questo terreno pesa anche ciò che Paul Slovic ha descritto come **euristica dell'affetto**. Quando valuti una scelta, la reazione emotiva che ti suscita orienta quanto pesi benefici e rischi. Se un'operazione ti fa sentire competente e tutela il tuo premio, tendi a vedere grandi benefici e rischi trascurabili. Se una scelta altrui ti mette nei guai sul piazzale, vedi solo danni e nessun vincolo legittimo dietro.
 
 Il corpo di Valerio aveva registrato un segnale reale: il suo lavoro e la sua credibilità erano appena stati attaccati in pubblico davanti alla direzione. E il file sulla chiavetta Claudio l'aveva preparato davvero. L'errore è venuto dopo: trattare quel file come la prova che Claudio volesse distruggerlo, invece di guardare che cosa misurava, e rispondere con un contro-dossier clandestino.
 
-Ma fermarsi alla psicologia individuale sarebbe ingiusto verso entrambi. I fogli paralleli non nascono per cattiveria personale: nascono quasi sempre da **incentivi disallineati**. Se l'azienda premia gli acquisti solo sul taglio del prezzo unitario e premia la logistica solo sulle baie sgombre, l'organizzazione stessa sta pagando i due reparti per farsi la guerra. Chi coopera assorbendo un costo altrui perde il proprio obiettivo; chi ottimizza la propria colonna scaricando scarti a valle incassa il risultato.
+Ma fermarsi alla psicologia individuale sarebbe ingiusto verso entrambi. I fogli paralleli non nascono per cattiveria personale: nascono spesso da **incentivi disallineati**. Prendi un'azienda che premia gli acquisti solo sul prezzo unitario e la logistica solo sulle baie sgombre. Quell'azienda sta pagando i due reparti per farsi la guerra. Chi coopera assorbendo un costo altrui perde il proprio obiettivo. Chi ottimizza la propria colonna scaricando scarti a valle incassa il risultato.
 
 E quando i reparti non si fidano più del terreno comune, accade ciò che abbiamo già visto nel Capitolo 1 con Watzlawick. La discussione sul contenuto economico tende a bloccarsi, perché ogni cifra diventa una mossa di posizione. I numeri smettono di orientare l'impresa e diventano munizioni.
 
@@ -152,7 +152,7 @@ E quando i reparti non si fidano più del terreno comune, accade ciò che abbiam
 
 **Conseguenza:** immediata, forniture sospese e 84 bancali ancora fermi nelle corsie. Di sistema, la perdita stimata di 14.250 euro l'anno resta irrisolta e tra i due uffici scatta il blocco informativo.
 
-Lo snodo non è la falsità dei numeri: è la parzialità della cornice in cui ciascuno li legge, amplificata da due premi che tirano in direzioni opposte.
+Lo snodo non è che i numeri siano falsi. È che ciascuno li legge in una cornice parziale, e due premi opposti la stringono ancora di più.
 
 ## La domanda
 
@@ -180,11 +180,11 @@ Enrico non fece premesse. Proiettò una sola riga in cima alla schermata:
 
 > **Costo reale materia prima = Prezzo d'acquisto + Costi di non conformità e perizie + Stoccaggio extra e soste autisti + Impatto su utensili e tempi ciclo**
 
-«Abbiamo incrociato le fatture di O.M.P. con i registri di scarico di LogiDistretto e le note di Silvano,» disse Enrico. «Sulla Ferrometalli Sebina lo sconto del quarto trimestre proietta settantottomilaquattrocento euro l'anno. Nel solo ultimo trimestre, però, le soste passive degli autisti hanno fatto centoquattordici ore, cioè settemilanovecentottanta euro. Con lo spazio bloccato nelle campate, lo smistamento e le perizie, la proiezione annua di costo logistico arriva a novantaduemilaseicentocinquanta euro. Saldo netto: meno quattordicimiladuecentocinquanta euro l'anno, senza ancora contare gli inserti scheggiati sui torni.»
+«Abbiamo incrociato le fatture di O.M.P. con i registri di scarico di LogiDistretto e le note di Silvano,» disse Enrico. «Sulla Ferrometalli Sebina lo sconto del quarto trimestre proietta settantottomilaquattrocento euro l'anno.» Fece scorrere la tabella. «Nel solo ultimo trimestre, però, le soste passive degli autisti hanno fatto centoquattordici ore, cioè settemilanovecentottanta euro. Con lo spazio bloccato nelle campate, lo smistamento e le perizie, la proiezione annua di costo logistico arriva a novantaduemilaseicentocinquanta euro.» Si fermò sull'ultima riga. «Saldo netto: meno quattordicimiladuecentocinquanta euro l'anno, senza ancora contare gli inserti scheggiati sui torni.»
 
 Valerio guardò lo schermo senza interrompere. «Il contratto con la Sebina però è trimestrale. E io devo comunque recuperare margine dopo Apex: tornare ai vecchi grossisti ci rimette sul listino pieno.»
 
-«Infatti non torniamo ai vecchi grossisti,» intervenne Enrico, passando alla seconda tabella. «Abbiamo simulato l'offerta di un trafilatore certificato del distretto, le Trafilerie Venete. Costano il cinque per cento in più della Sebina: il risparmio lordo rispetto allo storico scende a quarantottomila euro l'anno. Però consegnano barre calibrate in tolleranza stretta, con conformità al novantanove virgola otto per cento. Togliendo circa millecinquecento euro l'anno tra sfrido fisiologico e controlli minimi, il beneficio netto stimato resta di quarantaseimilacinquecento euro l'anno. Zero corsie bloccate, e barre che entrano nei torni di Silvano senza riprese.»
+«Infatti non torniamo ai vecchi grossisti,» intervenne Enrico, passando alla seconda tabella. «Abbiamo simulato l'offerta di un trafilatore certificato del distretto, le Trafilerie Venete. Costano il cinque per cento in più della Sebina: il risparmio lordo rispetto allo storico scende a quarantottomila euro l'anno.» Indicò la colonna accanto. «Però consegnano barre calibrate in tolleranza stretta, con conformità al novantanove virgola otto per cento. Togliendo circa millecinquecento euro l'anno tra sfrido fisiologico e controlli minimi, il beneficio netto stimato resta di quarantaseimilacinquecento euro l'anno. Zero corsie bloccate, e barre che entrano nei torni di Silvano senza riprese.»
 
 Claudio fissò la riga della tolleranza e si passò una mano sulla barba. «Le Trafilerie Venete le conosco. Se arrivano così, i miei scaricano in venti minuti e i fasci vanno dritti in officina senza quarantena. Ma prima dobbiamo sgomberare gli ottantaquattro bancali già in casa.»
 
@@ -219,11 +219,11 @@ Prima di entrare in una riunione interreparto con una tabella che «dimostra che
 3. **Quale incentivo mi spinge a difendere questo numero.** Metti nero su bianco se questo dato protegge il tuo premio, il tuo budget o la tua immagine davanti alla direzione. Riconoscerlo non lo invalida: ti impedisce di spacciarlo per neutralità assoluta.
 4. **La domanda per unificare lo schermo.** Prepara una sola frase di apertura per fondere le due tabelle invece di contrapporle: *«Il mio file misura X e il tuo misura Y: quali righe dobbiamo mettere nello stesso conto per vedere il saldo reale per l'azienda?»*
 
-Se i due reparti lavorano su obiettivi che si danneggiano a vicenda, portate il conflitto di incentivi in direzione insieme: nessun foglio di calcolo risolve da solo un sistema di premi sbagliato.
+Se i due reparti lavorano su obiettivi che si danneggiano a vicenda, portate il conflitto di incentivi in direzione insieme. Nessun foglio di calcolo risolve da solo un sistema di premi sbagliato.
 
 ## Da ricordare
 
-**I numeri sono veri anche quando sono parziali.** Il meccanismo WYSIATI ti fa trattare la schermata che hai davanti come l'intera azienda, rendendoti cieco ai costi che hai scaricato sul reparto accanto.
+**I numeri sono veri anche quando sono parziali.** Il meccanismo WYSIATI ti fa trattare la schermata che hai davanti come l'intera azienda. E i costi che hai scaricato sul reparto accanto spariscono.
 
 **Non leggi mai una tabella a mente fredda.** Se un numero difende il tuo premio o il tuo ruolo, tendi a vederne solo i benefici e a minimizzare gli effetti a valle. Davanti ai numeri di un altro reparto accade l'opposto.
 
