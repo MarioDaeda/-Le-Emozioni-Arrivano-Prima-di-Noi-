@@ -8,7 +8,7 @@ Alle 14:26 di mercoledì 14 gennaio, la sala riunioni al primo piano del polo lo
 
 Sotto il pavimento, le campate in calcestruzzo ospitavano scaffalature alte dodici metri e carrelli elevatori. C'erano bancali di metalli di O.M.P. Precision, accanto ai lotti di sensoristica di NexSys in attesa di partire per la Germania. Ogni volta che si apriva una baia sul piazzale, dalle bocchette entrava l'odore di gasolio e cartone umido.
 
-Attorno al tavolo grigio sedevano cinque persone. Al centro Luca Marangon, socio e responsabile operativo di Omnia Servizi, con il tablet aperto sul piano di rete. Alla sua destra c'era Sara, responsabile del personale di O.M.P. Accanto a lei, con il portatile, Enrico De Marchi: l'analista di Omnia incaricato dopo dicembre di tenere allineati i flussi numerici della filiera.
+Attorno al tavolo grigio sedevano cinque persone. Al centro Luca Marangon, socio e responsabile operativo di Omnia Servizi, con il tablet aperto sul piano di rete. Alla sua destra c'era Sara, responsabile del personale di O.M.P., che Luca aveva convocato perché sul tavolo c'era anche il nodo dei premi di risultato dei reparti. Accanto a lei, con il portatile, Enrico De Marchi: l'analista di Omnia incaricato dopo dicembre di tenere allineati i flussi numerici della filiera.
 
 La distanza vera nella stanza correva tra i due capi del tavolo.
 
@@ -22,7 +22,7 @@ All'ordine del giorno c'era il consuntivo del quarto trimestre per le forniture 
 
 Valerio si schiarì la voce e avviò la proiezione. Sullo schermo comparve un foglio di calcolo fittissimo, con le righe di sintesi evidenziate in verde: `REPORT_ACQUISTI_Q4.xlsx`.
 
-«I numeri sono chiari,» esordì Valerio, puntando il raggio rosso sul totale in fondo. «Dopo la perdita del contratto quadro Apex ho rinegoziato le forniture di barre trafilate. Abbiamo chiuso un accordo trimestrale con un nuovo fornitore fuori distretto, la Ferrometalli Sebina, tagliando i grossisti storici. I centoquarantadue bancali consegnati nel lotto pilota del quarto trimestre segnano un calo del costo medio dell'undici virgola quattro per cento. Proiettato sull'anno, significa settantottomilaquattrocento euro di minor costo d'acquisto per O.M.P. Il budget acquisti chiude sopra l'obiettivo fissato dalla direzione.»
+«I numeri sono chiari,» esordì Valerio, puntando il raggio rosso sul totale in fondo. «Dopo la perdita del contratto quadro Apex ho rinegoziato le forniture di barre trafilate. Abbiamo chiuso un accordo trimestrale con un nuovo fornitore fuori distretto, la Ferrometalli Sebina, tagliando i grossisti storici. I centoquarantadue bancali consegnati nel quarto trimestre segnano un calo del costo medio dell'undici virgola quattro per cento. Proiettato sull'anno, significa settantottomilaquattrocento euro di minor costo d'acquisto per O.M.P. Il budget acquisti chiude sopra l'obiettivo fissato dalla direzione.»
 
 Posò il puntatore sul tavolo, si sistemò gli occhiali e guardò Luca come chi ha appena messo in cassa un assegno circolare.
 
@@ -53,7 +53,7 @@ Due secondi dopo il foglio verde sparì, sostituito da una tabella a righe rosse
 
 Nella stanza calò il silenzio. Dal piazzale arrivò lo sfiato pneumatico di un bilico in manovra.
 
-Claudio puntò l'indice verso Valerio. «Questo è il tuo risparmio, Guidotti. Hai comprato barre di seconda scelta per far vedere all'amministratore che tagli i listini. Arrivano ovalizzate di tre decimi: nelle pinze dei torni di Silvano non passano. Ho ottantaquattro bancali fermi nelle campate 4 e 5 che ostruiscono le corsie dei carrelli. I camion dei clienti tedeschi aspettano ore sulla banchina e mi fatturano settanta euro l'ora di sosta passiva. Tu porti a casa il premio su settantottomila euro di sconto, e scarichi sul piazzale novantaduemila euro di costi vivi.»
+Claudio puntò l'indice verso Valerio. «Questo è il tuo risparmio, Guidotti. Hai comprato barre di seconda scelta per far vedere all'amministratore che tagli i listini. Arrivano ovalizzate di tre decimi: nelle pinze dei torni di Silvano non passano. Ho ottantaquattro bancali fermi nelle campate 4 e 5 che ostruiscono le corsie dei carrelli. I camion dei trasportatori aspettano ore sulla banchina e mi fatturano settanta euro l'ora di sosta passiva. Tu porti a casa il premio su settantottomila euro di sconto, e scarichi sul piazzale novantaduemila euro di costi vivi.»
 
 La gola di Valerio si chiuse di colpo. Il battito gli salì fino al colletto della camicia. Sotto il bordo del tavolo le dita strinsero la stoffa dei pantaloni.
 
@@ -65,7 +65,7 @@ Valerio si alzò, la voce salita di tono, e aprì sul portatile una cartella pro
 
 «Parli di costi occulti proprio tu, Marcolini?» disse, girando lo schermo verso Luca. «Allora guardiamo le ore di ritardo di carico accumulate dai tuoi turni a novembre. Guardiamo le dodici bolle perse perché sul piazzale non usate i terminali di NexSys come si deve. Hai ottantaquattro bancali fermi perché non sai gestire le corsie, e adesso usi il fornitore per coprire il tuo disordine.»
 
-«I miei ragazzi spostano fasci di barre con tre decimi di pancia che sbilanciano le forche!» ribatté Claudio, battendo il palmo sul tavolo. «Scendi tu sulle baie a scaricarli nelle corsie strette!»
+«I miei ragazzi spostano due volte ogni fascio che torna indietro dalla quarantena!» ribatté Claudio, battendo il palmo sul tavolo. «Scendi tu sulle baie a scaricarli nelle corsie strette!»
 
 «I certificati di collaudo della trafileria erano firmati all'origine!» rispose Valerio, battendo la mano sul fascicolo. «Se chi accetta il carico sulla rampa non controlla, non è un problema degli acquisti!»
 
@@ -111,7 +111,7 @@ Valerio abbassò lo sguardo sulla tovaglia di carta. Nella testa i due totali si
 
 «Meno quattordicimiladuecentocinquanta,» mormorò. «Sull'anno ci rimettiamo.»
 
-«E non hai contato le frese scheggiate in officina,» disse Paolo, riprendendo la forchetta. «Il guaio è che a te pagano il premio sul prezzo alla tonnellata, e scommetto che quell'altro lo pagano sulle baie libere. Finché vi tengono su due fogli separati, vi scannate per forza. Domani però scegli tu. O torni in sala a difendere le tue bolle contro i suoi magazzinieri, o chiedi a Luca di mettere tutti e due i costi sullo stesso foglio prima del prossimo ordine. Adesso mangia, che è freddo.»
+«E non hai contato le frese scheggiate in officina,» disse Paolo, riprendendo la forchetta. «Domani però scegli tu. O torni in sala a difendere le tue bolle contro i suoi magazzinieri, o chiedi a Luca di mettere tutti e due i costi sullo stesso foglio prima del prossimo ordine. Adesso mangia, che è freddo.»
 
 ## Quello che vedi è tutto ciò che c'è
 
@@ -170,7 +170,7 @@ E subito sotto la verifica pratica: **che cosa succede a valle della mia colonna
 
 Giovedì 15 gennaio, ore 11:15.
 
-Nella sala riunioni di Omnia non c'era nessuna chiavetta sul tavolo. Sullo schermo era aperto un solo modello. Enrico De Marchi l'aveva preparato la mattina presto, incrociando i vincoli di O.M.P. e LogiDistretto. Era il primo file di rete che presentava da solo dopo le regole concordate con Andrea a dicembre.
+Nella sala riunioni di Omnia non c'era nessuna chiavetta sul tavolo. Sullo schermo era aperto un solo modello. Enrico De Marchi l'aveva preparato la mattina presto, incrociando i vincoli di O.M.P. e LogiDistretto. Era il primo file di rete che presentava da solo dopo le regole concordate con Luca a dicembre.
 
 Luca sedeva al centro, Sara vicino alla porta. Valerio aveva di nuovo penna e taccuino allineati sul bordo, la mascella tesa; Claudio teneva i gomiti sul tavolo nella stessa felpa blu del giorno prima.
 
@@ -202,7 +202,7 @@ Sul tavolo fissarono quattro punti operativi e lasciarono chiari quelli ancora a
 
 Nell'atrio d'uscita Claudio si infilò le chiavi del piazzale in tasca e si fermò accanto a Valerio.
 
-«Guidotti, domani mattina alle sei e mezza passa sulle baie. Così vedi dal vivo cosa fa un fascio con tre decimi di pancia sulle forche di un carrello.»
+«Guidotti, domani mattina alle sei e mezza passa sulle baie. Così vedi dal vivo che cosa vuol dire spostare due volte ottantaquattro bancali in corsie strette.»
 
 Valerio chiuse la borsa. La tensione nelle spalle non era sparita, ma la voce uscì piana.
 

@@ -10,7 +10,7 @@ Cuscinetto della testa. Non adesso, non domani. Sull'ergal tiene fino a Natale; 
 
 Si alzò puntando la mano sulla colonna e aspettò che il ginocchio destro smettesse di protestare. Sessantuno anni, quarantatré di officina, cominciati a diciotto su un tornio parallelo che aveva la leva del cambio consumata come un manico di coltello. Sulla mano sinistra le cicatrici bianche di una fresa saltata nel 1997. In fabbrica lo chiamavano la memoria dell'officina, e lui sapeva che quel soprannome aveva una data di scadenza: nella tasca interna del giaccone, piegata in quattro, c'era la lettera del patronato. Decorrenza pensione primo aprile 2026.
 
-Sul piazzale la brina aveva lasciato una patina bianca sui bancali accatastati e i carrelli tiravano righe d'acqua sull'asfalto. Dentro, l'aria sapeva di emulsione tiepida e di ghisa fredda. Quarantaquattro macchine: ventidue centri a cinque assi, dodici torni motorizzati, dieci rettifiche. Sull'isola 4 Marta stava caricando i grezzi con Davide accanto, e il ragazzo teneva l'alesametro come glielo aveva insegnato lei, con due dita sotto l'arco e non a pugno. L'affiancamento era finito venerdì. Le validazioni delle tre del pomeriggio erano arrivate tutti i giorni, puntuali. Marta non aveva più parlato di dimissioni, e non le aveva ritirate.
+Sul piazzale la brina aveva lasciato una patina bianca sui bancali accatastati e i carrelli tiravano righe d'acqua sull'asfalto. Dentro, l'aria sapeva di emulsione tiepida e di ghisa fredda. Quarantaquattro macchine: ventidue centri a cinque assi, dodici torni motorizzati, dieci rettifiche. Sull'isola 4 il primo turno stava caricando i grezzi. Da due settimane, nel pomeriggio, Davide teneva l'alesametro come glielo aveva insegnato Marta, con due dita sotto l'arco e non a pugno. L'affiancamento era finito venerdì. Le validazioni delle tre del pomeriggio erano arrivate tutti i giorni, puntuali. Marta non aveva più parlato di dimissioni, e non le aveva ritirate.
 
 Silvano salì la scaletta di ferro del gabbiotto vetrato, un metro e mezzo sopra il reparto, e accese il terminale della pianificazione.
 
@@ -92,7 +92,7 @@ Fabio indietreggiò sul ballatoio e scese i gradini a due a due. Raccolse i fogl
 
 La porta tagliafuoco si chiuse.
 
-Per dieci minuti nessuno ricaricò un bancale né chiuse un cambio pezzo. Sull'isola 4 Marta restò ferma con l'alesametro a mezz'aria, e gli altri guardavano da dietro le barriere fotoelettriche.
+Per dieci minuti nessuno ricaricò un bancale né chiuse un cambio pezzo. Sull'isola 4 l'operatore del primo turno restò fermo con l'alesametro a mezz'aria, e gli altri guardavano da dietro le barriere fotoelettriche.
 
 Solo nel gabbiotto Silvano si lasciò cadere sulla sedia. Le mani tremavano. Aveva difeso il reparto da un abuso. Su questo non aveva un dubbio.
 
@@ -128,7 +128,7 @@ Aprì il quaderno sotto la lampada al neon del banco da lavoro. Prima della pagi
 
 Li rilesse con la penna ferma sopra il foglio.
 
-Ventina di persone ferme a guardare sul corridoio — Marta, i due del primo, i carrellisti — per dieci minuti buoni. Fece il conto senza volerlo, come lo faceva da quarantatré anni: tre ore e venti di manodopera pagata buttate, più i cambi pezzo ritardati sulle isole. E che cosa avevano visto quei venti? Avevano visto il capofficina tirare un pugno sul banco, urlare «criminale» e buttare una cartellina macchiata di caffè sul ballatoio. Le schede dei tempi ciclo, quelle che dimostravano perché trecento pezzi in quindici giorni erano fisicamente impossibili, erano rimaste chiuse nel computer del gabbiotto. Non gliele aveva nemmeno stampate.
+Ventina di persone ferme a guardare sul corridoio — i due del primo turno, i carrellisti, quelli delle rettifiche — per dieci minuti buoni. Fece il conto senza volerlo, come lo faceva da quarantatré anni: tre ore e venti di manodopera pagata buttate, più i cambi pezzo ritardati sulle isole. E che cosa avevano visto quei venti? Avevano visto il capofficina tirare un pugno sul banco, urlare «criminale» e buttare una cartellina macchiata di caffè sul ballatoio. Le schede dei tempi ciclo, quelle che dimostravano perché trecento pezzi in quindici giorni erano fisicamente impossibili, erano rimaste chiuse nel computer del gabbiotto. Non gliele aveva nemmeno stampate.
 
 Se entrava domani mattina dall'amministratore a sventolare le dimissioni, Fabio aveva venti testimoni dell'aggressione e lui aveva solo la propria rabbia.
 
@@ -276,7 +276,7 @@ Fabio rientrò alle 14:41. Non sorrideva e non aveva l'aria di chi ha vinto.
 
 «Il buyer è disponibile in via preliminare a prendere quaranta pezzi entro il 18 dicembre, certificati, e altri dieci il 7 gennaio, con la serie a partire dal 19 gennaio in lotti settimanali. Ma non ha l'ultima parola da solo: la sospensione della penale passa dal loro ufficio legale entro venerdì 5, e sul prezzo pieno ha già messo le mani avanti — quasi certamente ci chiederanno almeno metà dello sconto di volume per spostare il grosso a gennaio.»
 
-«Quaranta pezzi sono trentatré ore e venti,» disse Silvano. «Su trentaquattro di riserva guasti. E vanno tutti sull'isola 4: la 3 ha il cuscinetto della testa che canta, sull'ergal tiene fino al 18 ma col titanio cede in due giorni.»
+«Quaranta pezzi sono trentatré ore e venti,» disse Silvano. «Su trentaquattro di riserva guasti. I piazzamenti e la taratura del primo lotto, sei ore, li tolgo alla coda Apex: quei supporti slittano di un giorno, ma sono già pagati. E vanno tutti sull'isola 4: la 3 ha il cuscinetto della testa che canta, sull'ergal tiene fino al 18 ma col titanio cede in due giorni.»
 
 «Vuol dire che non si può fare?»
 
@@ -286,7 +286,7 @@ Sara scrisse. Chi, cosa, entro quando, chi lo sa.
 
 Quando ebbero finito, sul foglio di carta da pacchi c'erano quattro righe e quattro punti ancora scoperti.
 
-**Quello che si poteva decidere subito.** Fabio manda la proposta di addendum al cliente entro mercoledì 3 per la risposta di venerdì 5, con dentro la clausola che il rischio sulla prima tranche è dichiarato. Silvano mette in macchina i quaranta pezzi sull'isola 4 — l'unica con la testa sana — azzerando quasi del tutto la riserva guasti di reparto, e prenota la sostituzione del cuscinetto dell'isola 3 per la fermata del 19 dicembre. Sara porta in approvazione all'amministratore i numeri aggiornati del margine e la procedura di fattibilità firmata dal capofficina prima di qualsiasi offerta con penali. Giovedì 4, alle sette, incontro con la RSU: presente Silvano, presente Fabio.
+**Quello che si poteva decidere subito.** Fabio manda la proposta di addendum al cliente entro mercoledì 3 per la risposta di venerdì 5, con dentro la clausola che il rischio sulla prima tranche è dichiarato. Silvano mette in macchina i quaranta pezzi sull'isola 4 — l'unica con la testa sana — azzerando quasi del tutto la riserva guasti di reparto e spostando di un giorno la coda dei supporti Apex per i piazzamenti, e prenota la sostituzione del cuscinetto dell'isola 3 per la fermata del 19 dicembre. Sara porta in approvazione all'amministratore i numeri aggiornati del margine e la procedura di fattibilità firmata dal capofficina prima di qualsiasi offerta con penali. Giovedì 4, alle sette, incontro con la RSU: presente Silvano, presente Fabio.
 
 **Quello che restava scoperto.** L'amministratore non aveva ancora visto né i numeri al trentaquattro per cento né la regola di fattibilità. L'ufficio legale di Stoccarda poteva respingere l'addendum o pretendere uno sconto che portava la commessa sotto il trentadue per cento, e nessuno in quella stanza sapeva se l'ordine sarebbe partito davvero. E la frase sui turni e sul capofficina troppo stanco, quella Fabio non l'aveva ritirata: aveva detto che l'aveva detta perché Silvano gli aveva dato del criminale davanti a tutto il reparto, che è una spiegazione e non è una scusa.
 

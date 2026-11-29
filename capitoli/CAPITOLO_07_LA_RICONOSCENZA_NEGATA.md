@@ -48,7 +48,7 @@ Marta arrivò davanti all'armadietto numero 14, nello spogliatoio deserto, e fec
 
 Dal ripiano in alto prese la cassetta di legno di faggio con i cardini d'ottone: la serie di micrometri centesimali che suo padre le aveva messo in mano il primo giorno di lavoro, nel settembre del 2004. Staccò dallo sportello la fotografia sbiadita dei suoi due figli da piccoli, con il nastro ingiallito agli angoli. Prese il taccuino nero con l'elastico, pieno di tabelle scritte a matita sulle derive termiche delle macchine da gennaio a luglio, mese per mese, che nessun manuale riportava.
 
-Infilò tutto nella borsa di tela verde. Lasciò lo sportello aperto, con il tesserino magnetico appeso al gancio.
+Infilò tutto nella borsa di tela verde. Timbrò l'uscita, poi lasciò lo sportello aperto, con il tesserino magnetico appeso al gancio.
 
 Uscì dal cancello mentre cominciava a piovere di traverso sulla zona industriale. Avviò la macchina senza voltarsi verso le finestre illuminate del primo piano. Lunedì mattina non sarebbe rientrata. I pezzi da pochi micron se li facesse girare l'ingegnere nuovo con le sue presentazioni.
 
@@ -166,7 +166,7 @@ Le scandì contando sulle dita, senza alzare il tono.
 
 Moretti annotò tre righe sul blocco e alzò la testa verso Sara. «Sul primo punto firmo oggi stesso: senza un presidio metrologico autonomo, gli audit tedeschi di primavera non li passiamo. Le ore di formazione e il budget di taratura li appoggio per iscritto, ma impegnano ore e spesa: decide l'amministratore, come sul livello e sulla retribuzione.»
 
-Sara appoggiò la penna sul fascicolo. «Ferrari rientra in sede alle undici. Non vi prometto un sì al telefono e non faccio ultimatum che poi ci si rivoltano contro. Quello che possiamo chiudere stamattina, prima delle nove, è l'istruzione operativa firmata da Gianluca e da me che ti assegna formalmente l'autorità di fermo impianto sulle derive di qualità. Alle undici porto io e Gianluca a Ferrari la proposta scritta su livello, indennità, ore di formazione e budget di taratura, con una scadenza chiara: risposta scritta entro venerdì 30.»
+Sara appoggiò la penna sul fascicolo. «Ferrari rientra in sede alle undici. Non vi prometto un sì al telefono e non faccio ultimatum che poi ci si rivoltano contro. Quello che possiamo chiudere stamattina, prima delle nove, è l'istruzione operativa firmata da Gianluca e da me che ti assegna formalmente l'autorità di fermo impianto sulle derive di qualità. Alle undici portiamo io e Gianluca a Ferrari la proposta scritta su livello, indennità, ore di formazione e budget di taratura, con una scadenza chiara: risposta scritta entro venerdì 30.»
 
 Marta guardò prima Sara, poi Moretti.
 

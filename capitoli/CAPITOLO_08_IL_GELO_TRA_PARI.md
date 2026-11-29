@@ -26,13 +26,13 @@ Andrea rimase fermo con il foglietto tra le dita.
 
 La mandibola si chiuse di scatto. Un calore acre gli salì lungo il collo fino alle tempie e il respiro si fermò a metà gola.
 
-Non era più una pratica in ritardo. Era il conto di quindici anni buttato su una scrivania vuota. Dal 2010 insieme, partiti con un tavolo di formica e quattro sedie di seconda mano, le fideiussioni firmate sulle case di famiglia, i mesi dopo la perdita di Apex. *Siamo soci al cinquanta per cento, dividiamo fatica e rischi.* E invece no: con centottantamila euro in scadenza a mezzanotte, Luca spegneva lo schermo per un allenamento di basket e un mal di testa. Nell'ultimo anno aveva sempre trovato una scusa per frenare, per uscire alle cinque, per lasciare la trincea a lui mentre si teneva metà degli utili.
+Non era più una pratica in ritardo. Era il conto di quindici anni buttato su una scrivania vuota. Dal 2010 insieme, partiti con un tavolo di formica e quattro sedie di seconda mano, le fideiussioni personali, i mesi dopo la perdita di Apex. *Siamo soci al cinquanta per cento, dividiamo fatica e rischi.* E invece no: con centottantamila euro in scadenza a mezzanotte, Luca spegneva lo schermo per un allenamento di basket e un mal di testa. Nell'ultimo anno aveva sempre trovato una scusa per frenare, per uscire alle cinque, per lasciare la trincea a lui mentre si teneva metà degli utili.
 
 Andrea chiuse il pugno sul biglietto giallo fino a ridurlo a una pallina di carta. Prese la cartellina azzurra e tornò nel proprio ufficio.
 
 ## La mail dopo mezzanotte
 
-Ci vollero cinque ore. Il portale regionale accettava la firma digitale disgiunta di uno dei due amministratori: Andrea firmò con la propria, da legale rappresentante, senza la seconda firma che la procedura interna di Omnia chiedeva per gli atti verso la rete. Il portale rifiutava i file fuori formato: Andrea dovette riaprire ogni prospetto ambientale, rigenerare gli allegati e ricaricare le firme una per una. Alle 21:40 il sistema bloccò il documento di LogiDistretto per un errore di certificato, costringendolo a tre chiamate al numero dell'assistenza regionale mentre i minuti correvano verso la chiusura.
+Ci vollero cinque ore. Il portale regionale accettava la firma digitale disgiunta di uno dei due amministratori: Andrea firmò con la propria, da legale rappresentante, senza la seconda firma che la procedura interna di Omnia chiedeva per gli atti verso la rete. Il portale rifiutava i file fuori formato: Andrea dovette riaprire ogni prospetto ambientale, rigenerare gli allegati e ricaricare le firme una per una. Alle 21:40 il sistema rifiutò anche la relazione di LogiDistretto, salvata in un formato non ammesso, e Andrea dovette convertirla e ricaricarla due volte mentre i minuti correvano verso la chiusura.
 
 Alle 23:44 — quindici minuti prima del blocco dei server — comparve la ricevuta di trasmissione: `VR-2026-8891-CONF`. Il bando era salvo.
 
@@ -40,7 +40,7 @@ Nel petto di Andrea non arrivò nessun sollievo. Restava solo un rancore lucido,
 
 Alle 00:18, invece di spegnere il computer, aprì la posta elettronica. Scrisse tre capoversi indirizzati a Luca. Nel campo della copia conoscenza inserì due indirizzi: il dottor Zantedeschi, commercialista storico di Omnia, e il revisore societario.
 
-*«Caro Luca, prendo atto che ieri alle 17:15 hai lasciato l'ufficio abbandonando una cartellina incompleta a poche ore dalla scadenza del bando da 180.000 euro, scaricando su di me il caricamento finale. Ho provveduto personalmente alle 23:44, evitando un danno grave alla società e alla rete. Constato che la condivisione paritetica delle responsabilità operative, presupposto del nostro 50%, è venuta meno. Provvederò a convocare un consiglio di amministrazione straordinario per rivedere le deleghe operative e i compensi di funzione. Cordiali saluti, Andrea.»*
+*«Caro Luca, prendo atto che ieri alle 17:15 hai lasciato l'ufficio abbandonando una cartellina incompleta a poche ore dalla scadenza del bando da 180.000 euro, scaricando su di me il caricamento finale. Ho provveduto personalmente alle 23:44, evitando un danno grave alla società e alla rete. Constato che la condivisione paritetica delle responsabilità operative, presupposto del nostro 50%, è venuta meno. Provvederò a convocare d'urgenza il consiglio di amministrazione per rivedere le deleghe operative e i compensi di funzione. Cordiali saluti, Andrea.»*
 
 Premette Invio. Spense il monitor e scese nel parcheggio gelato.
 
@@ -70,9 +70,9 @@ Elena scosse la testa, irritata. «Le cause tra soci al cinquanta per cento io l
 
 Andrea esitò. «No.»
 
-«E sai almeno com'è messo in questo periodo?» continuò lei. «Silvia mi ha chiamato oggi pomeriggio per un consiglio sul suo contratto — lo sai che a dicembre a scuola non gliel'hanno rinnovato, sì? — e mi ha detto che lunedì è passata a prendere Luca in ufficio, bianco come un cencio, e che a casa si è chiuso al buio. Ti sei chiesto mezzo secondo se stava male davvero, prima di fucilarlo davanti al commercialista?»
+«E sai almeno com'è messo in questo periodo?» continuò lei. «A novembre Luca ti ha chiesto una verifica esterna e tu hai deciso da solo che cosa voleva dire. Adesso stai rifacendo la stessa cosa. Ti sei chiesto mezzo secondo se stava male davvero, prima di fucilarlo davanti al commercialista?»
 
-Andrea rimase fermo. Del contratto di Silvia non si ricordava nemmeno. E non aveva composto il numero di Luca una sola volta in sei ore.
+Andrea rimase fermo. Non lo sapeva. E non aveva composto il numero di Luca una sola volta in sei ore.
 
 «Se uno sta male chiama,» disse, più piano. «Non lascia un post-it.»
 
@@ -84,11 +84,11 @@ Uscì dallo studio lasciandolo davanti alla finestra buia.
 
 Com'è che una società costruita in quindici anni arriva a un passo dalla liquidazione in sei ore, partendo da un biglietto giallo?
 
-Nel 1946 lo psicologo belga Albert Michotte mostrò un fatto sorprendente sulla percezione: quando vediamo un oggetto urtarne un altro che si mette in moto, non deduciamo la causalità con un ragionamento, ma la *vediamo* subito come un dato diretto. Daniel Kahneman, che riprende Michotte, ne ricava un'idea utile: la stessa immediatezza vale per le intenzioni. Davanti a un evento che ci colpisce, la mente tende a non vedere un incidente ambiguo, ma subito un'intenzione.
+Nel 1946 lo psicologo belga Albert Michotte mostrò un fatto sorprendente sulla percezione: quando vediamo un oggetto urtarne un altro che si mette in moto, non deduciamo la causalità con un ragionamento, ma la *vediamo* subito come un dato diretto. Daniel Kahneman riprende Michotte per la causalità fisica e osserva che un'immediatezza simile agisce spesso anche quando leggiamo le intenzioni altrui. Davanti a un evento che ci colpisce, la mente tende a non vedere un incidente ambiguo, ma subito un'intenzione.
 
 Andrea non ha letto «ufficio vuoto + emicrania + allegati da caricare». Ha visto un tradimento deliberato.
 
-A rendere quella lettura ancora più rigida può intervenire una tendenza che abbiamo visto con Andrea ed Enrico nel Capitolo 5, e che tra soci alla pari pesa di più: l'**asimmetria tra attore e osservatore**. Quando giudichi una tua mancanza o una tua durezza, hai davanti tutto il contesto interno — il sonno perso, la pressione delle banche, il peso della scadenza — e tendi a spiegarla con la situazione. Quando giudichi il tuo socio, vedi solo la sedia vuota e il biglietto: non hai accesso alla sua stanchezza, e così tendi a spiegare la sua assenza con il suo carattere (*disimpegnato, parassita, sleale*).
+A rendere quella lettura ancora più rigida può intervenire una tendenza che abbiamo visto con Luca ed Enrico nel Capitolo 5, e che tra soci alla pari pesa di più: l'**asimmetria tra attore e osservatore**. Quando giudichi una tua mancanza o una tua durezza, hai davanti tutto il contesto interno — il sonno perso, la pressione delle banche, il peso della scadenza — e tendi a spiegarla con la situazione. Quando giudichi il tuo socio, vedi solo la sedia vuota e il biglietto: non hai accesso alla sua stanchezza, e così tendi a spiegare la sua assenza con il suo carattere (*disimpegnato, parassita, sleale*).
 
 Qui entra il passaggio decisivo del modello di Richard Lazarus sulla responsabilità: **la differenza tra un limite e una colpa volontaria**. Lo stesso identico fatto — un bando da chiudere da soli a mezzanotte — produce due emozioni opposte a seconda della causa che gli attribuisci. Se lo leggi come scelta volontaria di un socio che si approfitta di te (*blame*), sale la rabbia punitiva e parte l'impulso di colpirlo. Se scopri che dietro c'era un cedimento fisico fuori dal suo controllo, la rabbia crolla e lascia posto a tutt'altro: allarme, senso di colpa, bisogno di capire.
 
@@ -108,7 +108,7 @@ Perché mettere terzi in copia (il commercialista, il revisore, l'avvocato) camb
 
 **Impulso:** colpire il socio sul piano formale e metterlo davanti a testimoni autorevoli.
 
-**Comportamento:** nessuna telefonata a Luca; chiusura solitaria del bando alle 23:44; invio alle 00:18 di una mail di contestazione con richiesta di consiglio straordinario, mettendo in copia il commercialista Zantedeschi e il revisore.
+**Comportamento:** nessuna telefonata a Luca; chiusura solitaria del bando alle 23:44; invio alle 00:18 di una mail di contestazione con richiesta di convocare d'urgenza il consiglio, mettendo in copia il commercialista Zantedeschi e il revisore.
 
 **Conseguenza:** immediata, Luca coinvolge il proprio legale e non si presenta in sede, i collaboratori avvertono la frattura. Possibile, se non rientrata: stallo societario al 50%, paralisi della firma di Omnia, sfiducia delle banche e danno alla filiera.
 
@@ -122,7 +122,7 @@ Prima di formalizzare un'accusa contro un socio o un pari, la domanda che devi p
 
 E subito sotto la verifica che impedisce i danni irreversibili: **prima di scrivere una riga con terzi in copia, gli ho mai chiesto a voce che cosa è successo?**
 
-**D'istinto:** «Prendo atto del tuo disimpegno e convoco il consiglio straordinario con il commercialista in copia.»
+**D'istinto:** «Prendo atto del tuo disimpegno e convoco d'urgenza il consiglio, con il commercialista in copia.»
 
 **In processo:** «Ieri ho chiuso io il bando alle 23:44. Domattina alle sette e mezza ci vediamo da soli in ufficio per capire che cosa è successo e come reggiamo i carichi.»
 
@@ -154,7 +154,7 @@ Nella stanza scese un silenzio pesante. L'immagine di Luca aggrappato al lavandi
 
 Restarono seduti quasi un'ora, mentre fuori il piazzale si riempiva di macchine. Non ne uscì un abbraccio né una pace fatta: ne uscirono quattro misure concrete e due nodi lasciati aperti con chiarezza.
 
-**Quello che partiva subito.** Alle nove, mail congiunta a Zantedeschi e al revisore per ritirare la richiesta di consiglio straordinario come disguido rientrato tra i soci. Luca si prendeva due giorni per gli accertamenti medici, mentre Enrico e lo studio esterno coprivano l'ordinario amministrativo. Istituzione di un'ora fissa ogni venerdì alle 16:30, a porte chiuse e senza schermi, per verificare carichi operativi e tenuta personale di entrambi. Regola secca e reciproca: nessuna comunicazione formale con terzi in copia su attriti interni senza un incontro a due prima.
+**Quello che partiva subito.** Alle nove, mail congiunta a Zantedeschi e al revisore per ritirare la richiesta di convocazione del consiglio come disguido rientrato tra i soci. Luca si prendeva due giorni per gli accertamenti medici, mentre Enrico e lo studio esterno coprivano l'ordinario amministrativo. Istituzione di un'ora fissa ogni venerdì alle 16:30, a porte chiuse e senza schermi, per verificare carichi operativi e tenuta personale di entrambi. Regola secca e reciproca: nessuna comunicazione formale con terzi in copia su attriti interni senza un incontro a due prima.
 
 **Quello che restava scoperto.** La fiducia tra i due soci restava incrinata, e nessuno dei due fece finta del contrario. Luca chiese di rivedere entro trenta giorni i patti parasociali con i rispettivi legali, introducendo un diritto di veto operativo sui nuovi carichi oltre la capacità della struttura e una clausola chiara di valutazione per uscire da un eventuale stallo al cinquanta per cento. Lo disse senza alzare la voce: «Proviamo fino all'estate. Se a luglio siamo tornati al ritmo di prima, ci sediamo a parlare di come separarci senza distruggere l'azienda.»
 

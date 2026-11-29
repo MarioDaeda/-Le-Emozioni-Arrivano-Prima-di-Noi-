@@ -8,7 +8,7 @@ La cartellina arancione aveva cambiato posto quattro volte. Dall'angolo destro d
 
 La vibrazione sorda delle fresatrici a cinque assi saliva attraverso la soletta e arrivava alle gambe della sedia. Ci si abituava in una settimana, poi non la si sentiva più per anni, e ogni tanto tornava a galla in un pomeriggio come quello, quando l'edificio si svuotava e il battito delle macchine restava l'unica cosa viva al primo piano.
 
-Dalla finestra il reparto lavorazioni meccaniche era una distesa ordinata di carter blu. Centoventi dipendenti, quarantaquattro macchine utensili, tolleranze che scendevano ai due micron. Nel distretto l'officina passava per un orologio svizzero trapiantato nella pianura veronese, e per anni lo era stato. Ogni lotto per i tedeschi usciva certificato pezzo per pezzo, con una penale da ottocento euro all'ora di fermo linea cliente appesa al collo di tutti.
+Dalla finestra il reparto lavorazioni meccaniche era una distesa ordinata di carter blu. Centoventi dipendenti, quarantaquattro macchine utensili, tolleranze che scendevano ai due micron. Nel distretto l'officina passava per un orologio svizzero trapiantato nella pianura veronese, e per anni lo era stato. Poi, a settembre, Apex aveva stracciato il contratto quadro. Ogni lotto per i tedeschi usciva certificato pezzo per pezzo, con una penale da ottocento euro all'ora di fermo linea cliente appesa al collo di tutti.
 
 Erano le 16:24 di venerdì 14 novembre.
 
@@ -98,7 +98,7 @@ Marta non rispose. Guardò l'orologio a parete: 19:50. Il suo turno era finito v
 
 Il lotto erano centottanta boccole. Il ritiro del corriere era prenotato per le sei del mattino. Senza quel nulla osta il centro non caricava il programma pezzo successivo, e senza i pezzi certificati il bilico partiva vuoto e la penale cominciava a correre.
 
-Si tolse la giacca di flanella, rimise gli occhiali di protezione, prese l'alesametro e la lampada a led ed entrò nella cabina, sapendo che aveva davanti almeno tre ore di misurazioni a mano.
+Si tolse la giacca di flanella, rimise gli occhiali di protezione, prese l'alesametro e la lampada a led e si piazzò al banco di misura accanto alla cabina, sapendo che aveva davanti almeno tre ore di misurazioni a mano.
 
 «Il mandrino stanotte non si ferma», disse a Silvano, la voce come vetro rotto. «Misuro io i grezzi uno per uno e firmo col mio badge. Il ragazzo del terzo carica e vigila. Poi torno all'alba per la certificazione.»
 
@@ -250,7 +250,7 @@ Marta si asciugò le dita su uno straccio, lentamente, un dito alla volta.
 
 «Le scuse non mi tolgono il freddo di ieri notte dalle mani, Sara. Ho timbrato alle dieci e mezza ieri sera, tre ore di straordinario, e alle cinque ero di nuovo qui per il bilico.» Lo straccio finì sul banco. «Davide è un bravo ragazzo. Ma se non sa usare il MES sui cinque assi deve dirlo, e se ha la testa da un'altra parte le macchine non aspettano che suo padre guarisca. Qui i pezzi girano a centesimi. Se sbaglio io, l'azienda mi chiede i danni. Se sbaglia lui, voi dell'ufficio gli date una carezza e io faccio la notte.»
 
-«Hai ragione.»
+«Hai ragione. E sei rientrata dopo sei ore e mezza: non dovevi, e questo è un problema mio, non tuo.»
 
 «E poi c'è la carta.» Marta prese la cartellina dal banco e la aprì sul foglio degli scarti. «Questa l'ho compilata io. Se la archivi, lo so io. Non è che me ne accorgo tre settimane dopo quando mi richiamano i tedeschi.»
 

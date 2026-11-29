@@ -60,7 +60,7 @@ Cinzia raccolse i fogli con una lentezza da persona che non vuole essere ricorda
 
 «Non c'è nessun ritardo. C'è un ultimo controllo.»
 
-Lo disse e sentì la frase falsa in bocca. Dalla faccia degli altri capì che l'avevano sentita falsa anche loro.
+Lo disse e sentì la frase falsa in bocca. Dalla faccia degli altri gli parve che l'avessero sentita falsa anche loro.
 
 Il consulente chiese se dovesse preparare una versione aggiornata. «Non c'è niente da aggiornare.» Se ne accorse mentre lo diceva: due minuti prima accusava gli altri di scivolare via dai numeri, adesso i numeri era lui a non volerli più guardare.
 
@@ -202,7 +202,7 @@ Il secondo registro non usciva dalla testa della collega, che nessuno poteva apr
 
 Confondere «ho visto che ha abbassato gli occhi» con «ho visto che era d'accordo con Luca» nasconde il passaggio in cui un indizio diventa una conclusione. È lì che si infila quasi tutta la conflittualità d'ufficio: in un cambio di verbo che nessuno nota.
 
-Le parole di Luca erano un fatto. Il momento e il tono facevano parte del fatto, per quanto meno facili da inchiodare con precisione. Che Luca volesse proteggere l'azienda era una lettura possibile; che volesse indebolire Andrea, un'altra. Entrambe compatibili con la scena: proprio per questo non equivalenti, e non ugualmente probabili.
+Le parole di Luca erano un fatto. Il momento e il tono facevano parte del fatto, per quanto meno facili da inchiodare con precisione. Che Luca volesse proteggere l'azienda era una lettura possibile; che volesse indebolire Andrea, un'altra. Entrambe compatibili con la scena: ma non per questo equivalenti, né ugualmente probabili.
 
 Servivano altre informazioni. Plausibile non significa ancora accertato.
 

@@ -28,7 +28,7 @@ Ferrari deglutì. «Nessuno? Silvano? Marta? Dai, la trasparenza si costruisce p
 
 Dalla quarta fila stridette una sedia sul pavimento.
 
-Si alzò Dario Meneghelli. Cinquantadue anni compiuti a gennaio, ventotto passati alle rettifiche tangenziali di O.M.P. Aveva le braccia segnate da vecchie schegge di mola e gli occhiali da lettura tenuti insieme sul ponte con tre giri di nastro isolante nero. Nel reparto aveva visto passare quattro direttori, due casse integrazioni e cinque presentazioni aziendali con nomi nuovi.
+Si alzò Dario Meneghelli, delegato RSU del reparto rettifiche. Cinquantadue anni compiuti a gennaio, ventotto passati alle rettifiche tangenziali di O.M.P. Aveva le braccia segnate da vecchie schegge di mola e gli occhiali da lettura tenuti insieme sul ponte con tre giri di nastro isolante nero. Nel reparto aveva visto passare quattro direttori, due casse integrazioni e cinque presentazioni aziendali con nomi nuovi.
 
 Non prese il microfono che gli porgevano. Sollevò invece la borraccia blu tenendola per il collo con due dita sporche di grafite, e la fece girare lentamente come faceva con un perno appena uscito dalla rettifica.
 
@@ -86,7 +86,7 @@ Sara rimase ferma un secondo sotto la tettoia. La pioggia batteva regolare sulla
 
 «Sulla convention hai ragione tu,» disse alla fine, senza difendere la direzione. «Spendere quindicimila euro di agenzia mentre il premio è fermo e il caffè sale di quindici centesimi è stata una leggerezza grossa. Non provo neanche a giustificarla.»
 
-Dario socchiuse gli occhi dietro gli occhiali tenuti col nastro, sorpreso che lei non citasse il bilancio.
+Dario socchiuse gli occhi dietro gli occhiali tenuti col nastro e rimase zitto un istante.
 
 «Però c'è una cosa che il tuo scudo non vede,» continuò Sara, tenendo la voce ferma. «Stamattina hai avuto l'applauso. Nel pomeriggio nessuno delle rettifiche si è segnato per il sabato mattina, e lunedì abbiamo in uscita un lotto di serie per Halden: sulla serie la penale da tremila euro al giorno vale ancora. E i ragazzi nuovi come Davide — ventotto anni, passato a tempo indeterminato a gennaio, che sta imparando il mestiere adesso — guardano te e capiscono che qui dentro impegnarsi è da fessi. Il sarcasmo protegge il tuo stomaco oggi, Dario, ma trasforma il reparto in un posto morto per chi ci resta altri vent'anni.»
 
@@ -168,7 +168,7 @@ Da un lato sedevano Ferrari, Gianluca Moretti e Sara. Dall'altro Silvano — all
 
 L'aria nella stanza era stretta. Ferrari aveva la mascella rigida e non cercò scorciatoie.
 
-«Iniziamo dai fatti,» disse, tenendo lo sguardo sui fogli prima di alzarlo su Dario. «Mercoledì ho fatto un errore di tempi e di forma: ho lanciato un piano di comunicazione da quindicimila euro mentre avevamo ancora il premio fermo e il distributore del caffè aumentato. Non l'ho fatto per prendervi in giro — dopo Apex volevo dare un segnale che l'azienda riparte — ma sul reparto è arrivato nel modo peggiore. Detto questo, oggi abbiamo le rettifiche scoperte per il sabato mattina e lunedì rischiamo la penale con Halden.»
+«Iniziamo dai fatti,» disse, tenendo lo sguardo sui fogli prima di alzarlo su Dario. «Oggi abbiamo le rettifiche scoperte per sabato mattina, e lunedì rischiamo la penale con Halden. Per questo siamo qui. E mercoledì ho fatto un errore di tempi e di forma: ho lanciato un piano di comunicazione da quindicimila euro mentre il premio era ancora sospeso sui parametri dell'integrativo e il distributore del caffè aumentato. Non l'ho fatto per prendervi in giro — dopo Apex volevo dare un segnale che l'azienda riparte — ma sul reparto è arrivato nel modo peggiore.»
 
 Dario non sorrise. Teneva le mani grandi appoggiate sul tavolo. «Dottore, noi i conti li capiamo. Sappiamo cos'ha lasciato Apex. Quello che fa scattare il reparto non è la fatica: è sentirsi chiamare famiglia con una borraccia in mano mentre gli aspiratori sono rotti da ottobre e nessuno ci dice quando si sblocca il premio.»
 
@@ -190,7 +190,7 @@ Misero giù quattro punti su due fogli, senza frasi d'effetto.
 
 **Quello che partiva subito.** Disdetta della parte residua del contratto con l'agenzia e spostamento dei 18.000 euro su aspiratori e raffrescatori (preventivi entro il 31 marzo, fine lavori entro il 30 maggio). Ripristino del caffè a 40 centesimi da lunedì 9 marzo. Calendario scritto per il premio (1.300 euro in busta paga a maggio, alla certificazione delle consegne del primo trimestre; 1.300 a settembre). Incontro mensile di trenta minuti sui dati di produzione e incassi il primo lunedì lavorativo del mese alle sette, con Moretti, l'amministratore, Marta e i rappresentanti di reparto.
 
-**Quello che restava scoperto.** La fiducia non era tornata in meno di un'ora. Ferrari portava ancora addosso il fastidio della scena di mercoledì, e Dario sapeva che metà dell'officina avrebbe aspettato maggio per credere a una sola riga di quel foglio.
+**Quello che restava scoperto.** La fiducia non era tornata in meno di un'ora. Ferrari aveva ancora la mascella rigida quando firmò, e Dario disse chiaro che metà dell'officina avrebbe aspettato maggio per credere a una sola riga di quel foglio.
 
 Alle 15:10 Dario e Silvano ridiscesero la scala verso il capannone. L'odore di emulsione tiepida e il battito delle quarantaquattro macchine li investirono appena aperta la porta tagliafuoco.
 

@@ -12,7 +12,7 @@ Le uscite del 27 novembre erano sempre le stesse e non si spostavano: quarantuno
 
 Sul saldo disponibile quella sera c'erano dodicimilasettecentoquaranta euro e ventidue centesimi.
 
-Il conto economico, invece, era buono. NexSys chiudeva l'anno in utile, aveva brevetti depositati e un contratto di rete che sulla carta la metteva al centro della filiera. Il problema non era quanto guadagnava, ma quando incassava: novanta giorni dalla fattura, centoventi se il collaudo slittava. Quarantaduemiladuecentocinquanta euro al mese di sbilancio tra ciò che usciva e ciò che entrava. Ogni mese la stessa cifra, ogni mese la stessa telefonata in banca.
+Il conto economico, invece, era buono. NexSys chiudeva l'anno in utile, aveva brevetti depositati e un contratto di rete che sulla carta la metteva al centro della filiera. Il problema non era quanto guadagnava, ma quando incassava: novanta giorni dalla fattura, centoventi se il collaudo slittava. Quarantaduemiladuecentocinquanta euro al mese di sbilancio medio tra ciò che usciva e ciò che entrava, perché i volumi crescevano più in fretta degli incassi. Ogni mese la stessa telefonata in banca.
 
 Tutto il castello poggiava su una trave: un fido ponte da trecentomila euro, già deliberato in via preliminare dal gestore territoriale con garanzia consortile all'ottanta per cento tre settimane prima. Mancava il visto finale del Comitato Rischi, atteso entro le diciotto di quel venerdì.
 
@@ -241,8 +241,6 @@ Alle 9:34 la controfirma arrivò. Nel verbale c'erano undici righe che delimitav
 
 Mercoledì alle sedici il Comitato sciolse la riserva e deliberò. Nel provvedimento c'era una riga che Marco lesse tre volte: tasso agevolato al tre per cento sulla sola quota di ricerca e sviluppo documentata; sul resto delle fatture anticipate, cinque virgola ottantacinque.
 
-Se la sarebbe ricordata, quella riga, quindici giorni dopo, quando un altro uomo l'avrebbe ignorata in un foglio di calcolo.
-
 ## Il giorno dei conti
 
 Giovedì 27 novembre, ore 08:40.
@@ -271,7 +269,7 @@ La volta dopo l'attesa avrebbe potuto riportargli la stessa morsa allo stomaco. 
 
 Questo strumento serve nei minuti in cui arriva una comunicazione ambigua — da una banca, da un cliente chiave, da un socio — e senti l'urgenza di mandare una PEC durissima, disdire un fornitore o tagliare di scatto.
 
-Prima di premere invio, imponi una **pausa tecnica di dodici ore** su qualsiasi comunicazione ostile e dividi un foglio in tre colonne:
+Prima di premere invio, imponi una **pausa tecnica di dodici ore** (o almeno di un'ora, se la scadenza è in giornata) su qualsiasi comunicazione formale o ostile e dividi un foglio in tre colonne:
 
 1. **Fatto presente.** Copia solo il testo esatto ricevuto, le date certe e i numeri di cassa reali. Se serve a raffreddare la testa, conta le parole della mail: ti costringe a guardare ciò che c'è scritto invece della tua versione.
 
