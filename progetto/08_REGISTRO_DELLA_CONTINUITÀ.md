@@ -1455,7 +1455,7 @@ Nuovo canone per i capitoli 1-4. I capitoli 5-9 e l'epilogo si allineano quando 
 **Personaggi e dati:**
 - **Dario Meneghelli:** 52 anni, compiuti a gennaio; in O.M.P. dal settembre 1998, alle rettifiche tangenziali; occhiali tenuti col nastro isolante. Ha visto quattro direttori, due casse integrazioni e cinque presentazioni (1999 Qualità Totale, 2006 produzione snella, 2018 corso sul benessere…).
 - **Davide:** passato a tempo indeterminato a gennaio 2026.
-- **Marta:** ha firmato a gennaio l'addendum sulla metrologia, quindi l'esito del 30 gennaio del cap. 7 è positivo.
+- **Marta:** ha firmato a gennaio l'istruzione sul fermo macchina (il punto 1 firmato da Moretti nel cap. 7), quindi l'esito del 30 gennaio del cap. 7 è positivo. *(Aggiornato con l'edizione rivista.)*
 - **Silvano:** al 6 marzo è alle ultime tre settimane prima della pensione del 1° aprile.
 - **Giorgio Ferrari:** amministratore delegato di O.M.P. (vedi cap. 7).
 
@@ -1551,3 +1551,12 @@ Sostituiscono, dove in contrasto, le voci precedenti.
 **Capitolo 9:** Dario è alle rettifiche da quasi ventotto anni (dal settembre 1998). Il 6 marzo sul tavolo ci sono i consuntivi al 6 marzo e le previsioni a fine trimestre.
 
 **Ancora aperti:** l'esito della verifica Fasoli; che cosa abbia firmato Marta a gennaio (cap. 9: solo l'incarico di seguire i ragazzi sulla metrologia, livello e indennità non detti).
+
+
+## Edizione rivista dell'autore (docx, 29 novembre 2026)
+
+**Capitolo 4:** il conto di Silvano ha due righe mancanti: sei ore di piazzamento e taratura a 84 euro l'ora (504 euro) e l'utensile (5.600 euro). Margine 47.096 euro su 140.000, cioè 33,64%, «trentaquattro, arrotondato»; con lo sconto intero del 3% sotto il 32%. L'addendum parte solo con il via libera dell'amministratore.
+
+**Capitolo 9:** Marta a gennaio ha firmato l'istruzione sul fermo macchina. Chiusa la domanda aperta sulla firma di gennaio.
+
+**Ancora aperto:** l'esito della verifica Fasoli.
