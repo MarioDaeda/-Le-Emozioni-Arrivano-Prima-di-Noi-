@@ -1378,3 +1378,26 @@ Nuovo canone per i capitoli 1-4. I capitoli 5-9 e l'epilogo si allineano quando 
 - Cap. 2: lo scarto nasce dal capogiro di Davide e da un foro fuori di tre centesimi; non c'è più la sonda non tarata, che non torna nei capp. 5-9. Tolta anche Kuka.
 - Cap. 3: gli stipendi escono interi giovedì 27 con l'anticipo fatture (68.000 euro al 5,85%, 327 euro di interessi); l'erogazione è venerdì 28 alle 11:20. Restano la garanzia consortile all'80%, senza nome di ente, e il tasso al 3% sulla sola quota di R&D. Non sono più nominati la Banca Popolare del Distretto e LeDoux.
 - Cap. 4: le isole 3 e 4 hanno 690 ore nette, 656 allocate e 34 di riserva guasti. La prima tranche è di 40 pezzi entro il 18 dicembre e la sostituzione del cuscinetto dell'isola 3 è nella fermata del 19 dicembre. Elena non partecipa alla riunione.
+
+---
+
+## Decisioni dell'autore: riscrittura del capitolo 6 (29 novembre 2026)
+
+**Titolo:** *La guerra dei territori e i dati come armi*. Il nome del file resta `CAPITOLO_06_LA_GUERRA_DEI_FOGLI_EXCEL.md`.
+
+**Calendario:** mercoledì 14 e giovedì 15 gennaio 2026; il sopralluogo sulle baie è venerdì 16 alle 6:30.
+
+**Personaggi e dati:**
+- **Paolo Donati:** 62 anni, per 28 anni direttore amministrativo di O.M.P., in pensione da tre. **Sostituisce Paolo Zantedeschi nel cap. 6.** Zantedeschi resta solo come commercialista nel cap. 8.
+- **Valerio Guidotti:** 49 anni, responsabile acquisti di O.M.P. da oltre dieci anni. Il suo premio dipende dal costo unitario d'acquisto.
+- **Claudio Marcolini:** 46 anni, direttore operativo di LogiDistretto, 15 anni di banchine. Il suo premio dipende dalla rotazione delle baie e dalle soste.
+- **Enrico De Marchi:** analista di Omnia (cap. 5), ingegnere gestionale; nella riunione è lui ad avere il portatile.
+- **Luca Marangon:** «socio e responsabile operativo», come nel cap. 1.
+- **Ferrometalli Sebina:** fornitore di barre fuori distretto (nome di fantasia, vedi il registro del cap. 6).
+- **Trafilerie Venete:** trafilatore del distretto, simulato (nome da verificare, vedi il registro del cap. 6).
+- **Rheinau Automation:** cliente tedesco. I lotti in ergal del cap. 2 (RHE-MED) e i lotti meccanici da barra in acciaio del cap. 6 appartengono allo stesso cliente. Nel cap. 6 Halden non c'è più.
+
+**Fatti del cap. 6:**
+- Il materiale della Sebina è **conforme all'ordine e al certificato** (tolleranza fino a tre decimi, scritta nell'offerta) ma **inadatto ai torni di O.M.P.** La quarantena riguarda la tolleranza di macchina e non c'è nessuna contestazione per vizio: si tratta un reso o un cambio, e i lotti recuperabili si riprendono con una sgrossatura a carico del bilancio di filiera.
+- Cifre: 142 bancali, di cui 58 conformi (40,8%) e 84 in quarantena (59,2%); 320 mq; 114 ore × 70 € = 7.980 €; risparmio d'acquisto 78.400 €/anno (−11,4%); costi logistici 92.650 €/anno; saldo −14.250 €/anno. Con le Trafilerie Venete (+5% sulla Sebina) il risparmio lordo è 48.000 € e quello netto 46.500 €.
+- Valerio ritira la mail che bloccava i dati verso LogiDistretto: le tabelle passano dalla scheda unica di costo.

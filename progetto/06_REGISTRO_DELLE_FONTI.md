@@ -1435,6 +1435,48 @@ Fino alla consultazione delle opere pertinenti, questi riferimenti restano **pro
 
 ---
 
+# 23D. Fonti entrate con la riscrittura del capitolo 6 (29 novembre 2026)
+
+## SLO-001 — Slovic e colleghi, euristica dell'affetto
+
+**Codice fonte:** `SLO-001`
+
+**Autore o autori:** Paul Slovic, Melissa L. Finucane, Ellen Peters, Donald G. MacGregor
+
+**Anno:** 2007 (online ottobre 2006); lo stesso testo è uscito nel 2002 come capitolo di T. Gilovich, D. Griffin, D. Kahneman (a cura di), *Heuristics and Biases*, Cambridge University Press
+
+**Titolo:** *The affect heuristic*
+
+**Tipo di fonte:** articolo di rassegna
+
+**Editore o rivista:** *European Journal of Operational Research*, 177(3), 1333-1352
+
+**DOI o identificativo:** da completare (scheda RePEc: ejores v177 i3 p1333-1352)
+
+**Lingua:** inglese
+
+**Stato della verifica:** dati bibliografici verificati (29 novembre 2026); da consultare integralmente.
+
+**Tema principale:** il giudizio di rischio e beneficio orientato dalla reazione affettiva.
+
+**Concetti utili:** euristica dell'affetto; relazione inversa tra rischio e beneficio percepiti quando l'affetto è positivo o negativo.
+
+**Capitoli previsti:** 6 («Quello che vedi è tutto ciò che c'è», «Da ricordare»).
+
+**Affermazioni che può sostenere:** la reazione emotiva verso un'opzione orienta quanto pesano benefici e rischi; con un affetto positivo si tende a vedere benefici alti e rischi bassi, con un affetto negativo il contrario.
+
+**Affermazioni che non deve sostenere:** che chi difende un numero lo faccia in malafede; percentuali o effetti misurati non presenti nella fonte.
+
+**Limiti o controversie:** molta parte degli studi è su percezione del rischio tecnologico e sanitario, non su decisioni aziendali tra reparti: l'applicazione al capitolo è un'estensione.
+
+**Passaggi o pagine rilevanti:** da individuare nella lettura integrale.
+
+**Citazioni testuali autorizzate:** nessuna.
+
+**Note editoriali:** citato nel testo della riscrittura dell'autore; il nome compariva già in `riferimenti/DOSSIER_FONTI_TEMATICHE_CAPITOLI.md`. Schedato il 29 novembre 2026.
+
+---
+
 # 24. Stato del documento
 
 Versione: **struttura iniziale e registro provvisorio**
