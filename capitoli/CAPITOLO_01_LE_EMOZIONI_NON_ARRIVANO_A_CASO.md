@@ -10,7 +10,7 @@ Il proiettore ronzava sopra il tavolo e buttava sulla parete un foglio di calcol
 
 Era mercoledì 5 novembre e da un'ora si parlava di margini, tempi di rientro e costi di avviamento. Il progetto legava Omnia per diciotto mesi: quattrocentomila euro di commessa con Fasoli, un cliente che voleva un servizio nuovo e lo voleva entro la primavera. Se funzionava, apriva un mercato. Se le stime erano troppo ottimistiche, il danno non restava chiuso in una riga di bilancio: usciva, e nel viaggio si portava dietro il resto.
 
-Quei numeri Andrea li aveva. Controllati la sera dopo cena, con il portatile accanto ai piatti da sparecchiare; ricontrollati alle sei e quaranta del mattino, il caffè che si freddava accanto al mouse. Quarantacinque anni, l'azienda fondata in quattro nel 2010 e adesso trentadue persone, e una regola che si era dato da solo senza mai dirla a nessuno: non innamorarsi delle proprie idee.
+Quei numeri Andrea li aveva. Controllati la sera dopo cena, con il portatile accanto ai piatti da sparecchiare; ricontrollati alle sei e quaranta del mattino, con il caffè che si freddava accanto al mouse. Quarantacinque anni, l'azienda fondata in quattro nel 2010 e adesso trentadue persone, e una regola che si era dato da solo senza mai dirla a nessuno: non innamorarsi delle proprie idee.
 
 Ed era stanco. Una settimana a rispondere a banche, consulenti e responsabili d'area. Ogni verifica richiesta era un giorno in più, e ogni giorno in più allontanava la decisione e spingeva il cliente verso la porta di qualcun altro. Dormiva cinque ore da due settimane. La gastrite gli stava sotto lo sterno come un sassolino caldo, e venerdì aveva la firma con il Credito Padano.
 
@@ -106,9 +106,9 @@ Elena continuò a impastare. «Luca non è mai stato uno che le dice coi guanti.
 
 Elena si appoggiò con i fianchi al bordo del tavolo, senza smettere di lavorare la pasta con una mano. «Può esserlo. Può anche essere il contrario, e lo sai. Com'era il tono?»
 
-«Male.»
+«Maleducato.»
 
-«Male come? Alto, basso, tagliente, strascicato?»
+«Maleducato come? Saccente, aggressivo, volgare?»
 
 «Non sono ingenuo, Elena.»
 
@@ -118,7 +118,7 @@ Andrea la guardò. Anche lei, adesso, sceglieva la postazione comoda: quella di 
 
 «Avresti dovuto sentire il tono.»
 
-«Probabile. Io però oggi ero a Vicenza, non nella tua sala riunioni. Sprezzante come? Parole, volume, faccia. Dimmela con la faccia.»
+«Probabile. Io però oggi ero a Vicenza, non nella tua sala riunioni. Cosa ti ricordi? Parole, volume, faccia. Dimmela con la faccia.»
 
 Andrea ricostruì. Luca non aveva sorriso. Non aveva alzato la voce. Aveva parlato dopo una pausa, con la mandibola tirata, diretto forse più del necessario.
 
@@ -134,7 +134,7 @@ Elena si scrollò la farina dalle mani sopra il lavello. Tornò al tavolo, si se
 
 «Qui non c'è un verbale.»
 
-«No. C'è la tua memoria. Che alle dieci e diciassette aveva quattro ore di sonno, la gastrite e una firma in banca venerdì.»
+«No. C'è la tua memoria. Che stamattina aveva quattro ore di sonno, la gastrite e una firma in banca venerdì.»
 
 Andrea non rispose.
 
@@ -280,8 +280,6 @@ Per osservare che cosa accade senza perderti nel rumore, tieni davanti questa se
 
 **Fatto → significato attribuito → emozione → impulso → comportamento → conseguenza**
 
-I limiti della mappa li abbiamo detti nella Prefazione e non li ripeto a ogni capitolo: non è una teoria nuova, non è una formula rigida, non è uno strumento diagnostico. Qui la usiamo e basta.
-
 Sul caso di Andrea gira così.
 
 **Fatto:** la proposta di una verifica esterna, formulata da Luca in riunione mercoledì 5 novembre alle 10:17.
@@ -354,23 +352,19 @@ Ne parlarono venti minuti, in piedi davanti alla parete di vetro, col marker. Da
 
 Luca le cerchiò in rosso e restò con il pennarello sospeso a mezz'aria.
 
-«Fasoli non aspetta il nostro comizio. L'ordine che ci ha mandato vale fino al quindici, e l'allegato tecnico che i tuoi commerciali hanno firmato prevede penali di ritardo: due per mille al giorno sull'importo non erogato. Quindi niente audit lungo. Zantedeschi entra venerdì, prende le due voci, solo quelle, e chiude lunedì. Tetto di spesa: quattromiladuecento euro.»
+«Fasoli non aspetta il nostro comizio. L'ordine che ci ha mandato vale fino al quindici, e l'allegato tecnico che i tuoi commerciali hanno firmato prevede penali di ritardo. Quindi niente audit lungo. Facciamo revisionare le due voci, solo quelle, e consegniamo lunedì.»
 
-«Zantedeschi non è il nostro commercialista.»
+«Non è il nostro commercialista.»
 
-«No. È proprio per questo che ho fatto il suo nome.» Luca richiuse il pennarello. «Quel piano non l'ha mai aperto.»
-
-«Sopra i tremila la matrice delle firme vuole due firme elettroniche. Oggi.»
-
-«Proprio per questo te lo dico adesso.»
+«No. È proprio per questo che ho fatto il nome.» Luca richiuse il pennarello. «Quel piano non l'ha mai aperto.»
 
 Andrea tirò a sé la tastiera. Aprì il gestionale, compilò l'impegno di spesa — 4.200, causale «Verifica mirata voci T2, consulente esterno» — e firmò per primo. Il tick verde. Sul tavolo il telefono di Luca vibrò: richiesta di controfirma. Luca lo prese, pollice sul sensore, e comparve il secondo tick, con data e ora. La ratifica del consiglio sarebbe passata in giornata per via telematica, e il consiglio erano loro due.
 
 Nessuno disse «ci pensiamo sopra».
 
-Andrea girò il monitor verso di lui. «La relazione di Zantedeschi la leggiamo insieme, io e te, prima che arrivi ai commerciali. E se lunedì alle diciotto non c'è?»
+Andrea girò il monitor verso di lui. «La relazione la leggiamo insieme, io e te, prima che arrivi ai commerciali. E se lunedì alle diciotto non c'è?»
 
-«Si firma lo stesso, martedì mattina, con l'avviamento tagliato del quindici per cento prima di toccare la cassa.» Luca posò il telefono a faccia in giù. «La scadenza vale per Zantedeschi e vale per noi. Una cosa: la regola, scrivila. Ogni piano sopra i centomila passa da una seconda firma. Non tra noi due, a memoria. Nella procedura.»
+«Si firma lo stesso, martedì mattina, con l'avviamento tagliato del quindici per cento prima di toccare la cassa.» Luca posò il telefono a faccia in giù. «La scadenza vale per la revisione e vale per noi. Una cosa: la regola, scrivila. Ogni piano sopra i centomila passa da una seconda firma. Non tra noi due, a memoria. Nella procedura.»
 
 Andrea restò un momento davanti alla parete di vetro, dove le due voci erano cerchiate di rosso.
 
