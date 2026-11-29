@@ -16,7 +16,7 @@ Il tuo corpo ha ragione. Tu, spesso, no.
 
 Non è uno slogan contro la testa e a favore della pancia: è la distinzione più utile che puoi portarti dietro in azienda. Prima ancora che tu metta in fila un ragionamento o scriva un'email prudente, magari riletta tre volte prima di inviarla, il tuo corpo ha già passato al setaccio la stanza. Ha cercato segnali di pericolo o di apertura. Ha cambiato il respiro, teso i muscoli, accelerato il battito e preparato la mossa: attaccare, scappare o chiudersi.
 
-Così prendi la parola in riunione, sbatti una cartellina sul tavolo o ti chiudi in un silenzio che manda in blocco una commessa. In quel minuto sei convinto di fare una scelta lucida. E invece no. Spesso stai solo costruendo ragioni logiche per difendere una risposta già partita dal corpo.
+Così prendi la parola in riunione, sbatti una cartellina sul tavolo o ti chiudi in un silenzio che manda in blocco una commessa. In quel minuto sei convinto di fare una scelta lucida. A volte, invece, stai solo costruendo ragioni logiche per difendere una risposta già partita dal corpo.
 
 Questo libro nasce per smontare l'idea che le emozioni siano «scorie» o difetti da correggere con la forza di volontà. Trattare un'emozione come un disturbo da spegnere è come pretendere che un centro a cinque assi fresi il titanio senza scaldarsi: se ignori il calore, bruci il tagliente e mandi il pezzo a scarto.
 
@@ -44,7 +44,7 @@ Ogni capitolo non esplora quindi un'emozione da dizionario, ma una frattura orga
 
 Per tenere insieme storie e metodo, ogni capitolo segue una struttura in cinque atti. Niente teoria calata dall'alto: si parte sempre dal campo.
 
-**Atto I — L'innesco narrativo situato.** Si entra in una scena precisa, non in un concetto astratto. Un pugno che parte prima delle parole in un gabbiotto dell'officina; una cartellina chiusa di scatto in un ufficio del personale; un biglietto giallo su una scrivania vuota, a cinque ore da una scadenza. Senti nel corpo il marcatore somatico del protagonista e vedi l'attenzione stringersi su un solo dettaglio, mentre la difesa del ruolo blocca il confronto.
+**Atto I — L'innesco narrativo situato.** Si entra in una scena precisa, non in un concetto astratto. Un pugno che parte prima delle parole in un gabbiotto dell'officina; una cartellina chiusa piano e spinta fuori dal cono di luce in un ufficio del personale; un biglietto giallo su una scrivania vuota, a cinque ore da una scadenza. Senti nel corpo la reazione del protagonista e vedi l'attenzione stringersi su un solo dettaglio, mentre la difesa del ruolo blocca il confronto.
 
 **Atto II — Lo specchio e la telecamera.** La scena esce dal luogo dello scontro: una cucina di sera, una telefonata scomoda a fine turno, un sentiero lungo l'Adige, un quaderno aperto a mente meno calda. A riportarti ai fatti non è una lezione calata dall'alto, ma un attrito concreto: un partner che pretende di capire che cosa succede davvero, un collega che ti mette davanti il conto del turno, o i tuoi stessi numeri riletti senza rumore. La disciplina è sempre quella: «Che cosa avrebbe registrato un obiettivo senza pensieri né paure?». Parole, toni, pause e gesti visibili; non intenzioni nascoste né giudizi morali. Qui vale una regola secca: *plausibile non significa ancora accertato*.
 
@@ -60,4 +60,4 @@ E c'è una regola che spiega il titolo di questo libro e vale dalla prima pagina
 
 ### Una nota necessaria
 
-Prima di partire, una cosa da mettere in chiaro. Le aziende di questo libro non esistono: Omnia, O.M.P., NexSys, i clienti tedeschi e le banche sono nomi inventati, e inventate sono le persone, le cifre e le vicende. Le dinamiche invece esistono eccome: chiunque abbia passato qualche anno tra officine e sale riunioni del Nord-Est riconoscerà pezzi di vita vera, ricomposti in una storia sola. Se ti ci ritrovi, non è un caso: è il mestiere. Ogni riferimento a imprese o persone realmente esistenti è da considerarsi casuale.
+Prima di partire, una cosa da mettere in chiaro. Le aziende di questo libro non esistono: Omnia, O.M.P., NexSys, LogiDistretto, lo Studio Colombo, i clienti tedeschi e le banche sono nomi inventati, e inventate sono le persone, le cifre e le vicende. Le dinamiche invece esistono eccome: chiunque abbia passato qualche anno tra officine e sale riunioni del Nord-Est riconoscerà pezzi di vita vera, ricomposti in una storia sola. Se ti ci ritrovi, è perché queste dinamiche sono più comuni di quanto si dica. Ogni riferimento a imprese o persone realmente esistenti è da considerarsi casuale.

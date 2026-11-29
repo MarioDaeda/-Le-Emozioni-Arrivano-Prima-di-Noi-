@@ -31,7 +31,7 @@ Marco mosse le labbra. Non uscì suono.
 
 Il cuore partì prima di tutto il resto, un colpo largo nelle tempie. Una vampata acida gli salì dalla bocca dello stomaco alla gola e gli lasciò la lingua amara. Sullo schermo restava una riga sola, e la lesse quattro volte senza che cambiasse: *supplemento istruttorio… martedì pomeriggio*.
 
-Non era un rinvio. Era la formula che si usa quando la pratica è già morta e nessuno vuole dirtelo al telefono il venerdì sera. Si erano accorti del blocco sulla linea di O.M.P. della settimana prima. Qualcuno aveva parlato. Andrea aveva ritirato la dichiarazione di integrazione tecnica sul contratto di rete, e martedì non ci sarebbe stato nessun comitato: la banca avrebbe revocato gli affidamenti per giusta causa. Giovedì niente stipendi, RIBA insolute. La settimana dopo i fornitori del cloud avrebbero staccato le macchine virtuali, i clienti avrebbero sospeso i contratti, e a trent'anni, davanti a uno schermo azzurrognolo, sarebbe finita.
+Non era un rinvio. Era la formula che si usa quando la pratica è già morta e nessuno vuole dirtelo al telefono il venerdì sera. Si erano accorti del blocco sulla linea di O.M.P. della settimana prima. Qualcuno aveva parlato. Andrea si era sfilato dal contratto di rete, e martedì non ci sarebbe stato nessun comitato: la banca avrebbe revocato gli affidamenti per giusta causa. Giovedì niente stipendi, RIBA insolute. La settimana dopo i fornitori del cloud avrebbero staccato le macchine virtuali, i clienti avrebbero sospeso i contratti, e a trent'anni, davanti a uno schermo azzurrognolo, sarebbe finita.
 
 Sette anni. Le notti sulla brandina accanto ai server quando erano in due in un garage. I diciotto assunti uno per uno, con la promessa che NexSys sarebbe rimasta un posto serio. La stima conquistata a fatica da uomini ruvidi come Andrea e Silvano, un contratto alla volta.
 
@@ -123,9 +123,9 @@ Riprese a camminare. Marco le andò dietro. Dopo cinquanta metri si fermò di nu
 
 Fermati su una frase che hai detto almeno una volta: «Lo sento, quindi è così».
 
-Qui il paradosso del titolo si vede meglio che altrove. Il corpo di Marco aveva ragione sul carico presente: centotrentottomila euro in scadenza giovedì, dodicimila sul conto, due notti in bianco. Non aveva torto a suonare l'allarme. Era Marco ad avere torto nel trasformare quell'allarme in un oracolo su ciò che il Comitato Rischi avrebbe deciso martedì.
+Il corpo di Marco aveva ragione sul carico presente: centotrentottomila euro in scadenza giovedì, dodicimila sul conto, due notti in bianco. Non aveva torto a suonare l'allarme. Era Marco ad avere torto nel trasformare quell'allarme in un oracolo su ciò che il Comitato Rischi avrebbe deciso martedì.
 
-Il corpo attiva risposte fisiologiche di allarme — battito accelerato, acidità, tensione muscolare, insonnia — con la stessa intensità sia davanti a un danno già in atto sia davanti a una simulazione mentale. La sensazione nello stomaco è reale, ma il sistema nervoso autonomo non distingue tra una revoca già firmata e il film della revoca montato alle quattro del mattino.
+Il corpo può reagire a una minaccia immaginata con un allarme simile a quello di un pericolo presente: battito accelerato, acidità, tensione muscolare, insonnia. La sensazione nello stomaco è reale, ma da sola non ti dice se stai reagendo a una revoca già firmata o al film della revoca montato alle quattro del mattino.
 
 Qui aiuta la prospettiva del cervello predittivo, sviluppata nelle neuroscienze computazionali e applicata alle emozioni da Lisa Feldman Barrett: il cervello non aspetta passivamente gli stimoli, ma genera previsioni continue a partire da esperienza, contesto e stato fisico, regolando in anticipo le risorse del corpo. Quando arrivi al venerdì sera con mesi di tensione sulla liquidità, il ricordo fresco del blocco in officina di O.M.P. e le riserve fisiche prosciugate, il sistema tende a pesare lo scenario peggiore come il più probabile. Quella simulazione ti si piazza sullo stomaco con il peso di un fatto compiuto, lasciando fuori fuoco il dato più semplice: nella mail la parola «no» non c'era.
 
@@ -191,7 +191,7 @@ Si fermò un secondo al bancone della reception, il palmo sul legno freddo. Insp
 
 La sala aveva un tavolo ovale in cristallo fumé e sei poltrone in cuoio. Alle 14:55 entrarono Claudia Bignami, quarantadue anni, tailleur grigio, e un uomo sulla cinquantina con un fascicolo spesso quattro dita sotto il braccio: Ferretti, analista capo del Comitato Rischi.
 
-Marco aveva cancellato la diffida e il foglio dei tagli la domenica sera, sull'argine, con Giulia seduta accanto che non gli aveva detto niente mentre lo faceva.
+Marco aveva cancellato la diffida e il foglio dei tagli la domenica pomeriggio, rientrato dall'argine, con Giulia seduta accanto che non gli aveva detto niente mentre lo faceva.
 
 Non aprì protestando. Non fece appelli alla correttezza, non parlò dei suoi diciotto.
 
@@ -215,15 +215,19 @@ Marco sentì il sangue scendere dalla testa verso il petto. Non era un no. Non e
 
 «Lo so.» Bignami annotò qualcosa. «Attenzione, ingegnere: non vogliamo che il capofila garantisca il vostro debito. Vogliamo che attesti l'integrazione tecnica. Sono due cose diverse e la differenza la scriviamo nel verbale.»
 
-Marco tirò fuori la bozza dell'addendum all'accordo di rete e la appoggiò sul cristallo.
+«La stima dell'ingegner Sacchi la possiamo tenere» aggiunse Ferretti, «se qualcuno che non è il debitore conferma che quel software esiste e lavora davvero in produzione. Il rischio sul valore lo copre già la garanzia.»
 
-«Se la controfirma vi arriva entro le dieci di domani?»
+Marco si annotò due parole sul retro della cartella: *integrazione tecnica*.
+
+«Se l'attestazione controfirmata vi arriva entro le dieci di domani?»
 
 Ferretti guardò Bignami, poi annuì. «La pratica è già istruita, devo solo sciogliere la riserva documentale in seduta d'urgenza domani alle sedici. Delibera esecutiva giovedì mattina. Erogazione venerdì.»
 
 Giovedì mattina la delibera. Venerdì i soldi. Gli stipendi e le RIBA uscivano giovedì.
 
 Marco non disse niente per due secondi. Poi: «Va bene. Sulla scadenza di giovedì ci penso io, con i numeri che ho. Non vi chiedo niente che non possiate mettere a verbale.»
+
+La sera stessa Marco scrisse la bozza dell'attestazione, una pagina, e la mandò ad Andrea prima di cena.
 
 La telefonata con Andrea, mercoledì mattina alle otto e venti, durò sei minuti e non fu una passeggiata.
 
@@ -251,7 +255,7 @@ Nessuno parlò. Dal rack in fondo al corridoio arrivava il ronzio di sempre.
 
 «Gli stipendi escono oggi, tutti interi, insieme alle RIBA in scadenza — un insoluto oggi ci bloccherebbe l'accredito di domani — e al cloud. Li copro tirando giù sessantottomila euro dalle linee di anticipo fatture su crediti già in scadenza fra trenta giorni, al cinque e ottantacinque: trecentoventisette euro di interessi per coprire una sola giornata di ponte. Il leasing e i fornitori a bonifico li ho spostati per iscritto a domani e a lunedì: due non hanno accettato e uno mi ha messo in blocco credito fino a saldo.»
 
-Un perito dall'ultima fila alzò la mano a metà. «Marco, ma noi dobbiamo preoccuparci?»
+Uno sviluppatore dall'ultima fila alzò la mano a metà. «Marco, ma noi dobbiamo preoccuparci?»
 
 «Sì, un po'. Non per lo stipendio di oggi. Per il fatto che un'azienda con un buon utile non dovrebbe passare un giovedì con trecentoquaranta euro sul conto.» Prese fiato. «Da lunedì i responsabili di commessa vedono con me ogni settimana il calendario dei collaudi e degli incassi: se una consegna slitta di dieci giorni, dobbiamo sapere subito che cosa sposta sulla cassa.»
 
@@ -285,7 +289,7 @@ Prima di premere invio, imponi una **pausa tecnica di dodici ore** su qualsiasi 
 
 **Fatto presente, rischio plausibile ed esito dato per certo chiedono risposte diverse.** Il fatto lo affronti, il rischio lo prepari con i numeri, l'esito non ancora avvenuto lo verifichi prima di agire.
 
-**Il corpo non distingue una minaccia presente da una simulazione mentale.** La stretta allo stomaco è reale, ma non ha accesso alle decisioni che nessuno ha ancora preso.
+**Il corpo può reagire a una simulazione con un allarme simile a quello di una minaccia presente.** La stretta allo stomaco è reale, ma non ha accesso alle decisioni che nessuno ha ancora preso.
 
 **Le mosse fatte «tanto è già finita» fabbricano il danno che temi.** Diffide preventive e tagli ciechi bruciano proprio la liquidità e i rapporti di cui avrai bisogno il giorno dopo.
 

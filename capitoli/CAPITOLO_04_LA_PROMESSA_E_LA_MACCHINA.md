@@ -152,13 +152,13 @@ Nel modello cognitivo-motivazionale-relazionale di Richard Lazarus, ogni emozion
 
 È qui che entra un meccanismo ben descritto dalla psicologia sociale: l'**errore fondamentale di attribuzione**. Sotto pressione spieghi il gesto dell'altro con il suo carattere o la sua malafede, e i vincoli della sua giornata spariscono dallo sfondo. Il portafoglio vuoto di Fabio, gli ottanta giorni senza ordini, la pressione di perdere il cliente contro un concorrente del distretto: tutto questo esce dall'inquadratura.
 
-Attenzione, perché qui il libro non ti chiede indulgenza. La lettura alternativa non è «avrà avuto le sue ragioni»: può essere che Fabio abbia azzardato sapendo di azzardare. L'attribuzione di colpa resta un'ipotesi tua finché non la verifichi, e a volte la verifica la confermerà. Il punto è che **la violenza della reazione non è una prova**: il corpo in fiamme aveva ragione nel segnalare a Silvano che era stato toccato un limite reale del reparto, mentre era Silvano a sbagliare nel ricavare da quel calore la certezza della malafede di Fabio.
+Attenzione, perché qui il libro non ti chiede indulgenza. La lettura alternativa non è «avrà avuto le sue ragioni»: può essere che Fabio abbia azzardato sapendo di azzardare. L'attribuzione di colpa resta un'ipotesi tua finché non la verifichi, e a volte la verifica la confermerà. Il punto è che **la violenza della reazione non è una prova**: il calore segnalava a Silvano, con esattezza, che era stato toccato un limite reale del reparto; la certezza della malafede di Fabio, invece, ce l'aveva aggiunta lui.
 
 Lazarus chiama la spinta che arriva con la rabbia *tendenza all'azione*: attacca, respingi, rimetti il confine. Una tendenza non è ancora un gesto obbligato, e quel giorno Silvano ha frenato solo a metà: non ha preso il cappotto, ma ha buttato le carte.
 
 E qui arriva il conto che quasi nessuno mette in tabella.
 
-L'impulso punitivo ti fa pagare due volte. Tre ore e venti di manodopera ferma e i cambi pezzo ritardati li ha prodotti Silvano per difendere l'officina. La perdita della commessa da centoquarantamila euro avrebbe aggravato proprio quella fragilità che temeva per i suoi operai. E la scena davanti a venti persone ha spostato il torto: da quel momento Fabio poteva raccontare un'aggressione, e aveva venti testimoni.
+L'impulso punitivo ti fa pagare due volte. Il fermo del reparto l'ha prodotto Silvano, mentre difendeva l'officina. La perdita della commessa da centoquarantamila euro avrebbe aggravato proprio quella fragilità che temeva per i suoi operai. E la scenata ha spostato il torto: da quel momento era Fabio a poter raccontare un'aggressione.
 
 C'è poi una distinzione che in officina vale più di qualunque tecnica di comunicazione, e che ti conviene tenere in tasca il lunedì mattina.
 
@@ -226,7 +226,7 @@ Silvano spinse una copia della scheda verso il centro e guardò Fabio in faccia.
 
 Fabio non toccò il foglio. «In che senso sui lotti parziali.»
 
-«Nel senso che il grado 5 si lavora a quaranta metri al minuto e chiede cinquanta minuti a pezzo. Trecento pezzi, duecentocinquanta ore. Su due macchine fanno centoventicinque ore a testa: più di cinque giorni pieni a ventiquattr'ore, piazzamenti esclusi. Giorni che non ho, perché quelle due sono piene fino al 22, e l'isola 3 ha un cuscinetto della testa che sull'ergal regge ma sul titanio salta. Per farci stare l'ordine intero dovrei fermare il medicale per nove giorni. A meno che al cliente non servissero davvero tutti i trecento il 19. Gli servivano tutti, o gli serviva una pre-serie per le prove?»
+«Nel senso che il grado 5 si lavora a quaranta metri al minuto e chiede cinquanta minuti a pezzo. Trecento pezzi, duecentocinquanta ore. Su due macchine fanno centoventicinque ore a testa: più di cinque giorni pieni a ventiquattr'ore, piazzamenti esclusi. Giorni che non ho, perché quelle due sono piene fino al 18, e l'isola 3 ha un cuscinetto della testa che sull'ergal regge ma sul titanio salta. Per farci stare l'ordine intero dovrei fermare il medicale per nove giorni. A meno che al cliente non servissero davvero tutti i trecento il 19. Gli servivano tutti, o gli serviva una pre-serie per le prove?»
 
 Fabio guardò la scheda, poi raddrizzò la schiena e batté l'indice sul tavolo.
 
@@ -288,7 +288,7 @@ Quando ebbero finito, sul foglio di carta da pacchi c'erano quattro righe e quat
 
 **Quello che si poteva decidere subito.** Fabio manda la proposta di addendum al cliente entro mercoledì 3 per la risposta di venerdì 5, con dentro la clausola che il rischio sulla prima tranche è dichiarato. Silvano mette in macchina i quaranta pezzi sull'isola 4 — l'unica con la testa sana — azzerando quasi del tutto la riserva guasti di reparto, e prenota la sostituzione del cuscinetto dell'isola 3 per la fermata del 19 dicembre. Sara porta in approvazione all'amministratore i numeri aggiornati del margine e la procedura di fattibilità firmata dal capofficina prima di qualsiasi offerta con penali. Giovedì 4, alle sette, incontro con la RSU: presente Silvano, presente Fabio.
 
-**Quello che restava scoperto.** L'amministratore non aveva ancora visto né i numeri al trentaquattro per cento né la regola di fattibilità. L'ufficio legale di Stoccarda poteva respingere l'addendum o pretendere uno sconto che portava la commessa sotto il trentadue per cento, e nessuno in quella stanza sapeva se l'ordine sarebbe partito davvero. E la frase sui turni e sul capofficina troppo stanco, quella Fabio non l'aveva ritirata: aveva detto che l'aveva detta perché Silvano gli aveva dato del criminale davanti a venti persone, che è una spiegazione e non è una scusa.
+**Quello che restava scoperto.** L'amministratore non aveva ancora visto né i numeri al trentaquattro per cento né la regola di fattibilità. L'ufficio legale di Stoccarda poteva respingere l'addendum o pretendere uno sconto che portava la commessa sotto il trentadue per cento, e nessuno in quella stanza sapeva se l'ordine sarebbe partito davvero. E la frase sui turni e sul capofficina troppo stanco, quella Fabio non l'aveva ritirata: aveva detto che l'aveva detta perché Silvano gli aveva dato del criminale davanti a tutto il reparto, che è una spiegazione e non è una scusa.
 
 Silvano non gliela chiese. Uscì dalla sala con le sue copie sotto il braccio e le spalle che tiravano ancora.
 

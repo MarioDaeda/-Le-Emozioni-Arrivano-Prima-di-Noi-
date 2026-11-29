@@ -8,7 +8,7 @@ Il proiettore ronzava sopra il tavolo e buttava sulla parete un foglio di calcol
 
 Era mercoledì 5 novembre e da un'ora si parlava di margini, tempi di rientro e costi di avviamento. Il progetto legava Omnia per diciotto mesi: quattrocentomila euro di commessa con Fasoli, un cliente che voleva un servizio nuovo e lo voleva entro la primavera. Se funzionava, apriva un mercato. Se le stime erano troppo ottimistiche, il danno non restava chiuso in una riga di bilancio: usciva, e nel viaggio si portava dietro il resto, compreso il contratto di rete di cui Omnia era capofila insieme a un'officina meccanica veronese, la O.M.P., e alla software house NexSys.
 
-Quei numeri Andrea li aveva. Controllati la sera dopo cena, con il portatile accanto ai piatti da sparecchiare; ricontrollati alle sei e quaranta del mattino, con il caffè che si freddava accanto al mouse. Quarantacinque anni, l'azienda fondata in quattro nel 2010 e adesso trentadue persone, e una regola che si era dato da solo senza mai dirla a nessuno: non innamorarsi delle proprie idee.
+Quei numeri Andrea li aveva. Controllati la sera dopo cena, con il portatile accanto ai piatti da sparecchiare; ricontrollati alle sei e quaranta del mattino, con il caffè che si freddava accanto al mouse. Quarantacinque anni, l'azienda fondata in quattro nel 2010, poi rimasti in due, e adesso trentadue persone, e una regola che si era dato da solo senza mai dirla a nessuno: non innamorarsi delle proprie idee.
 
 Ed era stanco. Una settimana a rispondere a banche, consulenti e responsabili d'area. Ogni verifica richiesta era un giorno in più, e ogni giorno in più allontanava la decisione e spingeva il cliente verso la porta di qualcun altro. Dormiva cinque ore da due settimane. La gastrite gli stava sotto lo sterno come un sassolino caldo, e venerdì aveva la firma in banca.
 
@@ -74,7 +74,7 @@ Che altro poteva significare?
 
 ## «Ha cercato di screditarmi»
 
-Quella sera Andrea raccontò tutto a Elena, in cucina. Lei impastava sulla spianatoia infarinata, le maniche del maglione tirate fin sopra il gomito, rientrata da un'ora da un consiglio fuori sede che l'aveva lasciata con la mascella dura. Lui, ancora in camicia, camminava tra il tavolo e la finestra.
+Quella sera Andrea raccontò tutto a Elena, in cucina. Lei impastava sulla spianatoia infarinata, le maniche del maglione tirate fin sopra il gomito, rientrata da un'ora da un consiglio fuori sede che l'aveva lasciata con la mascella dura. Avvocata, titolare dello Studio Colombo, seguiva i contratti della rete. Lui, ancora in camicia, camminava tra il tavolo e la finestra.
 
 Non cominciò dal progetto. Cominciò da Luca.
 
@@ -210,7 +210,7 @@ Servivano altre informazioni. Plausibile non significa ancora accertato.
 
 La mandibola contratta, il calore sul viso, il respiro trattenuto non erano decorazione. Facevano parte dell'episodio.
 
-In un senso preciso ma limitato, il corpo aveva ragione: dentro Andrea stava succedendo davvero qualcosa, e la tensione era reale. Non c'erano due persone nella stanza — un corpo saggio e una testa sbagliata — ma un segnale affidabile su come stava Andrea e una lettura non verificata su chi aveva davanti. La mandibola non poteva dirgli che Luca voleva screditarlo; segnalava soltanto che il suo sistema aveva classificato la situazione come rilevante e si stava preparando a reagire.
+In un senso preciso ma limitato, il corpo aveva ragione: dentro Andrea stava succedendo davvero qualcosa, e la tensione era reale. Era un segnale affidabile su come stava Andrea, non una lettura verificata su chi aveva davanti. La mandibola non poteva dirgli che Luca voleva screditarlo; segnalava soltanto che il suo sistema aveva classificato la situazione come rilevante e si stava preparando a reagire.
 
 Lo riconosci subito se ripensi all'ultima giornata storta. Prima ancora che tu riesca a formulare una frase completa, lo stomaco si chiude o le spalle salgono, e da quel secondo leggi ogni battuta in riunione attraverso quel filtro.
 
@@ -236,7 +236,7 @@ Nella teoria delle emozioni costruite, Lisa Feldman Barrett propone un modello i
 
 A completare il quadro aiuta la distinzione resa nota da Daniel Kahneman tra Sistema 1 e Sistema 2: due etichette pratiche per descrivere processi rapidi e automatici da un lato, e ragionamenti lenti e deliberati dall'altro. In azienda il pensiero deliberato può mettere alla prova una prima impressione, oppure difenderla con argomenti ingegnosi — e più sei bravo a ragionare, più l'arringa suona lucida.
 
-C'è poi un livello che la discussione sui numeri nasconde quasi sempre. Paul Watzlawick ne ha fatto un principio della comunicazione umana: ogni messaggio porta insieme un contenuto — i numeri del prospetto, la verifica contabile — e una relazione: chi decide, quanta fiducia c'è sul tavolo. Quando senti minacciato il livello di relazione, la discussione sul contenuto collassa. Le parole smettono di essere ascoltate per il loro valore sui conti e diventano armi posizionali.
+C'è poi un livello che la discussione sui numeri nasconde quasi sempre. Paul Watzlawick ne ha fatto un principio della comunicazione umana: ogni messaggio porta insieme un contenuto — i numeri del prospetto, la verifica contabile — e una relazione: chi decide, quanta fiducia c'è sul tavolo. Quando senti minacciato il livello di relazione, la discussione sul contenuto può collassare: le parole smettono di essere ascoltate per il loro valore sui conti e diventano armi posizionali.
 
 È il motivo per cui, in certe riunioni, più dati porti e meno vi capite.
 
@@ -324,11 +324,7 @@ Ne parlarono venti minuti, in piedi davanti alla parete di vetro, col marker. Da
 
 Luca le cerchiò in rosso e restò con il pennarello sospeso a mezz'aria.
 
-«Il cliente non aspetta il nostro comizio. L'ordine che ci ha mandato vale fino al quindici, e l'allegato tecnico che i tuoi commerciali hanno firmato prevede penali di ritardo. Quindi niente audit lungo. Facciamo revisionare le due voci, solo quelle, e consegniamo lunedì.»
-
-«Non è il nostro commercialista.»
-
-«No. È proprio per questo che ho fatto il nome.» Luca richiuse il pennarello. «Quel piano non l'ha mai aperto.»
+«Il cliente non aspetta il nostro comizio. L'ordine che ci ha mandato vale fino al quindici, e l'allegato tecnico che i tuoi commerciali hanno firmato prevede penali di ritardo. Quindi niente audit lungo. Facciamo revisionare le due voci, solo quelle, a qualcuno che quel piano non l'ha mai aperto. E consegniamo lunedì.» Luca richiuse il pennarello.
 
 Andrea tirò a sé la tastiera. Aprì il gestionale, compilò l'impegno di spesa — 4.200, causale «Verifica mirata voci T2, consulente esterno» — e firmò per primo. Il tick verde. Sul tavolo il telefono di Luca vibrò: richiesta di controfirma. Luca lo prese, pollice sul sensore, e comparve il secondo tick, con data e ora. La ratifica del consiglio sarebbe passata in giornata per via telematica, e il consiglio erano loro due.
 
@@ -336,7 +332,7 @@ Nessuno disse «ci pensiamo sopra».
 
 Andrea girò il monitor verso di lui. «La relazione la leggiamo insieme, io e te, prima che arrivi ai commerciali. E se lunedì alle diciotto non c'è?»
 
-«Si firma lo stesso, martedì mattina, con l'avviamento tagliato del quindici per cento prima di toccare la cassa.» Luca posò il telefono a faccia in giù. «La scadenza vale per la revisione e vale per noi. Una cosa: la regola, scrivila. Ogni piano sopra i centomila passa da una verifica esterna prima di firmare. Per gli impegni e le attestazioni verso banche o partner di rete le due firme elettroniche le abbiamo già; sui piani grossi serve un occhio fuori dalla stanza, scritto nella procedura.»
+«Si firma lo stesso, martedì mattina, con l'avviamento tagliato del quindici per cento prima di toccare la cassa.» Luca posò il telefono a faccia in giù. «La scadenza vale per la revisione e vale per noi. Una cosa: la regola, scrivila. Ogni piano sopra i centomila passa da una verifica esterna prima di firmare. Le due firme le abbiamo già; manca un occhio fuori dalla stanza, scritto nella procedura.»
 
 Andrea restò un momento davanti alla parete di vetro, dove le due voci erano cerchiate di rosso.
 

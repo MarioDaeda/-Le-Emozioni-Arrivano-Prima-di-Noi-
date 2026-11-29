@@ -38,7 +38,7 @@ Davide aveva le pupille larghe e il respiro corto, alto nel petto, e le parole c
 
 Il pomo d'Adamo gli scattò lungo la gola.
 
-«Lo so dei pezzi di mercoledì, Sara. Ho visto Silvano al banco prima di salire. Non volevo.» Le dita si strinsero sulla stoffa dei pantaloni. «Mio padre ieri era in ospedale. Terzo ciclo. È stato male tutta la notte, mia madre non ha la patente, domattina alle sette lo devo portare io per i prelievi e poi torno per il turno delle quattordici. Non dormo da martedì. Davanti al tastatore mi girava la testa, le quote ballavano sullo schermo. Il materiale ve lo ripago a rate dalla busta paga.»
+«Lo so dei pezzi di mercoledì, Sara. Ho visto Silvano al banco prima di salire. Non volevo.» Le dita si strinsero sulla stoffa dei pantaloni. «Mio padre ieri era in ospedale. Terzo ciclo. È stato male tutta la notte, mia madre non ha la patente, domattina alle sette lo devo portare io per i prelievi. Non dormo da martedì. Davanti al tastatore mi girava la testa, le quote ballavano sullo schermo. Il materiale ve lo ripago a rate dalla busta paga.»
 
 Prese fiato e la frase dopo uscì tutta d'un fiato, come una cosa imparata.
 
@@ -164,7 +164,7 @@ La prima: quanto è piacevole quello che sento adesso? La seconda: quanto mi ser
 
 In psicologia la prima riguarda la valenza edonica di uno stato emotivo, cioè come ti fa stare. La seconda riguarda la sua utilità rispetto a uno scopo. Sono due assi indipendenti, e la risposta alla prima non contiene la seconda.
 
-Il sollievo di Sara era reale. Il nodo allo stomaco era sceso davvero, e in questo senso il corpo aveva ragione: registrava con esattezza che il disagio immediato nella stanza era appena finito. A sbagliare era Sara, nel leggere quel segnale di tregua come la prova di aver risolto il problema operativo: *ho sistemato*.
+Il sollievo di Sara era reale. Il nodo allo stomaco era sceso davvero: il corpo registrava con esattezza che il disagio immediato nella stanza era appena finito. L'errore stava nel passo successivo, leggere quel segnale di tregua come la prova di aver risolto il problema operativo: *ho sistemato*.
 
 Chiamiamo **fittizio** quel sollievo per una ragione precisa: la sensazione nella pancia è vera, mentre la soluzione che sembra annunciare è finta.
 
