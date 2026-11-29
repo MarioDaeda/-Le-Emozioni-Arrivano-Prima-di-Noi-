@@ -20,7 +20,7 @@ Questo libro nasce per smontare l'idea che le emozioni siano «scorie» o difett
 
 Nel concreto, le emozioni sono segnali utili, da verificare prima di fidarsene. Quando una reazione esplode in azienda, non hai davanti una malattia. Pensa alla rabbia di un capofficina, alla paura per la cassa che brucia o al cinismo di un operaio alla quarta convention aziendale. Hai davanti il sintomo di una frattura organizzativa: ruoli confusi, una promessa tradita, un vuoto di guida che nessuno nomina.
 
-Il libro ti dà il modo di fermarti prima di dire la frase che non puoi più ritirare. Tre mosse pratiche: guardare la scena come una telecamera, isolare la mappa minima della reazione, passare dal giudizio alle domande. Prima con te stesso, poi con l'altro, infine nella stanza. Le trovi spiegate qui sotto e applicate in ogni capitolo.
+Il libro ti dà il modo di fermarti prima di dire la frase che non puoi più ritirare. Tre mosse pratiche: guardare la scena come una telecamera, isolare la mappa minima della reazione, passare dal giudizio alle domande. Prima con te stesso, poi con l'altro, infine nella stanza. Ogni capitolo le applica a una scena diversa del lavoro.
 
 ### 2. Oltre le emozioni isolate: fratture organizzative e persone intere
 
