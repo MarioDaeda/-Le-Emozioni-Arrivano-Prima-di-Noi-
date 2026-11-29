@@ -8,7 +8,7 @@ Alle 16:42 di venerdì 23 gennaio, la sala riunioni al primo piano di O.M.P. Pre
 
 I tavoli erano stati spinti contro le pareti per il brindisi di inizio anno. C'erano i quadri intermedi, i tecnici d'ufficio, i soci, Sara delle risorse umane, Silvano e i commerciali. Sulla parete di fondo il proiettore mostrava la nuova slide approvata dal consiglio: `ORGANIGRAMMA OPERATIVO O.M.P. 2026`.
 
-Marta Bellamoli era in piedi vicino alla porta, a sei metri dal buffet, le mani intrecciate davanti alla camicia grigia da lavoro. Quarantotto anni, ventidue dentro quel capannone, cominciati nel 2004 su una fresatrice manuale quando i dipendenti erano una quarantina e non centoventi. Aveva raschiato guide a mano nei fine settimana. A novembre aveva tenuto in piedi i controlli sulle boccole di Rheinau Automation lavorando fuori turno fino alle dieci e mezza di sera, con l'emulsione a dieci gradi. Poi era tornata all'alba a firmare il bilico, e nelle settimane dopo aveva rimesso in carreggiata Davide.
+Marta Bellamoli era in piedi vicino alla porta, a sei metri dal buffet, le mani intrecciate davanti alla camicia grigia da lavoro. Quarantotto anni, più di ventuno dentro quel capannone, cominciati nel 2004 su una fresatrice manuale quando i dipendenti erano una quarantina e non centoventi. Aveva raschiato guide a mano nei fine settimana. A novembre aveva tenuto in piedi i controlli sulle boccole di Rheinau Automation lavorando fuori turno fino alle dieci e mezza di sera, con l'emulsione a dieci gradi. Poi era tornata all'alba a firmare il bilico, e nelle settimane dopo aveva rimesso in carreggiata Davide.
 
 Con la pensione di Silvano fissata al primo aprile, dopo quarantatré anni di officina, la successione sembrava scritta. Per tre anni l'amministratore e i soci glielo avevano ripetuto a mezza voce dopo ogni consegna salvata per un soffio: *«Tieni duro, Marta, che tra poco l'officina la prendi in mano tu.»*
 
@@ -94,11 +94,11 @@ Naomi Eisenberger e Matthew Lieberman hanno studiato l'esclusione sociale con la
 
 E nota la differenza rispetto al Capitolo 4. Davanti a un sopruso percepito come affrontabile, Silvano era esploso nella rabbia, cercando uno scontro frontale. Marta, invece, si è chiusa nel silenzio, sentendo cedere le gambe e la voce.
 
-Il modello dell'appraisal di Richard Lazarus aiuta a capire perché. La rabbia compare quando percepisci un'offesa e ritieni di avere ancora margine per respingerla o colpire il responsabile. La tristezza profonda e il ritiro compaiono quando leggi l'evento come una **perdita irrevocabile** contro cui non vedi più leve. L'organigramma è già approvato, il nuovo direttore è già in sala, i ventidue anni non tornano indietro. La spinta all'attacco si spegne e resta quella a uscire.
+Il modello dell'appraisal di Richard Lazarus aiuta a capire perché. La rabbia compare quando percepisci un'offesa e ritieni di avere ancora margine per respingerla o colpire il responsabile. La tristezza profonda e il ritiro compaiono quando leggi l'evento come una **perdita irrevocabile** contro cui non vedi più leve. L'organigramma è già approvato, il nuovo direttore è già in sala, gli anni passati in officina non tornano indietro. La spinta all'attacco si spegne e resta quella a uscire.
 
-Qui sta il bivio decisivo. Quel peso freddo nello sterno di Marta non stava mentendo: le stava segnalando con precisione che un patto durato ventidue anni si era spezzato. E che la formula della «promozione morale» la lasciava con tutto il carico operativo e zero potere formale. La conclusione che rischiava di trascinarla giù era un'altra: credere che quell'organigramma cancellasse il valore del suo mestiere, o che sparire in silenzio fosse l'unica risposta dignitosa.
+Qui sta il bivio decisivo. Quel peso freddo nello sterno di Marta non stava mentendo: le diceva quanto le pesava quel momento. Che un patto si fosse spezzato lo dicevano altre cose: tre anni di frasi a mezza voce dopo ogni consegna salvata e un nome nuovo proiettato nell'organigramma. E la formula della «promozione morale» la lasciava davvero con tutto il carico operativo e zero potere formale. La conclusione che rischiava di trascinarla giù era un'altra: credere che quell'organigramma cancellasse il valore del suo mestiere, o che sparire in silenzio fosse l'unica risposta dignitosa.
 
-Se nessuno guarda in faccia il contratto psicologico tradito, in officina nasce il guasto più costoso e più difficile da misurare: il **disimpegno silenzioso**. La persona resta formalmente al suo posto, ma ritira la propria intelligenza dal reparto. Smette di sentire la vibrazione che precede la rottura di una fresa, smette di correggere i ragazzi, lascia che il nuovo arrivato inciampi per dimostrare che aveva ragione lei.
+Se nessuno guarda in faccia il contratto psicologico tradito, in officina nasce il guasto più costoso e più difficile da misurare: il **disimpegno silenzioso**. La persona resta formalmente al suo posto, ma ritira la propria intelligenza dal reparto. Smette di sentire la vibrazione che precede la rottura di una fresa, smette di correggere i ragazzi, smette di avvertire il nuovo arrivato prima che inciampi.
 
 È una rivincita che si ritorce prima di tutto su chi la pratica. Ti fa restare ogni giorno dentro un posto che disprezzi. E logora l'unica cosa che l'azienda non può comprare né toglierti: la padronanza del tuo lavoro.
 
@@ -116,7 +116,7 @@ Se nessuno guarda in faccia il contratto psicologico tradito, in officina nasce 
 
 **Comportamento:** posa il bicchiere senza parlare, prende i micrometri e il taccuino dall'armadietto, lascia il tesserino appeso allo sportello aperto ed esce prima della fine del turno.
 
-**Conseguenza:** immediata, prostrazione per tutto il fine settimana e rottura della lealtà verso l'azienda. Possibile, se la scelta resta quella anche lunedì: un abbandono improvviso o un sabotaggio silenzioso. L'officina perde il presidio tecnico sui lotti critici, e Marta esce senza aver negoziato quanto vale davvero.
+**Conseguenza:** immediata, prostrazione per tutto il fine settimana e rottura della lealtà verso l'azienda. Possibile, se la scelta resta quella anche lunedì: un abbandono improvviso. L'officina perde il presidio tecnico sui lotti critici, e Marta esce senza aver negoziato quanto vale davvero.
 
 Il fatto era duro e concreto, non un malinteso. La parte da verificare era la conclusione che sembrava obbligata: che tra subire in silenzio e buttare via ventidue anni non esistesse una terza strada.
 

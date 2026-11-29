@@ -332,7 +332,7 @@ Nessuno disse «ci pensiamo sopra».
 
 Andrea girò il monitor verso di lui. «La relazione la leggiamo insieme, io e te, prima che arrivi ai commerciali. E se lunedì alle diciotto non c'è?»
 
-«Si firma lo stesso, martedì mattina, con l'avviamento tagliato del quindici per cento prima di toccare la cassa.» Luca posò il telefono a faccia in giù. «La scadenza vale per la revisione e vale per noi. Una cosa: la regola, scrivila. Ogni piano sopra i centomila passa da una verifica esterna prima di firmare. Le due firme le abbiamo già; manca un occhio fuori dalla stanza, scritto nella procedura.»
+«Si firma lo stesso, martedì mattina, con l'avviamento tagliato del quindici per cento prima di toccare la cassa.» Luca posò il telefono a faccia in giù. «La scadenza vale per la revisione e vale per noi. Una cosa: la regola, scrivila. Dal prossimo in poi, ogni piano sopra i centomila passa da una verifica esterna prima di firmare. Le due firme le abbiamo già; manca un occhio fuori dalla stanza, scritto nella procedura.»
 
 Andrea restò un momento davanti alla parete di vetro, dove le due voci erano cerchiate di rosso.
 

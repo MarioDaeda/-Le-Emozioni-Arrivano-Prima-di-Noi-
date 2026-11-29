@@ -28,7 +28,7 @@ Ferrari deglutì. «Nessuno? Silvano? Marta? Dai, la trasparenza si costruisce p
 
 Dalla quarta fila stridette una sedia sul pavimento.
 
-Si alzò Dario Meneghelli, delegato RSU del reparto rettifiche. Cinquantadue anni compiuti a gennaio, ventotto passati alle rettifiche tangenziali di O.M.P. Aveva le braccia segnate da vecchie schegge di mola e gli occhiali da lettura tenuti insieme sul ponte con tre giri di nastro isolante nero. Nel reparto aveva visto passare quattro direttori, due casse integrazioni e cinque presentazioni aziendali con nomi nuovi.
+Si alzò Dario Meneghelli, delegato RSU del reparto rettifiche. Cinquantadue anni compiuti a gennaio, quasi ventotto passati alle rettifiche tangenziali di O.M.P. Aveva le braccia segnate da vecchie schegge di mola e gli occhiali da lettura tenuti insieme sul ponte con tre giri di nastro isolante nero. Nel reparto aveva visto passare quattro direttori, due casse integrazioni e cinque presentazioni aziendali con nomi nuovi.
 
 Non prese il microfono che gli porgevano. Sollevò invece la borraccia blu tenendola per il collo con due dita sporche di grafite, e la fece girare lentamente come faceva con un perno appena uscito dalla rettifica.
 
@@ -108,13 +108,13 @@ Davanti a una scena come quella della mensa, chi guida un'azienda corre subito a
 
 È una spiegazione comoda, ma quasi sempre sbaglia bersaglio.
 
-Nel 1998 James Dean, Pamela Brandes e Ravi Dharwadkar hanno descritto il **cinismo organizzativo**. Per loro non è un difetto di carattere dei singoli lavoratori, ma un atteggiamento che si impara dentro la storia dell'impresa. Lo scompongono in tre pezzi che stanno sempre insieme:
+Nel 1998 James Dean, Pamela Brandes e Ravi Dharwadkar hanno descritto il **cinismo organizzativo**. Per loro non è un difetto di carattere dei singoli lavoratori, ma un atteggiamento che si impara dentro la storia dell'impresa. Lo scompongono in tre dimensioni:
 
 1. la convinzione che l'azienda manchi di integrità, cioè che le parole del vertice siano smentite sistematicamente dai fatti;
 
 2. un sentimento cronico di disillusione e fastidio verso l'organizzazione;
 
-3. comportamenti critici e sarcastici usati per smontare pubblicamente la retorica della direzione.
+3. una tendenza a comportamenti critici e sarcastici verso la direzione, spesso espressi davanti agli altri.
 
 Il terreno da cui nasce è lo stesso che abbiamo incontrato nel Capitolo 7 con Denise Rousseau: la **rottura ripetuta del contratto psicologico**. Un'impresa chiede dedizione, flessibilità e senso di appartenenza. Poi sospende i premi e trascura la manutenzione di base, mentre spende in immagine. Anno dopo anno, il conto emotivo si accumula.
 
@@ -162,7 +162,7 @@ E per chi guida, la verifica speculare prima di chiedere entusiasmo: **quale deb
 
 Venerdì 6 marzo, ore 14:15.
 
-Nella sala del consiglio il proiettore era spento. Sul tavolo c'erano solo quattro fascicoli con i riepiloghi di produzione e incassi del primo trimestre, sei bicchieri e due caraffe d'acqua.
+Nella sala del consiglio il proiettore era spento. Sul tavolo c'erano solo quattro fascicoli con i consuntivi di produzione e incassi al 6 marzo, con le previsioni fino a fine trimestre, sei bicchieri e due caraffe d'acqua.
 
 Da un lato sedevano Ferrari, Gianluca Moretti e Sara. Dall'altro Silvano — alle sue ultime tre settimane prima della pensione del primo aprile —, Marta e Dario, tutti in casacca da lavoro pulita.
 

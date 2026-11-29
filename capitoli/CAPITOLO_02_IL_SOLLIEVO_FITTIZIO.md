@@ -82,7 +82,7 @@ Sara la ripose nel cassetto inferiore, chiuse a chiave, infilò il cappotto e ti
 
 Sull'isola 4 l'elettromandrino da trentamila giri rallentò fino a fermarsi. La spia a colonna passò dal verde fisso al rosso lampeggiante e il cicalino partì continuo.
 
-Marta Bellamoli, turno da capotecnica 10:30–19:30 per fare da ponte tra il primo e il secondo turno, stava chiudendo le schede di cambio lotto per la notte. Quarantotto anni, ventidue di officina, le dita segnate da microfratture e incrostate di grafite ed emulsione. Arrivò davanti al pannello con lo straccio ancora in mano.
+Marta Bellamoli, turno da capotecnica 10:30–19:30 per fare da ponte tra il primo e il secondo turno, stava chiudendo le schede di cambio lotto per la notte. Quarantotto anni, più di venti di officina, le dita segnate da microfratture e incrostate di grafite ed emulsione. Arrivò davanti al pannello con lo straccio ancora in mano.
 
 > **\[ERR#MES-4091\] BLOCCO SICUREZZA QUALITÀ**
 > Lotto **RHE-MED-04** — lavorazione inibita.
@@ -232,7 +232,7 @@ Sabato mattina, ore 07:48.
 
 La zona industriale era immersa in una foschia che saliva dai canali di scolo. Nel piazzale deserto c'erano due automobili a ridosso dei portoni carrabili: l'utilitaria di Marta e la berlina di Sara.
 
-Sara spense il motore. Non era in camicia: maglione pesante a collo alto, velluto, scarpe comode. Aveva dormito meno di quattro ore. Quando scese, l'odore metallico dell'aria e il sibilo dei compressori le strinsero la bocca dello stomaco con la stessa morsa del giorno prima.
+Sara spense il motore. Non era in camicia: maglione pesante a collo alto, velluto, scarpe comode. Aveva dormito meno di quattro ore. Quando scese, con la cartellina arancione sotto il braccio, l'odore metallico dell'aria e il sibilo dei compressori le strinsero la bocca dello stomaco con la stessa morsa del giorno prima.
 
 Aver capito la sera prima non bastava a calmare il corpo. Restavano la stanchezza, il timore dello scontro, le dita gelate. Quella volta, però, il segnale diceva soltanto che era tesa: non era un ordine di ritirata.
 
@@ -252,7 +252,7 @@ Marta si asciugò le dita su uno straccio, lentamente, un dito alla volta.
 
 «Hai ragione. E sei rientrata dopo sei ore e mezza: non dovevi, e questo è un problema mio, non tuo.»
 
-«E poi c'è la carta.» Marta prese la cartellina dal banco e la aprì sul foglio degli scarti. «Questa l'ho compilata io. Se la archivi, lo so io. Non è che me ne accorgo tre settimane dopo quando mi richiamano i tedeschi.»
+«E poi c'è la carta.» Marta si fece dare la cartellina e la aprì sul banco, sul foglio degli scarti. «Questa l'ho compilata io. Se la archivi, lo so io. Non è che me ne accorgo tre settimane dopo quando mi richiamano i tedeschi.»
 
 Sara annuì. «Non l'ho archiviata. L'ho sospesa e non te l'ho detto. È stato quello l'errore.»
 

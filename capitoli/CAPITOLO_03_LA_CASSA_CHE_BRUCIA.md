@@ -105,7 +105,7 @@ Marco abbassò il mento nel bavero della giacca. Il vento gli fece lacrimare gli
 
 Giulia guardò il fiume per un momento, poi si voltò verso di lui.
 
-«Stai così perché non dormi da due notti, non mangi da venerdì a mezzogiorno e giovedì escono centotrentottomila euro che sul conto non ci sono. Su quello lo stomaco ha ragione da vendere: il buco di cassa è vero. Ma lo stomaco non ha accesso al comitato rischi di martedì. Se lunedì alle otto gli mandi quattordici pagine di diffida, il no glielo fai scrivere tu.»
+«Stai così perché non dormi da due notti, non mangi da venerdì a mezzogiorno e giovedì escono centotrentottomila euro che sul conto non ci sono. Su quello lo stomaco ha ragione da vendere: il buco di cassa è vero. Ma lo stomaco non ha accesso al comitato rischi di martedì.»
 
 Marco fissò la ghiaia. Un sasso bianco, scheggiato a metà, gli si era incastrato nella suola.
 
@@ -129,7 +129,7 @@ Il corpo può reagire a una minaccia immaginata con un allarme simile a quello d
 
 Qui aiuta la prospettiva del cervello predittivo, sviluppata nelle neuroscienze computazionali e applicata alle emozioni da Lisa Feldman Barrett: il cervello non aspetta passivamente gli stimoli, ma genera previsioni continue a partire da esperienza, contesto e stato fisico, regolando in anticipo le risorse del corpo. Quando arrivi al venerdì sera con mesi di tensione sulla liquidità, il ricordo fresco del blocco in officina di O.M.P. e le riserve fisiche prosciugate, il sistema tende a pesare lo scenario peggiore come il più probabile. Quella simulazione ti si piazza sullo stomaco con il peso di un fatto compiuto, lasciando fuori fuoco il dato più semplice: nella mail la parola «no» non c'era.
 
-C'è poi un pezzo che riguarda l'attesa in sé, e aiuta a capire perché a volte dichiari il disastro prima che arrivi. In uno studio del 2016 coordinato da Peter de Berker, su volontari impegnati in un compito di laboratorio con stimoli elettrici spiacevoli, i picchi di stress non si registravano quando l'esito negativo era certo, ma quando la probabilità era intorno al cinquanta per cento. È un risultato di laboratorio, non una radiografia di un imprenditore davanti a una banca. Lo studio non dimostra che le persone scelgano il pessimismo, ma suggerisce una chiave utile per leggere l'esperienza di molti imprenditori: restare sospesi in un'incertezza al cinquanta per cento è così logorante che, a volte, chiudere mentalmente la partita sul finale peggiore produce l'illusione di una tregua.
+C'è poi un pezzo che riguarda l'attesa in sé, e aiuta a capire perché a volte dichiari il disastro prima che arrivi. In uno studio del 2016 di Archy de Berker e colleghi, su volontari impegnati in un compito di laboratorio con stimoli elettrici spiacevoli, i picchi di stress non si registravano quando l'esito negativo era certo, ma quando la probabilità era intorno al cinquanta per cento. È un risultato di laboratorio, non una radiografia di un imprenditore davanti a una banca. Lo studio non dimostra che le persone scelgano il pessimismo, ma suggerisce una chiave utile per leggere l'esperienza di molti imprenditori: restare sospesi in un'incertezza al cinquanta per cento è così logorante che, a volte, chiudere mentalmente la partita sul finale peggiore produce l'illusione di una tregua.
 
 Non perché ti piaccia il disastro, ma perché il disastro certo sembra più sopportabile dell'attesa.
 
@@ -143,13 +143,13 @@ Peccato che senza quella sensoristica e senza quei rilasci firmware saltavano tr
 
 Un uomo che nella vita professionale costruisce modelli operativi per mestiere, alle cinque del mattino ha prodotto un piano che si mangiava i propri stessi incassi. E non se n'è accorto, perché non stava più calcolando: stava cercando un movimento qualsiasi che spegnesse l'impotenza.
 
-È il punto in cui l'ansia smette di essere un segnale utile e comincia a produrre danni suoi. Una diffida alla banca che ti tiene aperti i fidi, mandata prima di sapere perché hanno rinviato, non ti protegge: trasforma un supplemento istruttorio in una rottura formale. E la previsione catastrofica si avvera non per magia, ma per aritmetica: se tratti il rifiuto come già arrivato, ti comporti di conseguenza, e il comportamento produce il rifiuto.
+È il punto in cui l'ansia smette di essere un segnale utile e comincia a produrre danni suoi. Una diffida alla banca che ti tiene aperti i fidi, mandata prima di sapere perché hanno rinviato, non ti protegge: trasforma un supplemento istruttorio in una rottura formale. E la previsione catastrofica rischia di avverarsi: se tratti il rifiuto come già arrivato, ti comporti di conseguenza, e quel comportamento può rendere il rifiuto più probabile.
 
 ## La mappa minima
 
 **Fatto → significato attribuito → emozione → impulso → comportamento → conseguenza**
 
-**Fatto:** venerdì 21 novembre, ore 18:47. Mail di quarantacinque parole della banca: richiesto supplemento istruttorio sulla perizia asseverata del software, pratica aggiornata alla seduta di martedì pomeriggio. Saldo disponibile 12.740,22 euro. Uscite improrogabili giovedì 27: 138.000 euro.
+**Fatto:** venerdì 21 novembre, ore 18:47. Mail di quarantacinque parole della banca: richiesto supplemento istruttorio sulla perizia asseverata del software, pratica aggiornata alla seduta di martedì pomeriggio. Saldo disponibile 12.740,22 euro. Uscite in scadenza giovedì 27: 138.000 euro.
 
 **Significato attribuito:** il fido è già bocciato e la mail è una formula di cortesia; martedì revocheranno gli affidamenti; giovedì non pago gli stipendi e le RIBA; l'azienda finisce e io mi brucio sette anni e la faccia davanti a diciotto persone.
 
@@ -251,7 +251,7 @@ Marco chiamò i diciotto nell'open space e restò in piedi davanti alla scrivani
 
 Nessuno parlò. Dal rack in fondo al corridoio arrivava il ronzio di sempre.
 
-«Gli stipendi escono oggi, tutti interi, insieme alle RIBA in scadenza — un insoluto oggi ci bloccherebbe l'accredito di domani — e al cloud. Li copro tirando giù sessantottomila euro dalle linee di anticipo fatture su crediti già in scadenza fra trenta giorni, al cinque e ottantacinque: trecentoventisette euro di interessi per coprire una sola giornata di ponte. Il leasing e i fornitori a bonifico li ho spostati per iscritto a domani e a lunedì: due non hanno accettato e uno mi ha messo in blocco credito fino a saldo.»
+«Gli stipendi escono oggi, tutti interi, insieme alle RIBA in scadenza — un insoluto oggi ci bloccherebbe l'accredito di domani — e al cloud. Li copro tirando giù sessantottomila euro dalle linee di anticipo fatture su crediti già in scadenza fra trenta giorni, al cinque e ottantacinque: trecentoventisette euro di interessi sui trenta giorni dell'anticipo, per superare una sola giornata di ponte. Il leasing e i fornitori a bonifico li ho spostati per iscritto a domani e a lunedì: due non hanno accettato e uno mi ha messo in blocco credito fino a saldo.»
 
 Uno sviluppatore dall'ultima fila alzò la mano a metà. «Marco, ma noi dobbiamo preoccuparci?»
 
@@ -269,7 +269,7 @@ La volta dopo l'attesa avrebbe potuto riportargli la stessa morsa allo stomaco. 
 
 Questo strumento serve nei minuti in cui arriva una comunicazione ambigua — da una banca, da un cliente chiave, da un socio — e senti l'urgenza di mandare una PEC durissima, disdire un fornitore o tagliare di scatto.
 
-Prima di premere invio, imponi una **pausa tecnica di dodici ore** (o almeno di un'ora, se la scadenza è in giornata) su qualsiasi comunicazione formale o ostile e dividi un foglio in tre colonne:
+Prima di premere invio, imponi una **pausa tecnica di dodici ore** (o almeno di un'ora, se la scadenza è in giornata) alla bozza accusatoria e a ogni mossa difficile da ritirare: una PEC, una disdetta, un taglio. La domanda neutra sul documento che manca, invece, falla subito. Poi dividi un foglio in tre colonne:
 
 1. **Fatto presente.** Copia solo il testo esatto ricevuto, le date certe e i numeri di cassa reali. Se serve a raffreddare la testa, conta le parole della mail: ti costringe a guardare ciò che c'è scritto invece della tua versione.
 
@@ -289,7 +289,7 @@ Prima di premere invio, imponi una **pausa tecnica di dodici ore** (o almeno di 
 
 **Il corpo può reagire a una simulazione con un allarme simile a quello di una minaccia presente.** La stretta allo stomaco è reale, ma non ha accesso alle decisioni che nessuno ha ancora preso.
 
-**Le mosse fatte «tanto è già finita» fabbricano il danno che temi.** Diffide preventive e tagli ciechi bruciano proprio la liquidità e i rapporti di cui avrai bisogno il giorno dopo.
+**Le mosse fatte «tanto è già finita» rischiano di fabbricare il danno che temi.** Diffide preventive e tagli ciechi bruciano proprio la liquidità e i rapporti di cui avrai bisogno il giorno dopo.
 
 Fin qui abbiamo guardato il conflitto tra te e una realtà incerta. Ma in azienda l'urto più frequente non è con un futuro immaginato: è con un collega che difende un numero diverso dal tuo, convinto di avere ragione quanto te.
 

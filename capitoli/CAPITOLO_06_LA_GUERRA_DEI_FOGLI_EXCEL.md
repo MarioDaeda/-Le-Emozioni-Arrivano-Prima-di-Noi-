@@ -196,9 +196,9 @@ Valerio prese la penna e controllò i conti sul bordo del taccuino. «Quarantase
 
 Sul tavolo fissarono quattro punti operativi e lasciarono chiari quelli ancora aperti.
 
-**Quello che partiva subito.** Stop agli ordini ulteriori alla Sebina e trattativa per il reso o il cambio delle partite inadatte. Entro venerdì pomeriggio, verifica congiunta nelle campate 4 e 5, con Valerio, Claudio e Silvano insieme. Da una parte i fasci recuperabili con una sgrossatura, a carico del bilancio di filiera; dall'altra quelli da rendere. Richiesta di conferma scritta e di un lotto prova alle Trafilerie Venete. Infine la scheda unica di costo sul gestionale di rete, obbligatoria prima di chiudere qualsiasi nuovo fornitore. Valerio ritirò la mail ai suoi buyer: le tabelle degli acquisti sarebbero passate da quella scheda, senza presentazioni separate in comitato.
+**Quello che partiva subito.** Stop agli ordini ulteriori alla Sebina e trattativa per il reso o il cambio delle partite inadatte. Entro venerdì pomeriggio, verifica congiunta nelle campate 4 e 5, con Valerio, Claudio e Silvano insieme. Da una parte i fasci recuperabili con una sgrossatura; dall'altra quelli da rendere. Richiesta di conferma scritta e di un lotto prova alle Trafilerie Venete. Infine la scheda unica di costo sul gestionale di rete, obbligatoria prima di chiudere qualsiasi nuovo fornitore. Valerio ritirò la mail ai suoi buyer: le tabelle degli acquisti sarebbero passate da quella scheda, senza presentazioni separate in comitato.
 
-**Quello che restava scoperto.** La chiusura anticipata con la Sebina poteva aprire un contenzioso sulle forniture già in corso. Gli ottantaquattro bancali, poi, sarebbero rimasti in corsia finché il fornitore non avesse accettato il reso. Il prezzo delle Trafilerie Venete era ancora una simulazione da confermare in trattativa. E la revisione dei premi di risultato restava sulla scrivania degli amministratori, senza garanzia di approvazione prima della primavera.
+**Quello che restava scoperto.** La chiusura anticipata con la Sebina poteva aprire un contenzioso sulle forniture già in corso. Gli ottantaquattro bancali, poi, sarebbero rimasti in corsia finché il fornitore non avesse accettato il reso, e nessuno aveva ancora deciso se la sgrossatura dei fasci recuperabili l'avrebbe pagata O.M.P. o LogiDistretto. Il prezzo delle Trafilerie Venete era ancora una simulazione da confermare in trattativa. E la revisione dei premi di risultato restava sulla scrivania degli amministratori, senza garanzia di approvazione prima della primavera.
 
 Nell'atrio d'uscita Claudio si infilò le chiavi del piazzale in tasca e si fermò accanto a Valerio.
 
@@ -231,6 +231,6 @@ Se i due reparti lavorano su obiettivi che si danneggiano a vicenda, portate il 
 
 Qui Valerio e Claudio avevano due interessi opposti e due tabelle vere, e sono dovuti uscire dai propri schermi per vedere il saldo comune.
 
-Nel prossimo capitolo la frattura non corre più tra due uffici alla pari, ma dentro il patto silenzioso tra un'azienda e chi l'ha tenuta in piedi per ventidue anni. Che cosa succede quando la riconoscenza che aspettavi non arriva, e la delusione rischia di trasformare il tuo mestiere in resa silenziosa?
+Nel prossimo capitolo la frattura non corre più tra due uffici alla pari, ma dentro il patto silenzioso tra un'azienda e chi l'ha tenuta in piedi per più di vent'anni. Che cosa succede quando la riconoscenza che aspettavi non arriva, e la delusione rischia di trasformare il tuo mestiere in resa silenziosa?
 
 Il Capitolo 7 entra in quel passaggio: **La ferita della riconoscenza negata.**

@@ -66,7 +66,7 @@ Fermarsi in tempo non serve a farsi schiacciare, né a inseguire un accordo con 
 
 ## Le nove schede tascabili
 
-Ogni scheda riassume una delle nove fratture viste nel libro su tre livelli: **Io** (il segnale nel corpo), **L'altro** (il punto cieco relazionale) e **Il processo** (la mossa concreta sul tavolo). Chiude ogni scheda la coppia di frasi del capitolo: quella che ha chiuso la stanza e quella che l'ha riaperta.
+Ogni scheda riassume una delle nove fratture viste nel libro su tre livelli: **Io** (il segnale nel corpo), **L'altro** (il punto cieco relazionale) e **Il processo** (la mossa concreta sul tavolo). Chiude ogni scheda la coppia di frasi del capitolo: la frase, o il pensiero, che ha chiuso la stanza e quella che l'ha riaperta.
 
 ### Scheda 1 — Il controllo vissuto come sfiducia
 *Riferimento: Capitolo 1 — Andrea e Luca, Omnia Servizi Direzionali*
@@ -76,6 +76,7 @@ Ogni scheda riassume una delle nove fratture viste nel libro su tre livelli: **I
 * **L'altro:** chi chiede un controllo può temere di esporsi su una cifra importante senza avere gli stessi elementi che hai tu.
 * **Il processo:** separa il livello di relazione dai numeri; isola le sole voci dubbie, fissa un budget e una scadenza per la verifica e scrivi la regola per le decisioni future.
 * **D'istinto → In processo:** «Non si fida più di me e mi sta screditando davanti a tutti.» → «Quale rischio concreto sta cercando di evitare, e quali dati mancano ancora sul tavolo?»
+* **Detta ad alta voce:** «Che cosa volevi evitare, di preciso?»
 
 ### Scheda 2 — Il sollievo che sposta il carico
 *Riferimento: Capitolo 2 — Sara, Davide e Marta, O.M.P. Precision*

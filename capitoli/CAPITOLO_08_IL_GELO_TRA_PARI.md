@@ -140,7 +140,7 @@ Luca era seduto dietro la scrivania con il cappotto ancora indosso. Sul piano st
 
 Andrea chiuse la porta e si sedette davanti a lui. Allungò la mano, prese il foglio stampato della mail, lo piegò in due e lo strappò nettamente prima di lasciarlo nel cestino accanto alla scrivania.
 
-«Quella mail è una porcheria, Luca,» disse. La voce gli uscì raschiata. «L'ho scritta alle 00:18, nel panico della scadenza e dopo cinque ore sul portale, senza nemmeno alzarmi a chiamarti. Ho letto il tuo biglietto come una coltellata alle spalle e ti ho esposto davanti a Zantedeschi e al revisore. Ho sbagliato tutto. Alle nove mando la rettifica e ritiro la convocazione.»
+«Quella mail è una porcheria, Luca,» disse. La voce gli uscì raschiata. «L'ho scritta alle 00:18, nel panico della scadenza e dopo cinque ore sul portale, senza nemmeno alzarmi a chiamarti. Ho letto il tuo biglietto come una coltellata alle spalle e ti ho esposto davanti a Zantedeschi e al revisore. Ho sbagliato tutto. Alle nove mando la rettifica e ritiro la richiesta di convocare il consiglio.»
 
 Luca non si mosse. Tenne lo sguardo fisso sul piano di legno per alcuni secondi, poi alzò gli occhi.
 
@@ -184,7 +184,7 @@ Prima di cliccare Invio, fermati su quattro verifiche:
 
 **La mente legge intenzioni anche dove c'è solo un limite.** Davanti a un vuoto che ci pesa, tendiamo a percepire un tradimento volontario invece di verificare che cosa abbia fermato l'altro.
 
-**Tra pari tendiamo a giudicare noi stessi dal contesto e l'altro dal comportamento.** Conosciamo ogni ora della nostra fatica, ma leggiamo la stanchezza del socio come una scelta di disimpegno.
+**Prima di giudicare un pari, chiediti quale pressione conosci della tua giornata e devi ancora verificare nella sua.** Della nostra fatica conosciamo ogni ora; del socio rischiamo di vedere solo la sedia vuota.
 
 **Mettere terzi in copia rischia di trasformare una crisi risolvibile in una guerra legale.** Coinvolgere consulenti o organi di controllo prima di parlarsi toglie all'altro ogni uscita dignitosa e lo costringe a difendersi con un avvocato.
 

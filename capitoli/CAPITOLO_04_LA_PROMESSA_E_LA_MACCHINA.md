@@ -4,7 +4,7 @@
 
 ## Il cuscinetto dell'isola 3
 
-Il manico del cacciavite contro il basamento di ghisa, l'orecchio appoggiato al polso di plastica gialla. Silvano Spinelli stava così da due minuti, in ginocchio sul fianco dell'isola 3, e nel capannone ancora mezzo buio sentiva quello che cercava: sotto il giro regolare del mandrino, un raschio corto ogni tre secondi, come un'unghia tirata su un vetro.
+La punta del cacciavite contro il basamento di ghisa, l'orecchio appoggiato sul manico di plastica gialla. Silvano Spinelli stava così da due minuti, in ginocchio sul fianco dell'isola 3, e nel capannone ancora mezzo buio sentiva quello che cercava: sotto il giro regolare del mandrino, un raschio corto ogni tre secondi, come un'unghia tirata su un vetro.
 
 Cuscinetto della testa. Non adesso, non domani. Sull'ergal tiene fino a Natale; se lo spingi su un materiale duro, cede in due giorni.
 

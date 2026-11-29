@@ -124,11 +124,11 @@ Il salto decisivo, però, in una prima delega avviene prima ancora che arrivi l'
 
 Nel 1989 gli economisti Colin Camerer, George Loewenstein e Martin Weber hanno descritto, in una serie di esperimenti, un fenomeno noto come *maledizione della conoscenza* (*curse of knowledge*). Una volta che possiedi un'informazione, fai fatica a simulare il punto di vista di chi non ce l'ha: non riesci più a ricordare com'era non saperla. Così, quando un collaboratore nuovo sbaglia un parametro che per te è ovvio, il primo pensiero non è «non gliel'ho detto», ma «non ha testa» o «è troppo accademico».
 
-C'è poi quello che il chimico e filosofo Michael Polanyi ha chiamato *conoscenza tacita*: sappiamo più di quanto riusciamo a dire. In quindici anni di azienda, una parte dei vincoli operativi si deposita nell'abitudine. Le eccezioni di una linea di anticipo fatture, i giorni reali di incasso di un cliente tedesco quando slitta un collaudo, il peso di una commessa sulla cassa: smettono di stare su un foglio e vivono solo nella tua testa.
+C'è poi quello che il chimico e filosofo Michael Polanyi ha chiamato *conoscenza tacita*: sappiamo più di quanto riusciamo a dire. In quindici anni di azienda, una parte dei vincoli operativi si deposita nell'abitudine. L'occhio che in pochi secondi ti dice che un saldo è troppo bello per essere vero, i giorni reali di incasso di un cliente tedesco quando slitta un collaudo, il peso di una commessa sulla cassa: non stanno su nessun foglio e vivono solo nella tua testa. Altre cose, invece, un foglio ce l'hanno, ma è rimasto nel cassetto.
 
 Per Luca il cinque virgola ottantacinque e i centoquindici giorni erano ovvi come l'acqua che bagna. Per Enrico, assunto da tre mesi, semplicemente non esistevano. Delegare significa trasferire un risultato insieme ai vincoli che lo rendono possibile. E i vincoli, in un'impresa, stanno in un foglio condizioni della banca, in un contratto di fornitura, in un partitario clienti. Se quei documenti restano nel tuo cassetto, chi riceve il compito non può indovinarli: usa i numeri che trova nella cartella condivisa. Enrico aveva fatto l'unica cosa sensata con i dati a cui aveva accesso.
 
-C'è infine un'asimmetria che pesa in ogni correzione fatta sotto scadenza. L'errore di Enrico, Luca lo ha spiegato con il profilo di Enrico: giovane, teorico, lontano dall'azienda. La propria durezza, quella sera, l'ha spiegata con la pressione del comitato. È lo stesso movimento che nel capitolo precedente aveva acceso Silvano davanti a una data impossibile. Quando giudichiamo gli altri tendiamo a vedere il gesto; quando giudichiamo noi, tutta la giornata che c'era dietro.
+C'è infine un'asimmetria che pesa in ogni correzione fatta sotto scadenza. L'errore di Enrico, Luca lo ha spiegato con il profilo di Enrico: giovane, teorico, lontano dall'azienda. La propria durezza, quella sera, l'ha spiegata con la pressione del comitato. È lo stesso movimento che nel capitolo precedente aveva acceso Silvano davanti a una data impossibile. Di Enrico, quella sera, Luca vedeva solo il gesto; di sé, tutta la giornata che c'era dietro.
 
 Il conto finale è tutto operativo. Un prospetto di cassa che sa aggiornare una sola persona diventa una dipendenza, e una struttura che aspetta un solo visto diventa una coda. Ripetuta abbastanza volte, la frase «faccio prima io» fabbrica un'azienda che si ferma ogni volta che si ferma chi la tiene in piedi.
 
@@ -192,7 +192,7 @@ La domanda chiedeva un processo, non una giustificazione.
 
 Enrico allentò la presa sul blocco. «Sul modello che c'era nella cartella condivisa e sulla riga del tasso agevolato del piano. Pensavo fossero i criteri validi per la rete.» Guardò il tavolo. «Il foglio condizioni della banca non l'ho mai visto. Nessuno me l'aveva dato.»
 
-«Non te l'aveva dato nessuno perché io ho dato per scontato che tu sapessi quello che so io dopo quindici anni.» Luca aprì il cassetto e tirò fuori il foglio condizioni delle linee di anticipo. La appoggiò accanto a un foglio bianco e prese la penna.
+«Non te l'aveva dato nessuno perché io ho dato per scontato che tu sapessi quello che so io dopo quindici anni.» Luca aprì il cassetto e tirò fuori il foglio condizioni delle linee di anticipo. Lo appoggiò accanto a un foglio bianco e prese la penna.
 
 «Il tre per cento sta qui.» Indicò la riga con il dito, senza girare il foglio verso di sé. «Vale solo sulla quota di ricerca documentata. Il resto è cinque virgola ottantacinque. Gli incassi li trovi nel partitario clienti e nei contratti: novanta giorni, centoventi quando il collaudo slitta. Queste condizioni le ha scritte la banca, non le ho inventate io.»
 
@@ -214,7 +214,7 @@ Enrico piegò il foglio in due e lo mise nel blocco. «Lunedì alle otto.» Si a
 
 Luca non gli chiese che cosa avrebbe fatto del file che aveva preparato quella mattina. Non era una cosa che potesse decidere lui, e non aveva modo di sapere come sarebbe finita.
 
-Alle quattro e mezzo l'open space si riempiva del brusio dei rendiconti prima del fine settimana. Luca prese la borsa e spense la lampada. I due monitor restarono spenti. Il modello per il comitato di metà gennaio non era ancora aperto. Sul tavolo restavano un foglio con tre regole e un foglio condizioni che fino a ieri sera aveva tenuto per sé.
+Alle quattro e mezzo l'open space si riempiva del brusio dei rendiconti prima del fine settimana. Luca prese la borsa e spense la lampada. I due monitor restarono spenti. Il modello per il comitato di metà gennaio non era ancora aperto. Sul tavolo restava il foglio condizioni che fino alla sera prima aveva tenuto per sé.
 
 ## Mettilo in pratica: la scheda dei vincoli
 
