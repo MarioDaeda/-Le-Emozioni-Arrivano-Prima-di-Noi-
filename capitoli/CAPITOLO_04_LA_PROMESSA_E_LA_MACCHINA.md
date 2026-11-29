@@ -23,7 +23,7 @@ L'APS non gli dava il quadro delle quarantaquattro macchine. Gli dava quello che
 > Ore lorde (2 macchine × 24 h × 15): **720 h**
 > Riscaldo mandrini, azzeramenti, rabbocchi (1 h/giorno/macchina): **−30 h**
 > **ORE NETTE DISPONIBILI: 690 h**
-> Ore allocate: **656 h** — Rheinau MED 566 h · coda supporti Apex 90 h
+> Ore allocate: **656 h** — Cliente medicale 566 h · coda supporti 90 h
 > **SATURAZIONE: 95,1%**
 > **CAPACITÀ RESIDUA: 34 h — RISERVA GUASTI, NON PIANIFICABILE**
 > Manutenzioni programmate: **SOSPESE PER ECCESSO DI CARICO**
@@ -40,7 +40,7 @@ Silvano non si alzò. Tenne la mano sul mouse. «Che regalo.»
 
 Fabio appoggiò la cartellina nera sul banco, mezzo sopra il registro utensili. Sul cartoncino, in rilievo, il marchio dei tedeschi dell'oleodinamica.
 
-«Halden Hydraulik. Chiuso venerdì sera. Trecento distributori in titanio grado 5, alta pressione. Centoquarantamila euro, margine al trentotto per cento. Ne recuperiamo un pezzo del buco Apex.»
+«Halden Hydraulik. Chiuso venerdì sera. Trecento distributori in titanio grado 5, alta pressione. Centoquarantamila euro, margine al trentotto per cento. Ne recuperiamo un pezzo del buco.»
 
 I muscoli dietro il collo di Silvano si strinsero prima che lui avesse finito di leggere la prima riga.
 
@@ -56,7 +56,7 @@ Fabio tirò fuori una penna d'oro e la fece girare tra le dita, poi indicò pagi
 
 Silvano fece il conto e lo fece a voce bassa, come parlava alle macchine.
 
-«Cinquanta minuti a pezzo, sul grado 5, e non ne tolgo uno. Trecento pezzi fanno duecentocinquanta ore. Piazzamenti e taratura dei tastatori esclusi, e sul primo lotto quelli non li ho mai fatti. Per farceli stare dovrei togliere duecentosedici ore alle boccole medicale. Nove giorni di fornitura Rheinau fermi. Loro hanno ottocento euro all'ora di fermo linea.»
+«Cinquanta minuti a pezzo, sul grado 5, e non ne tolgo uno. Trecento pezzi fanno duecentocinquanta ore. Piazzamenti e taratura dei tastatori esclusi, e sul primo lotto quelli non li ho mai fatti. Per farceli stare dovrei togliere duecentosedici ore alle boccole medicale. Nove giorni di fornitura medicale fermi. Loro hanno ottocento euro all'ora di fermo linea.»
 
 «E allora si recupera altrove.»
 
@@ -78,7 +78,7 @@ Fabio fece un passo indietro e urtò la porta con la schiena. «Ma ti senti quan
 
 «Trecento blocchi di grado 5 in quindici giorni utili.» Silvano era in piedi, le dita sporche di grafite puntate verso la faccia dell'altro. «Sul grado 5 non alzo la velocità di taglio oltre i quaranta metri al minuto. Se la alzi, il calore non se ne va nel truciolo, resta sul tagliente: si forma il riporto, la placchetta si scheggia e il pezzo lo butto. E se invece di alzare la velocità spingo in profondità per fare prima, su quelle pareti la fresa entra in vibrazione e mi lascia le righe. Quattromila euro di frese in venti minuti. La sede del distributore la finisce Dario in rettifica e lui ti tiene due micron di rotondità, ma se io gli mando un pezzo vibrato non gli lascio niente da rettificare. Questo tu non lo sai, e hai firmato tremila euro al giorno.»
 
-«Io porto il lavoro che paga gli stipendi, anche il tuo.» Il viso di Fabio si arrossò sul collo. «Dopo Apex avevo ottanta giorni di vuoto nel portafoglio. Ottanta. Tu sei pagato per far girare le macchine, non per fare il filosofo. E se sei troppo stanco per gestire i picchi, dillo alla proprietà, che troviamo un capofficina capace di fare i turni senza piangere a ogni ordine.»
+«Io porto il lavoro che paga gli stipendi, anche il tuo.» Il viso di Fabio si arrossò sul collo. «Dopo la perdita del cliente grande avevo ottanta giorni di vuoto nel portafoglio. Ottanta. Tu sei pagato per far girare le macchine, non per fare il filosofo. E se sei troppo stanco per gestire i picchi, dillo alla proprietà, che troviamo un capofficina capace di fare i turni senza piangere a ogni ordine.»
 
 A quella parola gli salì una vampa dietro la nuca. Quarantatré anni, le domeniche passate a rifare le guide lineari per non fermare il lunedì, i polmoni pieni di nebbia oleosa, e la lettera del patronato piegata in tasca. Liquidato come la pigrizia di un vecchio da rottamare, da uno arrivato l'altro ieri.
 
@@ -210,7 +210,7 @@ La rabbia, usata bene, ti serve esattamente a questo: ti segnala che sul tavolo 
 
 **Fatto → significato attribuito → emozione → impulso → comportamento → conseguenza**
 
-**Fatto:** lunedì 1° dicembre, ore 07:22. Fabio posa sul banco un ordine Halden da 300 distributori in titanio grado 5, valore 140.000 euro, consegna tassativa venerdì 19 dicembre a Stoccarda, penale 3.000 euro per giorno solare di ritardo. Chiede di accelerare le lavorazioni e di mettere quattro ore di straordinario la domenica. Le isole 3 e 4 hanno 34 ore di riserva guasti su 690 nette disponibili; i 300 pezzi ne chiedono 250.
+**Fatto:** lunedì 1° dicembre, ore 07:22. Fabio posa sul banco un ordine da 300 distributori in titanio grado 5, valore 140.000 euro, consegna tassativa venerdì 19 dicembre a Stoccarda, penale 3.000 euro per giorno solare di ritardo. Chiede di accelerare le lavorazioni e di mettere quattro ore di straordinario la domenica. Le isole 3 e 4 hanno 34 ore di riserva guasti su 690 nette disponibili; i 300 pezzi ne chiedono 250.
 
 **Significato attribuito:** ha venduto la pelle dei miei operai per il premio di dicembre; vuole umiliarmi e dimostrare che sono vecchio da rottamare.
 
@@ -266,7 +266,7 @@ Silvano spinse una copia della scheda verso il centro e guardò Fabio in faccia.
 
 Fabio non toccò il foglio. «In che senso sui lotti parziali.»
 
-«Nel senso che il grado 5 si lavora a quaranta metri al minuto e chiede cinquanta minuti a pezzo. Trecento pezzi, duecentocinquanta ore. Su due macchine fanno centoventicinque ore a testa: più di cinque giorni pieni a ventiquattr'ore, piazzamenti esclusi. Giorni che non ho, perché quelle due sono piene fino al 22. Per farci stare l'ordine intero dovrei fermare il medicale per nove giorni. A meno che a Halden non servissero davvero tutti i trecento il 19. Gli servivano tutti, o gli serviva una pre-serie per le prove?»
+«Nel senso che il grado 5 si lavora a quaranta metri al minuto e chiede cinquanta minuti a pezzo. Trecento pezzi, duecentocinquanta ore. Su due macchine fanno centoventicinque ore a testa: più di cinque giorni pieni a ventiquattr'ore, piazzamenti esclusi. Giorni che non ho, perché quelle due sono piene fino al 22. Per farci stare l'ordine intero dovrei fermare il medicale per nove giorni. A meno che al cliente non servissero davvero tutti i trecento il 19. Gli servivano tutti, o gli serviva una pre-serie per le prove?»
 
 Fabio guardò la scheda, poi raddrizzò la schiena e batté l'indice sul tavolo.
 
@@ -332,7 +332,7 @@ Sara scrisse. Chi, cosa, entro quando, chi lo sa.
 
 Quando ebbero finito, sul foglio di carta da pacchi c'erano quattro righe e tre punti ancora scoperti.
 
-**Quello che si poteva decidere subito.** Fabio manda l'addendum a Halden entro mercoledì 3 per la firma di venerdì 5, con dentro la clausola che il rischio sulla prima tranche è dichiarato. Silvano mette in macchina quaranta pezzi sull'isola 3 e tiene la riserva guasti dell'isola 4 intatta, così un guasto non li azzera entrambe. Sara porta in approvazione la scheda di fattibilità firmata dal capofficina prima di qualsiasi offerta con penali, e la proposta di soglia al trentacinque per cento. Giovedì 4, alle sette, incontro con la RSU: presente Silvano, presente Fabio.
+**Quello che si poteva decidere subito.** Fabio manda l'addendum al cliente entro mercoledì 3 per la firma di venerdì 5, con dentro la clausola che il rischio sulla prima tranche è dichiarato. Silvano mette in macchina quaranta pezzi sull'isola 3 e tiene la riserva guasti dell'isola 4 intatta, così un guasto non li azzera entrambe. Sara porta in approvazione la scheda di fattibilità firmata dal capofficina prima di qualsiasi offerta con penali, e la proposta di soglia al trentacinque per cento. Giovedì 4, alle sette, incontro con la RSU: presente Silvano, presente Fabio.
 
 **Quello che restava scoperto.** L'amministratore non aveva ancora visto né la soglia né la regola. Il buyer poteva rifiutare l'addendum e riprendersi il 19 dicembre. Il margine al trentaquattro per cento restava sotto la soglia che loro stessi avevano proposto, e nessuno in quella stanza sapeva se la commessa si sarebbe firmata davvero. E la frase sui turni e sul capofficina troppo stanco, quella Fabio non l'aveva ritirata: aveva detto che l'aveva detta perché Silvano gli aveva dato del criminale davanti a venti persone, che è una spiegazione e non è una scusa.
 
@@ -342,7 +342,7 @@ Sul ballatoio Fabio lo raggiunse e gli allungò la mano. «Grazie dei tempi cicl
 
 Silvano guardò quella mano, esitò, poi la strinse con la presa ruvida dell'officina. Non disse niente sui miracoli e non disse niente su Stoccarda.
 
-Rientrò nel rumore del reparto. Sull'isola 4 Marta stava mostrando a Davide come si appoggia l'alesametro senza scaldarlo con la mano, e non alzò la testa. Silvano appoggiò le stampe accanto alla tastiera e aprì l'APS per spostare trentatré ore e venti dalla riserva guasti alla prima tranche Halden.
+Rientrò nel rumore del reparto. Sull'isola 4 Marta stava mostrando a Davide come si appoggia l'alesametro senza scaldarlo con la mano, e non alzò la testa. Silvano appoggiò le stampe accanto alla tastiera e aprì l'APS per spostare trentatré ore e venti dalla riserva guasti alla prima tranche del cliente.
 
 La colonna della capacità residua passò da trentaquattro a zero virgola sette.
 

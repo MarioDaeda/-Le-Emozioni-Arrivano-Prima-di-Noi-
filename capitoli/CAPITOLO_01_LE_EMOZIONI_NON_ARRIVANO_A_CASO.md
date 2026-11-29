@@ -14,7 +14,7 @@ Quei numeri Andrea li aveva. Controllati la sera dopo cena, con il portatile acc
 
 Ed era stanco. Una settimana a rispondere a banche, consulenti e responsabili d'area. Ogni verifica richiesta era un giorno in più, e ogni giorno in più allontanava la decisione e spingeva il cliente verso la porta di qualcun altro. Dormiva cinque ore da due settimane. La gastrite gli stava sotto lo sterno come un sassolino caldo, e venerdì aveva la firma in banca.
 
-Alle 10:17 Luca Marangon si sporse appena verso il tavolo. Quarantatré anni, socio paritetico al cinquanta per cento e responsabile operativo di Omnia: la precisione che in chiunque altro sarebbe stata una virtù, e in lui era anche qualcos'altro — la mano ferma sul grilletto. Guardò il prospetto e disse:
+Alle 10:17 Luca Marangon si sporse appena verso il tavolo. Quarantatré anni, socio paritetico al cinquanta per cento e responsabile operativo: la precisione che in chiunque altro sarebbe stata una virtù, e in lui era anche qualcos'altro — la mano ferma sul grilletto. Guardò il prospetto e disse:
 
 «Prima di procedere, forse dovremmo far controllare i numeri anche a qualcun altro.»
 
@@ -346,13 +346,13 @@ La replica c'era già in bocca: nessuno conosce il progetto quanto lui, nessuno 
 
 «Quale ipotesi ti preoccupa di più?»
 
-«I costi di avviamento. E il ritardo con cui Fasoli comincia a generare ricavi. Se quei due scivolano di un trimestre, la cassa copre sei mesi, non dodici.»
+«I costi di avviamento. E il ritardo con cui il cliente comincia a generare ricavi. Se quei due scivolano di un trimestre, la cassa copre sei mesi, non dodici.»
 
 Ne parlarono venti minuti, in piedi davanti alla parete di vetro, col marker. Dal piano emersero due voci da controllare. Non errori certi: due voci.
 
 Luca le cerchiò in rosso e restò con il pennarello sospeso a mezz'aria.
 
-«Fasoli non aspetta il nostro comizio. L'ordine che ci ha mandato vale fino al quindici, e l'allegato tecnico che i tuoi commerciali hanno firmato prevede penali di ritardo. Quindi niente audit lungo. Facciamo revisionare le due voci, solo quelle, e consegniamo lunedì.»
+«Il cliente non aspetta il nostro comizio. L'ordine che ci ha mandato vale fino al quindici, e l'allegato tecnico che i tuoi commerciali hanno firmato prevede penali di ritardo. Quindi niente audit lungo. Facciamo revisionare le due voci, solo quelle, e consegniamo lunedì.»
 
 «Non è il nostro commercialista.»
 

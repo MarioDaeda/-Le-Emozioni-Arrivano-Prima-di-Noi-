@@ -21,7 +21,7 @@ Tutto il castello poggiava su una trave: un fido ponte da trecentomila euro, del
 Alle 18:47 il telefono vibrò contro il legno della scrivania.
 
 **Mittente:** Bignami Dott.ssa Claudia — Area Crediti Imprese, Direzione Territoriale
-**Oggetto:** Pratica affidamento R&D / Contratto Rete NexSys-OMP — Aggiornamento istruttoria
+**Oggetto:** Pratica affidamento R&D / Contratto di rete — Aggiornamento istruttoria
 
 > Gentile ingegner Vantini, con riferimento alla richiesta di finanziamento ponte di cui all'oggetto, si comunica che il Comitato Rischi di Direzione ha richiesto un supplemento istruttorio sulla perizia asseverata del software proprietario. La pratica è stata aggiornata alla seduta collegiale di martedì pomeriggio. Cordiali saluti.
 
@@ -33,7 +33,7 @@ Marco mosse le labbra. Non uscì suono.
 
 Il cuore partì prima di tutto il resto, un colpo largo nelle tempie. Una vampata acida gli salì dalla bocca dello stomaco alla gola e gli lasciò la lingua amara. Sullo schermo restava una riga sola, e la lesse quattro volte senza che cambiasse: *supplemento istruttorio… martedì pomeriggio*.
 
-Non era un rinvio. Era la formula che si usa quando la pratica è già morta e nessuno vuole dirtelo al telefono il venerdì sera. Si erano accorti del blocco sulla linea di O.M.P. della settimana prima. Qualcuno aveva parlato. Andrea di Omnia aveva ritirato la lettera di patronage, e martedì non ci sarebbe stato nessun comitato: la banca avrebbe revocato gli affidamenti per giusta causa. Giovedì niente stipendi. La settimana dopo i fornitori del cloud avrebbero staccato le macchine virtuali, i clienti avrebbero sospeso i contratti, e a trent'anni, davanti a uno schermo azzurrognolo, sarebbe finita.
+Non era un rinvio. Era la formula che si usa quando la pratica è già morta e nessuno vuole dirtelo al telefono il venerdì sera. Si erano accorti del blocco sulla linea di O.M.P. della settimana prima. Qualcuno aveva parlato. Andrea aveva ritirato la lettera di patronage, e martedì non ci sarebbe stato nessun comitato: la banca avrebbe revocato gli affidamenti per giusta causa. Giovedì niente stipendi. La settimana dopo i fornitori del cloud avrebbero staccato le macchine virtuali, i clienti avrebbero sospeso i contratti, e a trent'anni, davanti a uno schermo azzurrognolo, sarebbe finita.
 
 Sette anni. Le notti sulla brandina accanto ai server quando erano in due in un garage. I diciotto assunti uno per uno, con la promessa che NexSys sarebbe rimasta un posto serio. La stima conquistata a fatica da uomini ruvidi come Andrea e Silvano, un contratto alla volta.
 
@@ -53,7 +53,7 @@ Non gli bastò.
 
 Aprì un foglio nuovo e lo salvò come PIANO_EMERGENZA_NOVEMBRE.xlsx. Mise in fila le diciotto persone in ordine decrescente di costo aziendale. Nella colonna accanto scrisse la causale che si era dato da solo: *riduzione debito TFR*. Cinque periti assunti negli ultimi sei mesi, fuori subito. Sospensione dei contratti di manutenzione. Rinvio di ogni investimento.
 
-Poi aprì la posta e compose una PEC ad Andrea di Omnia e a Sara di O.M.P. Oggetto: *sospensione cautelativa dei rilasci MES*. Motivazione: «comportamento scorretto degli istituti di credito del consorzio».
+Poi aprì la posta e compose una PEC ad Andrea e a Sara di O.M.P. Oggetto: *sospensione cautelativa dei rilasci MES*. Motivazione: «comportamento scorretto degli istituti di credito del consorzio».
 
 Alle otto di sabato aveva quattordici pagine, un foglio di calcolo e una PEC in bozza. Le mani gli tremavano sulla tastiera, ma per la prima volta da venerdì sera non stava fermo.
 
@@ -245,7 +245,7 @@ Marco sentì il sangue scendere dalla testa verso il petto. Non era un no. Non e
 
 «Il capofila è Omnia Servizi Direzionali, Andrea Vettori.»
 
-«Lo so.» Bignami annotò qualcosa. «Attenzione, ingegnere: non vogliamo che Omnia garantisca il vostro debito. Vogliamo che attesti l'integrazione tecnica. Sono due cose diverse e la differenza la scriviamo nel verbale.»
+«Lo so.» Bignami annotò qualcosa. «Attenzione, ingegnere: non vogliamo che il capofila garantisca il vostro debito. Vogliamo che attesti l'integrazione tecnica. Sono due cose diverse e la differenza la scriviamo nel verbale.»
 
 Marco tirò fuori la bozza dell'addendum all'accordo di rete e la appoggiò sul cristallo.
 
@@ -265,7 +265,7 @@ La telefonata con Andrea, mercoledì mattina alle otto e venti, durò sei minuti
 
 «È quello che ha chiesto la banca.»
 
-«Allora scrivilo così, e nel verbale ci va scritto che Omnia non garantisce un bel niente.» Dall'altra parte si sentì una sedia spostarsi. «Sopra i tremila qui servono due firme elettroniche. La mia e quella di Luca. Ti mando il tutto entro le nove e mezza.»
+«Allora scrivilo così, e nel verbale ci va scritto che il capofila non garantisce un bel niente.» Dall'altra parte si sentì una sedia spostarsi. «Sopra i tremila qui servono due firme elettroniche. La mia e quella di Luca. Ti mando il tutto entro le nove e mezza.»
 
 Alle 9:34 la controfirma arrivò. Nel verbale c'erano undici righe che delimitavano il perimetro dell'attestazione, e in fondo due tick verdi con data e ora.
 
@@ -318,7 +318,7 @@ Poi, prima di premere invio, la domanda cardine: **a che cosa sta reagendo il mi
 **A posteriori**
 
 6. **Comportamento.** Che cosa hai fatto davvero. *«Ho cancellato la diffida. Ho spento il computer. Sono uscito a camminare. Zero email fino a lunedì.»*
-7. **Conseguenze accertate, e valutazione separata dall'esito.** Che cosa è successo e che cosa dipendeva dalla tua scelta. Qui vale una regola che ti serve più delle altre: **una buona domanda non compra un sì garantito.** Valuta la decisione per ciò che ti ha permesso di sapere e di fare, non solo per com'è finita. *«Il Comitato chiedeva una seconda firma. Con l'attestazione di Omnia il fido è passato. Se avessero detto no, avrei saputo perché, senza aver rotto prima il rapporto con la banca.»*
+7. **Conseguenze accertate, e valutazione separata dall'esito.** Che cosa è successo e che cosa dipendeva dalla tua scelta. Qui vale una regola che ti serve più delle altre: **una buona domanda non compra un sì garantito.** Valuta la decisione per ciò che ti ha permesso di sapere e di fare, non solo per com'è finita. *«Il Comitato chiedeva una seconda firma. Con l'attestazione del capofila il fido è passato. Se avessero detto no, avrei saputo perché, senza aver rotto prima il rapporto con la banca.»*
 
 ---
 
