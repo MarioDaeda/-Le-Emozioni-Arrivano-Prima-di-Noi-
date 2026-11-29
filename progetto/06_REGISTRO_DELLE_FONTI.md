@@ -1393,6 +1393,48 @@ Fino alla consultazione delle opere pertinenti, questi riferimenti restano **pro
 
 ---
 
+# 23C. Fonti entrate con la riscrittura dei capitoli 1-4 (29 novembre 2026)
+
+## UNC-001 — de Berker e colleghi, incertezza e stress acuto
+
+**Codice fonte:** `UNC-001` (nuovo prefisso: incertezza)
+
+**Autore o autori:** Archy O. de Berker, Robb B. Rutledge, Christoph Mathys, Louise Marshall, Gemma F. Cross, Raymond J. Dolan, Sven Bestmann
+
+**Anno:** 2016
+
+**Titolo:** *Computations of uncertainty mediate acute stress responses in humans*
+
+**Tipo di fonte:** articolo scientifico sperimentale
+
+**Editore o rivista:** *Nature Communications*, 7, 10996 (29 marzo 2016), accesso aperto
+
+**DOI o identificativo:** 10.1038/ncomms10996 · PubMed 27020312 · PMC4820542
+
+**Lingua:** inglese
+
+**Stato della verifica:** dati bibliografici verificati (PubMed, 29 novembre 2026); da consultare integralmente.
+
+**Tema principale:** stress acuto e incertezza in un compito di apprendimento avversivo.
+
+**Concetti utili:** stress soggettivo, diametro pupillare e conduttanza cutanea seguono il livello di incertezza irriducibile sull'esito avversivo.
+
+**Capitoli previsti:** 3 («Il corpo non è un oracolo»).
+
+**Affermazioni che può sostenere:** in laboratorio, con stimoli elettrici spiacevoli, la risposta di stress è più alta quando l'esito è più incerto che quando è certo.
+
+**Affermazioni che non deve sostenere:** che gli imprenditori «scelgano» il pessimismo; che chiudere mentalmente sul finale peggiore riduca davvero lo stress fuori dal laboratorio; qualunque cifra non presente nell'articolo.
+
+**Limiti o controversie:** volontari sani, compito di laboratorio, campione ridotto. Il testo del cap. 3 lo dichiara («È un risultato di laboratorio, non una radiografia di un imprenditore davanti a una banca»).
+
+**Passaggi o pagine rilevanti:** da individuare nella lettura integrale (verificare che il picco sia intorno a una probabilità del 50%, come dice il capitolo).
+
+**Citazioni testuali autorizzate:** nessuna.
+
+**Note editoriali:** entrata nel testo con la riscrittura dell'autore; schedata il 29 novembre 2026. Con la stessa riscrittura il cap. 3 non cita più LeDoux (`LED`).
+
+---
+
 # 24. Stato del documento
 
 Versione: **struttura iniziale e registro provvisorio**

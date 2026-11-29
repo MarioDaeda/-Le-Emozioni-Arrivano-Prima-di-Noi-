@@ -1,5 +1,7 @@
 # Le Emozioni Arrivano Prima di Noi
 
+Titolo dal 29 novembre 2026: *Il tuo corpo ha ragione, tu no* (registro: `reports/struttura/CAP01-04_REGISTRO_MODIFICHE_RISCRITTURA.md`).
+
 Cartella di lavoro del libro. Questa pagina dice dove sta ogni cosa e quale versione è quella corrente.
 
 **Per riprendere la revisione, leggi prima [PASSAGGIO_DI_CONSEGNE.md](PASSAGGIO_DI_CONSEGNE.md).**

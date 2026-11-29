@@ -51,7 +51,7 @@
 
 ## Glossario confermato
 
-- G1 circuito difensivo di sopravvivenza (sostituiti "sistemi di difesa anticipatoria", "circuito di sopravvivenza difensiva", "circuito di sopravvivenza dell'organismo", "circuito difensivo" nelle massime)
+- G1 circuito difensivo di sopravvivenza — **superata il 29 novembre 2026**: la riscrittura del cap. 3 toglie LeDoux e il termine; nei capp. 5-9 resta da bonificare quando si rivedono (prima: sostituiti "sistemi di difesa anticipatoria", "circuito di sopravvivenza difensiva", "circuito di sopravvivenza dell'organismo", "circuito difensivo" nelle massime)
 - G2 cervello predittivo ("macchina predittiva" e "simulazione predittiva" sostituiti dove possibile). "Simulazione catastrofica" resta per lo scenario negativo; "simulazione predittiva" resta dentro la domanda cardine
 - G3 allostasi (spariti "budgeting corporeo", "bilancio corporeo", "body-budget debt"; usato "riserve del corpo")
 - G4 interocettivo, con spiegazione ("enterocettivo" eliminato)

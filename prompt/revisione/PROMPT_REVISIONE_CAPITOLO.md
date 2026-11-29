@@ -70,13 +70,13 @@ I capitoli 1, 2 e 3 sono già stati rivisti e sono il **modello di riferimento**
    - Niente ripetizioni (una distinzione si spiega una volta); le sezioni ridondanti si fondono.
    - Ingresso nella teoria esplicito, a partire dalla scena.
    - Esempi pochi e diversi.
-   - Apparati finali: «## Mettilo in pratica» (passi numerati, eventualmente con una domanda nel titolo), «## Da ricordare» (4-5 punti) e un raccordo al capitolo successivo, senza «Apparati operativi e continuità» né etichetta del ponte.
+   - Apparati finali: «## Mettilo in pratica» (passi numerati, eventualmente con una domanda nel titolo), «## Da ricordare» (3 punti) e un raccordo al capitolo successivo, senza «Apparati operativi e continuità» né etichetta del ponte.
    - Esercizio allineato ai gesti e alle parole della scena, con una domanda di verifica.
    - Formule LaTeX rese come riga in grassetto.
 8. **Coerenza.**
    - Giorni della settimana coerenti con il calendario; orari, turni, cronologie e oggetti in scena.
    - Una sola denominazione per la stessa cosa (banca, perizia, società).
-   - Glossario G1-G14.
+   - Glossario G1-G14 (G1 superata dal 29 novembre 2026).
    - Raccordi con i capitoli vicini.
 9. **Frase.** Spezza le frasi lunghe dove ostacolano la lettura. Dialoghi brevi, con gesti tra le battute. Una battuta-saggio va divisa. Le metriche sono un controllo, non un obiettivo: i capitoli 1-3 rivisti hanno Gulpease 58-64 e il 2-5% di frasi oltre 35 parole.
 10. **Tracciabilità.** Ogni elemento tolto è dichiarato.

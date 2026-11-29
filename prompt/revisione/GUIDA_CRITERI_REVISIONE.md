@@ -67,7 +67,7 @@ Gli esempi «prima → dopo» sono veri: si ritrovano con `git diff 9c724e6 -- c
 - Via marchi, specifiche, linguaggi di programmazione e arredi che non servono alla trama. Esempi:
   - cap. 2: Mori Seiki, ethernet, 7075-T6, «Ra 1.4 / Ra 0.8», che diventano «rugosità quasi doppia rispetto al limite prescritto»;
   - cap. 3: Rust, MacBook, Archimede.
-- Restano i dettagli che spiegano la trama. Esempio: la sonda non tarata del cap. 2, che prepara la diagnosi di Marta.
+- Restano i dettagli che spiegano la trama. Esempio: nel cap. 2 il capogiro di Davide davanti al tastatore e il foro fuori tolleranza legano la sua difficoltà personale al rischio operativo (la sonda non tarata è stata tolta nella riscrittura del 29 novembre 2026).
 - Via le iperboli somatiche: «detonazione nucleare», «voragine di disonore», denti che battono. Resta **un** segnale corporeo dominante, coerente con il registro della continuità (per Sara, lo stomaco).
 
 ### C5. Finali e accordi non consolatori
@@ -76,7 +76,7 @@ Gli esempi «prima → dopo» sono veri: si ritrovano con `git diff 9c724e6 -- c
   - dati, regole o perimetri operativi;
   - accordo raggiunto, firme apposte e adempimenti futuri distinti tra loro;
   - nessuna etichetta come «Contratto di Salvaguardia di Processo», tolta anche dalla prefazione.
-- Le soluzioni non producono cifre da giustificare. Esempio, cap. 3: gli stipendi «in due tempi», senza 50% e senza saldo rinviato.
+- Le soluzioni non producono cifre da giustificare. Esempio, cap. 3: gli stipendi escono interi grazie all'anticipo fatture, e il costo si vede (interessi, fornitori spostati, un blocco credito). Decisione del 29 novembre 2026, che sostituisce gli stipendi «in due tempi»; i dettagli bancari attendono la verifica di un professionista.
 
 ### C6. Rischio reale ed esito non accertato
 - Il capitolo deve reggere anche se l'esito fosse stato sfavorevole. Esempio, cap. 3: il rischio di liquidità è reale, il rifiuto e il fallimento non sono accertati.
@@ -90,7 +90,7 @@ Gli esempi «prima → dopo» sono veri: si ritrovano con `git diff 9c724e6 -- c
 - Esempi pochi e diversi: in cap. 1 restano la coppia e l'amico.
 - **Apparati finali uniformi:**
   - «## Mettilo in pratica» con passi numerati, eventualmente seguito da una domanda (cap. 2: «Mettilo in pratica: chi paga il sollievo?»);
-  - «## Da ricordare» con 4-5 punti;
+  - «## Da ricordare» con 3 punti, seguiti dal raccordo (decisione del 29 novembre 2026);
   - un raccordo al capitolo successivo, senza l'etichetta del ponte né il titolo «Apparati operativi e continuità».
 - **Esercizio** allineato ai gesti e alle parole della scena, con una domanda di verifica. Esempio, cap. 1: «Quale informazione potresti cercare per distinguere fra le due spiegazioni?».
 - **Mappa minima:** una riga in grassetto, non una formula LaTeX, che in impaginazione rischia di uscire come codice grezzo.
@@ -101,7 +101,7 @@ Gli esempi «prima → dopo» sono veri: si ritrovano con `git diff 9c724e6 -- c
   - cap. 1: il coltello, posato una sola volta;
   - cap. 2: il lotto «partito», non «pronto»; i turni di Davide; lo straordinario di Marta.
 - Un solo nome per la stessa cosa: un'unica perizia («del software») e un'unica banca nel capitolo.
-- Glossario: le scelte confermate (G1-G14) si applicano. Esempi: «circuito difensivo di sopravvivenza», «panico da anticipazione», «fatto osservabile», «fidi».
+- Glossario: le scelte confermate (G1-G14) si applicano. Esempi: «panico da anticipazione», «fatto osservabile», «fidi». G1 («circuito difensivo di sopravvivenza») è superata: dal 29 novembre 2026 il cap. 3 non cita più LeDoux.
 - Ogni cifra o nome tolto si giustifica nel registro.
 
 ### C9. Frase e leggibilità
@@ -140,7 +140,7 @@ Gli esempi «prima → dopo» sono veri: si ritrovano con `git diff 9c724e6 -- c
 - [ ] La scienza è presentata come modello; nessun numero o neurotrasmettitore di enfasi; autori citati presenti nelle fonti.
 - [ ] Nessun dettaglio normativo, giuridico o bancario non verificato.
 - [ ] Finale sobrio, accordo come proposta, rischio separato dall'esito.
-- [ ] Apparati: «Mettilo in pratica», «Da ricordare» (4-5 punti), raccordo senza etichetta.
+- [ ] Apparati: «Mettilo in pratica», «Da ricordare» (3 punti), raccordo senza etichetta.
 - [ ] Calendario, orari, turni, oggetti e glossario coerenti.
 - [ ] Metriche prima e dopo riportate.
 - [ ] La voce è quella del libro: letto ad alta voce, il capitolo regge.
@@ -152,6 +152,6 @@ Da sapere prima di rivedere i capitoli 4-9, la prefazione e l'epilogo:
   - Il cap. 1 cita «Mediocredito» (la firma di Andrea); il cap. 3 ha scelto «Banca Popolare del Distretto» per NexSys. Se sono due istituti diversi va bene, ma va confermato.
   - Il cap. 5 alterna Banca Popolare e Mediocredito e nomina il Fondo Centrale di Garanzia, che il cap. 3 non cita più.
 - **Glossario.** «La fucina dell'ansia predittiva», nell'ultima riga del cap. 2, non segue G7 («panico da anticipazione»). Il glossario G1-G14 va esteso e approvato sul libro intero; `reports/struttura/GLOSSARIO_PROPOSTO_CAP01-03.md` è solo una bozza.
-- **Fonti.** Watzlawick resta nel testo per decisione dell'autore, che lo scheda in `progetto/10_FONTI_CAPITOLO_1.md` § 8.4. Le formulazioni su LeDoux, Barrett e Damasio nel cap. 3 vanno verificate sulle fonti.
+- **Fonti.** Watzlawick resta nel testo per decisione dell'autore, che lo scheda in `progetto/10_FONTI_CAPITOLO_1.md` § 8.4. Le formulazioni su Barrett e Damasio nel cap. 3 vanno verificate sulle fonti. LeDoux non è più citato nel cap. 3 (riscrittura del 29 novembre 2026); de Berker (2016) è entrato nel cap. 3 ed è schedato in `progetto/06_REGISTRO_DELLE_FONTI.md` § 23C.
 - **Cap. 2.** Non è chiaro se il trasportatore di LogiDistretto delle 06:00 e il «corriere tedesco» delle 06:20 siano lo stesso. L'indennità di 350 euro e gli orari di Marta vanno confermati.
 - **Lavoro della bonifica di ottobre.** I rami `bonifica/*` contengono correzioni ai capitoli 4-9 e all'epilogo (anni dell'azione, tolleranze, parco macchine, Zantedeschi, Deep POV) su un'altra ambientazione. Si possono consultare come elenco di problemi già individuati, ma le soluzioni territoriali non si applicano.

@@ -1343,3 +1343,38 @@ Stato: **operativo e riallineato al Capitolo 1, versione 0.4.1 da approvare; da 
 ## Decisioni dell'autore durante la revisione (21 ottobre 2026)
 
 - Tolleranze dei pezzi in titanio: 2 micron (D1 del glossario).
+
+---
+
+## Decisioni dell'autore: riscrittura di prefazione e capitoli 1-4 (29 novembre 2026)
+
+Nuovo canone per i capitoli 1-4. I capitoli 5-9 e l'epilogo si allineano quando vengono rivisti.
+
+**Titolo del libro:** *Il tuo corpo ha ragione, tu no*, con sottotitolo *Perché in azienda reagiamo prima di pensare — e come fermarsi in tempo*.
+
+**Calendario dell'azione (2025):** mercoledì 5 e giovedì 6 novembre (cap. 1); venerdì 14 e sabato 15 novembre (cap. 2); da venerdì 21 a venerdì 28 novembre (cap. 3); da lunedì 1° a venerdì 5 dicembre (cap. 4).
+
+**Personaggi e dati:**
+- **Andrea Vettori:** 45 anni. Omnia è stata fondata in quattro nel 2010, poi sono rimasti in due; oggi ha 32 persone.
+- **Luca Marangon:** 43 anni, socio al 50%, responsabile operativo.
+- **Elena:** avvocata, titolare dello Studio Colombo, segue i contratti della rete. Nel cap. 4 del canone precedente era «consulente di governance di rete»: compatibile.
+- **Cinzia Ravelli:** nome nuovo, responsabile commerciale di Omnia (prima senza nome).
+- **Sara:** 39 anni, 15 di risorse umane, 3 in O.M.P. Il marito è **Roberto**, 44 anni, ingegnere strutturista; i figli sono **Matteo** (9 anni) e **Chiara** (6 anni).
+- **Davide:** 28 anni, collaudatore con contratto a tempo determinato.
+- **Marta Bellamoli:** 48 anni, 22 di officina, capotecnica; nel cap. 2 fa il turno 10:30-19:30. Dopo il cap. 2 non ha ritirato le dimissioni, ma non ne ha più parlato.
+- **Silvano Spinelli:** **61 anni, 43 di officina, pensione dal 1° aprile 2026**. Sostituisce 58/34. Il cap. 7 («quarant'anni di officina») va allineato.
+- **Luisa:** moglie di Silvano, 64 anni, ex caposala di terapia intensiva neurochirurgica, in pensione da 14 mesi.
+- **Fabio Bressan:** 42 anni, direttore commerciale di O.M.P. da 18 mesi.
+- **Dario:** nome nuovo, addetto alla rettifica di O.M.P.
+- **Marco Vantini:** 30 anni, amministratore unico, 72% di NexSys, 18 dipendenti. La compagna è **Giulia**, 31 anni, ricercatrice in biochimica.
+- **Claudia Bignami:** 42 anni, Area Crediti Imprese.
+- **Ferretti:** nome nuovo, analista capo del Comitato Rischi. Sostituisce «Marangoni», troppo vicino a Marangon.
+- **Ing. Sacchi:** nome nuovo, perito meccanico di fiducia del distretto.
+- **Halden Hydraulik:** cliente tedesco dell'oleodinamica (cap. 4). Sostituisce Hydac, che è un'azienda reale.
+- **Fasoli:** cliente della commessa Omnia da 400.000 euro (cap. 1).
+
+**Fatti cambiati rispetto al canone precedente:**
+- Cap. 1: tolti Zantedeschi e Mediocredito. Zantedeschi resta nei capp. 6 e 8.
+- Cap. 2: lo scarto nasce dal capogiro di Davide e da un foro fuori di tre centesimi; non c'è più la sonda non tarata, che non torna nei capp. 5-9. Tolta anche Kuka.
+- Cap. 3: gli stipendi escono interi giovedì 27 con l'anticipo fatture (68.000 euro al 5,85%, 327 euro di interessi); l'erogazione è venerdì 28 alle 11:20. Restano la garanzia consortile all'80%, senza nome di ente, e il tasso al 3% sulla sola quota di R&D. Non sono più nominati la Banca Popolare del Distretto e LeDoux.
+- Cap. 4: le isole 3 e 4 hanno 690 ore nette, 656 allocate e 34 di riserva guasti. La prima tranche è di 40 pezzi entro il 18 dicembre e la sostituzione del cuscinetto dell'isola 3 è nella fermata del 19 dicembre. Elena non partecipa alla riunione.
