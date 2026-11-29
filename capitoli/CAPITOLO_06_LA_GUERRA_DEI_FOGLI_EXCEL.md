@@ -1,350 +1,238 @@
 # Capitolo 6 — La guerra dei territori e i dati come armi
 
-## Il raggio laser sul totale
+*Due fogli veri, una perdita reale*
 
-Alle 14:26 di mercoledì 14 gennaio, la sala conferenze "Garda" al primo piano del polo logistico di LogiDistretto, a Sommacampagna, vibrava impercettibilmente a ogni passaggio degli autoarticolati a cinque assi da quarantaquattro tonnellate sulla bilancia a ponte esterna.
+## Il puntatore rosso sul totale
 
-Sotto il pavimento flottante, quarantaquattromila metri quadrati di campate in calcestruzzo precompresso accoglievano il flusso ininterrotto delle merci del distretto: scaffalature compattabili alte dodici metri, muletti trilaterali a guida laser con il lampeggiante arancione acceso, pallet di metalli nobili provenienti dalle officine di O.M.P. Precision e schede elettroniche di NexSys pronte per essere smistate sui convogli ferroviari verso il porto di Rotterdam e gli stabilimenti bavaresi. L'odore acre di pneumatici riscaldati, polvere di cartone ondulato e gasolio bruciato entrava a folate attraverso le bocchette di aerazione ogni volta che si apriva una baia di carico sul piazzale.
+Alle 14:26 di mercoledì 14 gennaio, la sala riunioni al primo piano del polo logistico di LogiDistretto vibrava appena a ogni passaggio dei bilici sulla bilancia a ponte esterna.
 
-Attorno al tavolo rettangolare in melaminico grigio sedevano sei persone. Al centro, Luca, direttore operativo di Omnia Servizi, con il tablet acceso sul piano di rete; alla sua destra Sara, responsabile delle risorse umane di O.M.P., e accanto a lei Enrico De Marchi, il giovane ingegnere gestionale incaricato di standardizzare i flussi di monitoraggio dopo il battesimo del fuoco sui flussi di cassa.
+Sotto il pavimento, le campate in calcestruzzo ospitavano scaffalature alte dodici metri, muletti trilaterali e bancali di metalli provenienti da O.M.P. Precision accanto ai lotti di sensoristica di NexSys in attesa di spedizione verso la Germania. Ogni volta che si apriva una baia sul piazzale, dalle bocchette entrava l'odore di gasolio e cartone umido.
 
-La tensione fisica della stanza era polarizzata sui due estremi del tavolo, a quattro metri di distanza l'uno dall'altro.
+Attorno al tavolo grigio sedevano sei persone. Al centro Luca Marangon, direttore operativo di Omnia Servizi, con il tablet aperto sul piano di rete; alla sua destra Sara, responsabile del personale di O.M.P., e accanto a lei Enrico De Marchi, l'analista di Omnia incaricato dopo dicembre di tenere allineati i flussi numerici della filiera.
 
-A capotavola sedeva Valerio Guidotti, quarantanove anni, Responsabile Ufficio Acquisti e Supply Chain di O.M.P. Precision da oltre un decennio. Valerio era un contabile meticoloso, spigoloso, calvo con radi capelli brizzolati tagliati cortissimi, occhiali da vista rettangolari con montatura a giorno e l'abitudine maniacale di allineare penna, taccuino e puntatore laser con una squadratura millimetrica rispetto al bordo del tavolo. Il suo contratto prevedeva un cospicuo premio di risultato annuale legato a un indicatore unico e inderogabile: la riduzione percentuale del costo unitario d'acquisto delle materie prime rispetto al listino medio della Camera di Commercio.
+La distanza vera nella stanza correva tra i due capi del tavolo.
 
-All'estremo opposto sedeva Claudio Marcolini, quarantasei anni, Direttore Operativo di LogiDistretto. Un metro e ottantacinque per novantacinque chili, ex ufficiale di coperta della marina mercantile con quindici anni di gestione banchine a Marghera e Genova, la barba ispida da marinaio e la felpa tecnica blu scuro con la zip aperta sul collo taurino. Il premio di Claudio, all'opposto, era ancorato alla rotazione rapida delle baie di carico, all'indice di saturazione volumetrica del magazzino e all'azzeramento delle soste passive degli autisti terzi.
+A sinistra sedeva Valerio Guidotti, quarantanove anni, responsabile dell'ufficio acquisti di O.M.P. da oltre dieci anni. Magro, capelli cortissimi, occhiali a giorno, aveva allineato penna, taccuino e puntatore laser paralleli al bordo del tavolo. Il suo premio di risultato annuale dipendeva da un solo indicatore: la riduzione percentuale del costo unitario delle materie prime rispetto al listino storico.
 
-All'ordine del giorno c'era la verifica delle forniture del quarto trimestre per la lega 42CrMo4 e le barre forate in titanio necessarie per alimentare i centri a cinque assi di Silvano sulle commesse Kuka e Hydac.
+All'estremo opposto sedeva Claudio Marcolini, quarantasei anni, direttore operativo di LogiDistretto. Spalle larghe, barba ispida, quindici anni di gestione banchine prima di arrivare al polo del distretto, felpa tecnica blu scuro con la zip mezza aperta. Il suo premio, all'opposto, era legato alla rotazione rapida delle baie, alla saturazione ordinata del magazzino e all'azzeramento delle soste passive degli autisti terzi.
 
-«Valerio, tocca a te,» disse Luca, consultando l'orologio. «Mostraci la consuntivazione degli acquisti di dicembre prima di passare ai carichi di gennaio.»
+All'ordine del giorno c'era il consuntivo del quarto trimestre per le forniture di acciaio legato 42CrMo4 e barre forate destinate ai centri a cinque assi di Silvano, per le commesse di Rheinau Automation e Halden Hydraulik.
 
-Valerio si schiarì la voce, premette il telecomando e avviò la proiezione.
+«Valerio, tocca a te,» disse Luca, guardando l'orologio. «Vediamo gli acquisti di dicembre prima di impostare i carichi di gennaio.»
 
-Sul telo a parete comparve un foglio di calcolo imponente, formattato con caratteri Arial a otto punti e celle colorate di verde smeraldo: `REPORT_ACQUISTI_SAVINGS_Q4_OFFICIAL.xlsx`.
+Valerio si schiarì la voce e avviò la proiezione. Sullo schermo comparve un foglio di calcolo fittissimo, con le righe di sintesi evidenziate in verde: `REPORT_ACQUISTI_Q4.xlsx`.
 
-«I numeri parlano con estrema chiarezza,» esordì Valerio, puntando il raggio laser rosso sulla riga del totale progressivo. «A seguito della perdita del contratto quadro Apex, ho avviato una rinegoziazione aggressiva delle forniture di barre trafilate in acciaio speciale e leghe nobili. Abbiamo chiuso un accordo trimestrale con un nuovo trafilatore bresciano, la Ferrometalli Sebina, bypassando i grossisti storici del distretto. I centoquarantadue colli consegnati nel lotto pilota del quarto trimestre certificano un **abbattimento del costo medio di fornitura dell'11,4%**, con un risparmio consuntivato che proietta su base annua un minor costo di cassa per O.M.P. pari a **settantottomilaquattrocento euro**. Il budget acquisti non solo è stato rispettato, ma chiude con un margine ampiamente superiore agli obiettivi fissati dalla direzione.»
+«I numeri sono chiari,» esordì Valerio, puntando il raggio rosso sul totale in fondo. «Dopo la perdita del contratto quadro Apex ho rinegoziato le forniture di barre trafilate. Abbiamo chiuso un accordo trimestrale con un nuovo fornitore fuori distretto, la Ferrometalli Sebina, tagliando i grossisti storici. I centoquarantadue bancali consegnati nel lotto pilota del quarto trimestre segnano un calo del costo medio dell'undici virgola quattro per cento. Proiettato sull'anno, significa settantottomilaquattrocento euro di minor costo d'acquisto per O.M.P. Il budget acquisti chiude sopra l'obiettivo fissato dalla direzione.»
 
-Valerio appoggiò il puntatore sul melaminico con un colpo secco, si aggiustò gli occhiali sul naso e guardò Luca con l'espressione di chi ha appena depositato un assegno circolare sul conto della società.
+Posò il puntatore sul tavolo, si sistemò gli occhiali e guardò Luca come chi ha appena messo in cassa un assegno circolare.
 
-Nella stanza cadde un istante di quiete. Sara annotò la cifra sul suo taccuino; Enrico aprì il portatile, le dita veloci sui tasti a richiamare le tabelle di tesoreria.
+Sara prese un appunto. Enrico aprì il portatile per confrontare la riga con il modello di rete.
 
 ## «Questo è il tuo risparmio»
 
-Dall'altro capo del tavolo, le rotelle della sedia di Marcolini scavarono il pavimento con uno stridio di gomma e metallo.
+All'altro capo del tavolo le rotelle della sedia di Claudio stridettero sul pavimento.
 
-Claudio si alzò di scatto, piantando entrambi i palmi chiusi a pugno sul piano in melaminico, il collo taurino percorso da vene gonfie e scure.
+Si alzò e appoggiò i pugni chiusi sul ripiano. «Settantottomila euro di risparmio?» La voce bassa riempì la stanza. «Adesso basta con questo teatrino. Vediamo i numeri che il nostro ufficio acquisti si dimentica di portare in riunione per incassare il premio di fine anno.»
 
-«Settantottomila euro di risparmio?» ringhiò Claudio. La voce era un rombo cavernoso che fece vibrare i bicchieri d'acqua sul vassoio. «Adesso basta con questo teatrino indecente. Adesso vi mostro io i veri numeri che questo ragioniere tiene nascosti alla direzione per farsi dare il bonus di fine anno!»
+Tirò fuori dalla tasca della felpa una chiavetta USB rossa e la fece scivolare fino al portatile di Luca. «Ingegnere, apra il file dei costi logistici sulla Sebina.»
 
-Dalla tasca della felpa estrasse una chiavetta USB con il guscio in gomma rossa, la scagliò sul tavolo facendola scivolare fino a fermarsi a mezzo centimetro dalla tastiera del portatile di Luca, e disse a Enrico: «Ingegnere, metta dentro quella chiavetta. Apra la cartella *Verità_Logistica* e proietti il file `COSTI_OCCULTI_FERROMETALLI.xlsx`!»
+Valerio si raddrizzò di scatto. Sentì le mani raffreddarsi di colpo. «Quella chiavetta non è un documento ufficiale. I dati degli acquisti escono dal gestionale certificato.»
 
-Valerio scattò sulla sedia; una vampata gelida gli svuotò le guance, lasciandogli la pelle del viso intorpidita e le labbra contratte.
+«Mettilo a schermo, Enrico,» disse Luca, senza alzare la voce.
 
-«Quella chiavetta non è autorizzata! Non è la procedura aziendale! I dati ufficiali dell'Ufficio Acquisti sono certificati dal sistema gestionale SAP!»
+Due secondi dopo il foglio verde sparì, sostituito da una tabella a righe rosse e gialle.
 
-«Metti a schermo quel file, Enrico!» ordinò Luca con voce dura, bloccando Valerio con un cenno della mano sinistra.
+> **CONSOLIDATO MAGAZZINO — FORNITURE FERROMETALLI SEBINA (Q4)**
+> Bancali consegnati nel trimestre: **142 colli**
+> Conformi al primo scarico: **58 colli (40,8%)**
+> In quarantena per difetti dimensionali e ovalizzazione: **84 colli (59,2%)**
+> Superficie bloccata nelle campate 4 e 5: **320 mq**
+> Soste passive autisti terzi in attesa di verifica (Q4): **114 h × 70 €/h = 7.980 €**
+> Proiezione annua costi vivi (soste, stoccaggio extra, smistamento, perizie): **92.650 €**
+> **SALDO NETTO ANNUO STIMATO (78.400 − 92.650): −14.250 €**
 
-Enrico inserì la memoria nel computer. Due secondi dopo, il foglio verde smeraldo di Valerio venne sostituito da un secondo foglio di calcolo, formattato con violente righe alternate di colore rosso fuoco e giallo allarme:
+Nella stanza calò il silenzio. Dal piazzale arrivò lo sfiato pneumatico di un bilico in manovra.
 
-```
-[TELEMETRIA DI MAGAZZINO LOGIDISTRETTO - FORNITURE FERROMETALLI SEBINA]
-• TOTALE BANCALI CONSEGNATI NEL Q4: 142 COLLI (BARRE TONDE E FORATE - LOTTO PILOTA)
-• BANCALI CONFORMI ALLA PRIMA SCARICA: 58 COLLI (40,8%)
-• BANCALI IN QUARANTENA PER DIFETTI DIMENSIONALI E OVALIZZAZIONE: 84 COLLI (59,2%)
-• SUPERFICIE DI MAGAZZINO BLOCCATA NELLE CORSIE CARRELLI: 320 MQ
-• ORE SOSTA PASSIVA AUTISTI TERZI IN ATTESA DI PERIZIA: 114 H (TARIFFA € 70/H = € 7.980)
-• COSTI VIVI DI STOCCAGGIO STRAORDINARIO, SMISTAMENTO E PERIZIE TERZE (PROIEZIONE ANNUALE): € 92.650
-• BILANCIO NETTO SISTEMICO REALE: - € 14.250 (PERDITA SECCA AZIENDALE)
-```
+Claudio puntò l'indice verso Valerio. «Questo è il tuo risparmio, Guidotti. Hai comprato trafilato di seconda scelta per far vedere all'amministratore che tagli i listini. Le barre arrivano ovalizzate di tre decimi: nelle pinze dei torni di Silvano non passano. Ho ottantaquattro bancali fermi nelle campate 4 e 5 che ostruiscono le corsie dei trilaterali. I camion dei clienti tedeschi aspettano ore sulla banchina e mi fatturano settanta euro l'ora di sosta passiva. Tu porti a casa il premio su settantottomila euro di sconto, e scarichi sul piazzale novantaduemila euro di costi vivi.»
 
-Un silenzio mortale calò nella sala conferenze. Dall'asfalto del piazzale salì solo lo sfiato roco dei freni pneumatici di un bilico in manovra.
+La gola di Valerio si chiuse di colpo. Il battito gli salì fino al colletto della camicia; sotto il bordo del tavolo le dita strinsero la stoffa dei pantaloni.
 
-Claudio allungò il braccio, puntando il dito indice contro la fronte di Valerio:
+Nella stanza non restava più una questione di barre. A fuoco c'era solo Claudio in piedi davanti a Luca e Sara: un collega che aveva preparato un'imboscata pubblica per smontargli dieci anni di credibilità e fargli saltare il premio.
 
-«Questo è il tuo risparmio di merda, Guidotti! Sei andato a comprare scarti di trafileria di terza scelta da un fornitore fallito per far vedere all'amministratore che sei bravo a tagliare i prezzi! Le barre che arrivano da Brescia sono ovalizzate di tre decimi: non passano dalle guide delle macchine di Silvano! Ho ottantaquattro bancali fermi nelle campate 4 e 5 che bloccano il passaggio dei carrelli trilaterali! I camionisti tedeschi arrivano a caricare i pezzi di Kuka, trovano le corsie ostruite, aspettano quattro ore sulla banchina e mi fatturano settanta euro all'ora di sosta passiva! Tu hai preso il bonus sul risparmio apparente di settantottomila euro, e hai scaricato su LogiDistretto novantaduemila euro di costi vivi e disservizi logistici! Sei un ipocrita sabotatore!»
+L'impulso partì prima di qualsiasi controllo: rispondere sullo stesso piano, aprire il proprio archivio riservato e rovesciare il torto dall'altra parte.
 
-Lo spasmo serrò la laringe di Valerio; l'aria rimase inchiodata nella trachea; la deglutizione andò a vuoto. Le carotidi cominciarono a martellare come bielle contro il colletto inamidato della camicia, una scarica calda e acida che gli bruciava la pelle sotto la montatura degli occhiali. Sotto il bordo del tavolo, le dita affondarono nelle cosce, le unghie conficcate nella tela pesante dei pantaloni per impedire alle nocche di tremare.
+Valerio si alzò, la voce salita di tono, e aprì sul portatile una cartella protetta: `DISSERVIZI_LOGISTICA_Q4.xlsx`.
 
-I bordi della sala annegarono nel buio; a fuoco rimasero solo il collo taurino di Marcolini e la vena scura che gli pulsava sotto la barba ruvida. Claudio non era un collega di filiera che sollevava un problema operativo: era un nemico intenzionato a cancellare il suo status professionale, la sua credibilità davanti a Luca e Sara e dieci anni di trincea contabile.
+«Parli di costi occulti proprio tu, Marcolini?» disse, girando lo schermo verso Luca. «Allora guardiamo le ore di ritardo di carico accumulate dai tuoi turni a novembre. Guardiamo le dodici bolle perse perché sul piazzale non usate i terminali di NexSys come si deve. Hai ottantaquattro bancali fermi perché non sai gestire le corsie, e adesso usi il fornitore per coprire il tuo disordine.»
 
-Un impulso cieco e motorio gli strappò i muscoli: distruggere quel ghigno, strappare dal computer i registri riservati e schiacciare l'avversario prima di sprofondare davanti al tavolo.
+«I miei ragazzi spostano fasci di barre con tre decimi di pancia che sbilanciano le forche!» ribatté Claudio, battendo il palmo sul tavolo. «Scendi tu sulle baie a scaricarli nelle corsie strette!»
 
-Valerio rovesciò la penna sul melaminico, balzò in piedi, la voce che saliva a una frequenza stridula e rotta mentre apriva la cartella dei file protetti: `DOSSIER_DISSERVIZI_LOGISTICA.xlsx`.
+«I certificati di collaudo della trafileria erano firmati all'origine!» rispose Valerio, battendo la mano sul fascicolo. «Se chi accetta il carico sulla rampa non controlla, non è un problema degli acquisti!»
 
-«Tu parli di sabotaggio a me, Marcolini?» gridò Valerio, proiettando il foglio clandestino sul monitor secondario. «Vogliamo guardare i tuoi numeri, allora? Vogliamo mostrare a Luca le quattrocento ore di ritardo di carico accumulate dai tuoi magazzinieri ubriachi nel mese di novembre? Vogliamo far vedere le dodici bolle di consegna smarrite perché i tuoi uomini non sanno usare i terminali a radiofrequenza di NexSys? Tu hai novantaquattro bancali fermi perché non sei capace di organizzare i turni di piazzale! Sei un rozzo scaricabarili che usa i difetti del fornitore per nascondere la propria disorganizzazione cronica!»
-
-«I miei magazzinieri si spaccano la schiena a spostare ferro sbilanciato!» urlò Claudio, battendo il pugno sul tavolo. «Prova tu a inforcare un fascio di barre con tre decimi di pancia senza rovesciare il castelletto nelle corsie strette!»
-
-«I certificati di collaudo della trafileria erano vidimati all'origine!» ribatté Valerio, sventolando il foglio stampato. «Se il tuo accettatore dorme sulla rampa non è un problema degli Acquisti!»
-
-Luca chiuse il monitor del portatile con uno schianto secco che rimbalzò contro le pareti insonorizzate come uno sparo.
+Luca chiuse lo schermo del portatile con un colpo secco.
 
 «Basta così. Riunione chiusa.»
 
-Luca si alzò, afferrò il tablet e uscì a passi lunghi verso il corridoio. Sara raccolse le cartelle e lo seguì senza guardare nessuno dei due.
+Si alzò, prese il tablet e uscì nel corridoio. Sara raccolse le carte e lo seguì senza guardare nessuno dei due.
 
-Le forniture di metallo per le commesse Kuka e Hydac rimasero congelate; i bancali continuarono a ostruire le campate 4 e 5; e tra l'Ufficio Acquisti di O.M.P. e la direzione di LogiDistretto scattò il coprifuoco: ordine tassativo ai quadri intermedi di non trasmettere una sola riga di dati all'altro reparto senza la previa firma del responsabile.
+Le forniture per le commesse tedesche restarono sospese, gli ottantaquattro bancali rimasero nelle campate 4 e 5, e prima delle cinque Valerio mandò una mail ai suoi due buyer: nessuna tabella esce dall'ufficio acquisti verso LogiDistretto senza la mia firma.
 
-## Una perizia nel piatto freddo
+## Il calibro sul tavolo freddo
 
 Mercoledì sera, ore 20:38.
 
-La trattoria "Da Gino", incastonata tra i capannoni industriali e la tangenziale di San Martino Buon Albergo, era satura del fumo di una stufa a pellet e dell'odore pesante di bollito misto con la *pearà* e vino rosso della Valpolicella.
+La trattoria era a tre chilometri dalla zona industriale: tovaglie di carta a quadri, odore di bollito e stufa accesa vicino alla porta. Valerio aveva chiamato Paolo Donati alle sette, appena uscito dal parcheggio, senza nemmeno sapere bene perché lo stesse facendo.
 
-Seduto a un tavolo d'angolo con la tovaglia di carta paglia a quadri rossi, Valerio teneva il gomito piantato sul legno e la fronte premuta contro il palmo. La giacca grigia pendeva dallo schienale; la stoffa del polsino destro era irrigidita dal caffè asciugato durante il parapiglia del pomeriggio. Davanti a lui, un piatto di mostarda vicentina e manzo bollito era rimasto intonso. Con la mano destra faceva ruotare il bicchiere di vino a scatti nervosi, lasciando che gocce purpuree traboccassero sulla carta.
+Paolo aveva sessantadue anni ed era stato per ventotto anni direttore amministrativo di O.M.P., prima di andare in pensione tre anni prima. Mangiava con calma una fetta di cotechino, mentre il piatto di Valerio si stava raffreddando.
 
-Dall'altra parte del tavolo sedeva Paolo Zantedeschi, sessantadue anni, per ventotto anni Direttore Amministrativo di O.M.P. Precision prima di andare in pensione tre anni prima. Paolo aveva le nocche spesse, deformate da quarant'anni di penna e calcolatrice, gli occhi piccoli e vigili da contabile di razza e quell'andatura misurata di chi ha governato tre crisi di distretto e decine di verifiche tributarie senza mai cedere alle mode passeggere della consulenza.
+«Lascia stare il vino, Valerio,» disse Paolo senza alzare gli occhi dal piatto. «A stomaco vuoto ti fa solo parlare più forte.»
 
-«Bevi un sorso d'acqua, Valerio,» disse Paolo, tagliando con calma una fetta di cotechino fumante. «Il vino a stomaco vuoto ti fa solo salire la bile.»
+«Mi ha teso una trappola davanti a Luca e a Sara, Paolo. Una chiavetta rossa tirata fuori all'improvviso per farmi passare da furbo che compra scarti pur di prendere il premio. I miei dati escono dal gestionale, riga per riga: settantottomilaquattrocento euro di risparmio sull'anno. I numeri non mentono.»
 
-«Non posso bere acqua, Paolo! Ho il veleno che mi esce dai pori della pelle!» sbottò Valerio, abbassando la voce verso la tovaglia per non farsi sentire dai camionisti seduti al bancone. «Quel cinghiale di Marcolini mi ha teso una trappola premeditata davanti alla direzione! Ha tirato fuori una chiavetta con un file taroccato per distruggermi. Ha fatto credere a Luca e a Sara che compri scarti per intascarmi il premio! Ma i miei dati sono inattaccabili, Paolo! Ho risparmiato settantottomila euro su base annua! Settantottomila euro veri, contati su ogni singola fattura fornitore! I numeri non mentono mai!»
+Paolo posò la forchetta, si pulì la bocca col tovagliolo di carta e guardò Valerio con l'aria leggermente seccata di chi è uscito di casa col freddo per sentire sempre la stessa storia.
 
-Paolo posò la forchetta e il coltello con movimenti millimetrici sul bordo del piatto. Si pulì la bocca con il tovagliolo di carta, poi incrociò le mani nodose sul tavolo e guardò Valerio con una fermezza priva di sconti.
-
-«Valerio,» disse Paolo, e la voce manteneva il tono piano dei vecchi mastri di bottega. «Ho fatto il ragioniere capo in fabbrica per quarant'anni. Ho visto passare cinque sistemi gestionali diversi, dai tabulati a strisce verdi dell'IBM fino a SAP. E sai cosa ho imparato dopo aver controllato duecentomila righe di bilancio?»
+«Io ho passato quarant'anni dentro la contabilità industriale. Sai cosa fanno i numeri quando li chiudi dentro un foglio tuo?»
 
 «Cosa?»
 
-«I numeri non mentono mai, ma le persone che li mettono dentro i fogli di calcolo mentono quasi sempre. Soprattutto quando sono convinte in perfetta buona fede di dire la verità.»
+«Dicono solo quello che ci hai messo dentro.» Paolo bevve un sorso d'acqua. «Lascia perdere Marcolini, che non so nemmeno che faccia abbia. Dimmi una cosa sola sulle barre della Sebina: prima di firmare il trimestrale, un fascio l'avete misurato col calibro in officina o ti sei fidato del certificato della trafileria?»
 
-La mandibola di Valerio si bloccò. Poggiò il bicchiere con un colpo secco che fece allargare una macchia scura sulla tovaglia. «Anche tu adesso gli dai ragione?»
+Valerio si irrigidì. «Il certificato era conforme. Le seconde trafile della Sebina hanno tolleranze un po' più larghe sul tondo grezzo, tre decimi su certe partite, ma Marcolini poteva spostarle nel piazzale coperto invece di piantarle in mezzo alle corsie per fare la scena davanti a Luca.»
 
-«Non so chi sia Marcolini e non mi interessa la sua simpatia,» rispose Paolo, versando due dita d'acqua nel bicchiere dell'amico. «Mi interessa la tua testa, perché stasera ragioni come un pugile intossicato dal suo stesso fegato. Svegliati, Valerio! Ho passato quarant'anni a controllare mastrini contabili, partitari e bolle doganali. Ho visto fallire trafilerie perché il titolare guardava il prezzo del rottame e faceva finta di non vedere le cricche interne nei tondelli. Se domani mattina il magistrato manda la Finanza a Sommacampagna e mette i sigilli alla sala riunioni, cosa trovano i finanzieri sul tavolo? Trovano la tua fattura con 78.400 euro di sconto rispetto al listino. Bene. Quello è un pezzo di carta timbrato. Poi scendono con il perito nelle campate 4 e 5: cosa trovano nel registro di scarico di Marcolini? Trovano ottantaquattro bancali con il cartellino rosso di quarantena. Dimmi la verità sul ferro di Brescia: le barre le hai misurate con il calibro? Erano ovalizzate di tre decimi o no?»
+«Tre decimi,» ripeté Paolo, asciutto. «Valerio, lavori in O.M.P. da dieci anni. Una barra con tre decimi di ovalizzazione nelle pinze dei torni di Silvano entra o non entra?»
 
-Valerio abbassò gli occhi, stringendo le dita attorno al bordo del tavolo. La voce gli uscì a fatica, carica dell'affanno di chi vede crollare la propria linea difensiva:
+Valerio tacque. Guardò il bordo del piatto, dove il grasso del bollito si era rappreso in una riga bianca.
 
-«Erano le matrici della trafileria... Le seconde trafile della Sebina hanno tolleranze più larghe. Tre decimi di pancia su alcune partite di tondo. Ma Marcolini poteva stoccarle nelle campate esterne invece di piantarle in mezzo alle corsie dei trilaterali per fare la sceneggiata davanti a Luca!»
+«Non entra senza riprenderla prima.»
 
-«Al perito non frega un accidente di come le stoccava Marcolini!» scandì Paolo, picchiando l'indice calloso sul piano. «Se la barra ha tre decimi di pancia, nelle pinze dei torni di Silvano non entra. E se spacca gli utensili, il tuo risparmio di Brescia è carta straccia che stai facendo pagare alla fabbrica.»
+«E allora a me della sceneggiata di Marcolini non interessa niente. Se il pezzo non entra in macchina e blocca il magazzino, il tuo sconto in fattura è mezzo conto. L'altra metà sta nel foglio che oggi non volevi guardare.»
 
-Valerio ammutolì. Lo sguardo scivolò sul piatto davanti a sé: il grasso del cotechino si stava rapprendendo lentamente in una corona biancastra sul bordo di porcellana fredda. Lo stomaco era un nodo compatto; la bile gli premeva sotto la lingua.
+Valerio abbassò lo sguardo sulla tovaglia di carta. Nella testa i due totali si misero finalmente sulla stessa riga, uno sotto l'altro: settantottomilaquattrocento euro di risparmio all'acquisto contro novantaduemilaseicentocinquanta euro di costi vivi proiettati sul magazzino.
 
-«Avete portato nella stessa stanza due fogli di calcolo formalmente inattaccabili e sostanzialmente ciechi,» riprese Paolo, abbassando il volume ma non la pressione delle parole. «Tu hai guardato solo il prezzo d'acquisto alla tonnellata, perché il tuo contratto di lavoro ti dà un premio se tagli quella specifica riga di costo; e hai chiuso gli occhi sul fatto che un metallo trafilato male spacca le frese di Silvano e inchioda i centri di lavoro. Marcolini ha guardato solo i metri quadri del magazzino e le ore degli autisti, perché il suo contratto lo premia se il piazzale è sgombro; e non gliene frega niente se O.M.P. deve stringere la cinghia dopo il buco lasciato da Apex. Entrambi avete usato Excel non per cercare la verità di fabbrica, ma come un'arma da trincea per difendere il vostro territorio e far fuori il collega.»
+«Quattordicimila e duecentocinquanta euro,» mormorò. «Ci rimettiamo quattordicimila euro l'anno.»
 
-La fiammata acida sulle guance collassò. Una morsa di gelo gli si strinse dietro la nuca, asciutta, spietata. I numeri si ricomponevano nella testa con la precisione di una sottrazione algebrica: settantottomilaquattrocento euro di sconto nominale contro novantaduemilaseicentocinquanta euro di costi logistici tra soste passive, perizie straordinarie e spazio occupato.
+«E non hai contato le frese scheggiate in officina,» disse Paolo, riprendendo la forchetta. «Il guaio è che ti pagano il premio sul prezzo alla tonnellata e a quell'altro lo pagano sulle baie libere. Finché vi tengono su due fogli separati, vi scannate per forza. Domani però scegli tu: o torni in sala a difendere le tue bolle contro i suoi magazzinieri, o chiedi a Luca di mettere tutti e due i costi sullo stesso foglio prima del prossimo ordine. Adesso mangia, che è freddo.»
 
-«Quattordicimila euro,» mormorò Valerio, fissando la macchia di vino sulla carta. «L'azienda ci rimette quattordicimila euro netti.»
+## Quello che vedi è tutto ciò che c'è
 
-«Quattordicimila e duecentocinquanta euro di perdita secca,» precisò Paolo, appoggiando la mano nodosa sull'avambraccio dell'allievo. «Senza contare le commesse tedesche di Kuka e Hydac che rischiano il fermo linea. La colpa non è tua e non è di Marcolini: la colpa è di un'organizzazione che vi ha dato due obiettivi che si prendono a cazzotti. Ma se domani mattina torni lì dentro a sventolare il tuo dossier contro i suoi magazzinieri, sarai tu a spaccare l'azienda. Domani vai da Luca e da Sara. Non per difendere il tuo foglio. Ci vai per buttare via entrambi i file e pretendere un metodo unico che metta insieme il costo del metallo e il costo del magazzino prima che compriamo anche un solo chilo di barre.»
+«I numeri non mentono mai» è uno degli alibi più comodi in azienda.
 
-## Il dato come trincea
+Un numero preso da solo, in effetti, non mente: una fattura riporta un importo reale, un registro di scarico conta bancali veri. Il problema nasce un istante prima, quando qualcuno decide quali colonne entrano nella tabella e quali restano fuori dallo schermo.
 
-«I numeri non mentono mai» è il più diffuso, rassicurante e pericoloso degli alibi aziendali.
+Nella sala di LogiDistretto non c'era una tabella vera contro una tabella falsa. C'erano due tabelle entrambe vere ed entrambe parziali:
 
-Un numero, considerato nel suo isolamento formale, non mente perché non possiede alcuna facoltà di intenzione. Una cella di calcolo registra una moltiplicazione; una fattura passiva certifica un importo monetario; un registro di carico annota il conteggio dei colli scaricati su una banchina. In questo senso elementare, i dati sono muti testimoni di frammenti di realtà materiale.
+1. la fornitura della Sebina costava davvero l'11,4% in meno, con una proiezione annua di 78.400 euro di minor spesa d'acquisto;
+2. l'ovalizzazione di tre decimi aveva davvero mandato in quarantena 84 bancali su 142, bloccando 320 metri quadri e generando 7.980 euro di soste autisti in un solo trimestre (92.650 euro proiettati sull'anno con stoccaggio e perizie).
 
-Ma i numeri non compaiono nei sistemi aziendali per partenogenesi. Vengono estratti, aggregati, perimetrati e formattati da persone in carne e ossa. E nel momento esatto in cui un operatore seleziona quali grandezze includere nella propria tabella e quali confinare fuori dal bordo visibile dello schermo, il dato cessa di essere una pura misura geometrica per trasformarsi in una dichiarazione di valore — e, troppo spesso, in un perimetro fortificato.
+Il meccanismo cognitivo che trasforma mezzo conto in una certezza assoluta è stato chiamato da Daniel Kahneman **WYSIATI** (*What You See Is All There Is* — quello che vedi è l'unica cosa che c'è). Il pensiero rapido lavora sui frammenti che ha davanti, li cuce nella storia più coerente possibile ed è quasi cieco rispetto a ciò che manca dal quadro. Non valuta la completezza delle informazioni assenti: valuta quanto suona solida la storia costruita con i dati presenti.
 
-Nelle organizzazioni industriali ad alta specializzazione, i fogli di calcolo diventano trincee territoriali con una rapidità disarmante. La cella colorata di verde smeraldo non descrive semplicemente un costo unitario decurtato: stabilisce un baluardo di competenza, certifica il rispetto di un budget e tutela il diritto a un incentivo economico. All'estremo opposto, la riga formattata in rosso fuoco non si limita a conteggiare le ore di fermo di un camion: delimita lo spazio vitale di un magazzino, protegge l'incolumità di una squadra operativa e respinge l'intrusione di un reparto contiguo.
+Per Valerio il gestionale acquisti conteneva il prezzo franco partenza: quella era l'azienda intera. Per Claudio il monitor di magazzino mostrava le corsie ostruite e gli autisti fermi: quella era l'azienda intera. E una volta costruita la propria lettura, entra in gioco il bias di conferma: ciascuno cerca negli archivi solo i numeri che rafforzano la propria tesi, scartando il resto come scusa dell'altro reparto.
 
-La radice del conflitto non risiede nella falsità delle matrici contabili. La tragedia scaturisce dal fatto che entrambi i fogli contengono dati inoppugnabilmente veri:
-1. È vero che la fornitura bresciana fattura l'11,4% in meno rispetto allo storico di distretto, generando un risparmio nominale annuo di € 78.400;
-2. È altrettanto vero che l'ovalizzazione delle barre genera scarti, occupa 320 metri quadri di campate e causa extra-costi di movimentazione per € 92.650.
+Su questo terreno pesa anche ciò che Paul Slovic ha descritto come **euristica dell'affetto**: quando valuti una scelta, la reazione emotiva che ti suscita orienta quanto pesi benefici e rischi. Se un'operazione ti fa sentire competente e tutela il tuo premio, tendi a vedere grandi benefici e rischi trascurabili; se una scelta altrui ti mette nei guai sul piazzale, vedi solo danni e nessun vincolo legittimo dietro.
 
-Finché ciascun attore tratta la propria porzione di verità come l'unica verità ammissibile, la discussione sul contenuto economico collassa. Il dato numerico smette di funzionare come una sonda di navigazione per orientare l'impresa e diventa una munizione balistica per distruggere l'avversario.
+Qui torna il principio che attraversa questi capitoli. Il corpo di Valerio aveva registrato un segnale reale: il suo lavoro e la sua credibilità erano appena stati attaccati in pubblico davanti alla direzione. L'errore è stato trasformare quell'allarme nella certezza che Claudio avesse fabbricato un dossier contro di lui — e rispondere con un contro-dossier clandestino.
 
-## La trappola del dato proprietario
+Ma fermarsi alla psicologia individuale sarebbe ingiusto verso entrambi. I fogli paralleli non nascono per cattiveria personale: nascono quasi sempre da **incentivi disallineati**. Se l'azienda premia gli acquisti solo sul taglio del prezzo unitario e premia la logistica solo sulle baie sgombre, l'organizzazione stessa sta pagando i due reparti per farsi la guerra. Chi coopera assorbendo un costo altrui perde il proprio obiettivo; chi ottimizza la propria colonna scaricando scarti a valle incassa il risultato.
 
-Nel volume *Thinking, Fast and Slow* (2011), Daniel Kahneman identifica un principio architetturale della cognizione: l'acronimo **WYSIATI (*What You See Is All There Is* — Quello che vedi è l'unica cosa che c'è)**.
+E quando i reparti non si fidano più del terreno comune, accade ciò che abbiamo già visto nel Capitolo 1 con Watzlawick: la discussione sul contenuto economico si blocca perché ogni cifra diventa una mossa di posizione. I numeri smettono di orientare l'impresa e diventano munizioni.
 
-Il funzionamento intuitivo e automatico della mente opera come un generatore instancabile di coerenza narrativa. Posto di fronte a una decisione, il pensiero rapido non esplora l'orizzonte alla ricerca di ciò che potrebbe mancare: lavora esclusivamente sui frammenti informativi immediatamente accessibili nel campo percettivo presente, assemblandoli nella storia più lineare, soddisfacente e solida possibile. Questo meccanismo presenta una caratteristica decisiva: è costituzionalmente **cieco sia alla qualità che alla completezza delle informazioni assenti**. Per la costruzione di un significato immediato, ciò che conta non è la totalità della realtà, ma la consistenza del frammento che si ha sotto gli occhi.
+## La mappa minima
 
-Per Valerio Guidotti, la schermata ufficiale di SAP conteneva il prezzo franco partenza: *quella era l'intera realtà aziendale*. Vedeva il risparmio di € 78.400 e ne traeva la conclusione ovvia di aver compiuto un atto di impeccabile efficienza economica. Per Claudio Marcolini, il monitor della logistica registrava le corsie ingombre e le soste degli autisti: *quella era l'intera realtà aziendale*. Vedeva i € 92.650 di disservizio materiale e ne ricavava la certezza speculare che l'Ufficio Acquisti stesse perpetrando un sabotaggio colposo.
+**Fatto → significato attribuito → emozione → impulso → comportamento → conseguenza**
 
-A questo dispositivo si salda la **strategia di test positivo (*positive test strategy*)** congiunta al **bias di conferma**: quando un professionista opera all'interno di una relazione segnata da diffidenza o rivalità territoriale, la sua attenzione non cerca dati in grado di falsificare la propria tesi; esplora l'archivio aziendale estraendo unicamente i numeri compatibili con l'ipotesi preconcetta (*«il fornitore bresciano è un'opportunità di margine»* per gli Acquisti; *«la direzione acquisti compra scarti per farsi bella»* per la Logistica). Qualunque elemento dissonante viene espulso dal campo attentivo come un'anomalia trascurabile o una scusa della controparte.
+**Fatto:** mercoledì 14 gennaio, ore 14:26. In riunione di rete Valerio presenta un risparmio proiettato di 78.400 euro l'anno sulla fornitura Ferrometalli Sebina; Claudio fa proiettare una tabella di magazzino che attesta 84 bancali su 142 in quarantena, 320 mq bloccati, 114 ore di soste autisti nel trimestre (7.980 euro) e costi logistici proiettati per 92.650 euro l'anno.
 
-Su questo terreno interviene l'**euristica dell'affetto (*affect heuristic*)**, teorizzata da Paul Slovic: la decodifica di un dato quantitativo non avviene mai in una camera asettica priva di carica emotiva. Il numero viene immediatamente investito dalla tonalità affettiva primaria associata al ruolo:
-- Il foglio di calcolo di Valerio non è un prospetto algebrico: è lo scudo identitario che protegge la sua reputazione di negoziatore rigoroso e la stabilità del proprio reddito;
-- Il foglio di calcolo di Claudio non è una tabella di movimentazione: è la clava con cui punire l'arroganza degli uffici centrali e difendere i carrellisti dalle accuse di lentezza.
+**Significato attribuito:** per Valerio, Claudio ha montato un'imboscata pubblica per screditarlo e fargli saltare il premio; per Claudio, Valerio compra materiale difettoso di proposito scaricando i costi sul piazzale.
 
-Quando una grandezza contabile assume questa valenza protettiva o punitiva, il dato proprietario diventa intoccabile. Mettere in discussione il numero significa minacciare l'integrità della persona che lo ha prodotto.
+**Emozione:** rabbia difensiva e allarme di ruolo.
 
-## Il cinismo come difesa omeostatica
+**Impulso:** colpire subito la credibilità dell'altro con un contro-dossier.
 
-Sarebbe un errore comodo e sbrigativo liquidare la guerra dei fogli Excel come una banale questione di immaturità caratteriale o di narcisismo manageriale. La causa prima affonda le radici nell'architettura dei sistemi di controllo.
+**Comportamento:** accuse reciproche, proiezione della cartella riservata sui disservizi di logistica, chiusura della riunione da parte di Luca, ordine ai buyer di non condividere più dati senza firma.
 
-Nello studio fondativo sul cinismo organizzativo, James W. Dean, Pamela Brandes e Ravi Dharwadkar (1998) analizzano la genesi della disillusione sistemica: il cinismo aziendale non nasce da un difetto morale innato dei lavoratori, ma come reazione diretta alla **rottura del contratto psicologico (*psychological contract breach*)**, formalizzata da Denise Rousseau (1995).
+**Conseguenza:** immediata, forniture sospese e 84 bancali ancora fermi nelle corsie; di sistema, la perdita stimata di 14.250 euro l'anno resta irrisolta e tra i due uffici scatta il blocco informativo.
 
-Il contratto psicologico è l'insieme di aspettative implicite di lealtà, reciprocità ed equità che legano il collaboratore all'organizzazione. Quando un'impresa struttura i propri sistemi di valutazione del personale su **obiettivi strutturalmente disallineati e confliggenti** — premiando l'Ufficio Acquisti unicamente sull'abbattimento del prezzo contrattuale a tonnellata e premiando la Logistica unicamente sull'indice di rotazione e sullo svuotamento delle baie — essa programma matematicamente la guerra civile interna.
+Lo snodo non è la falsità dei numeri: è la parzialità della cornice in cui ciascuno li legge, amplificata da due premi che tirano in direzioni opposte.
 
-I responsabili di reparto comprendono con rapidità la natura perversa delle regole del gioco:
-- Se cooperano con il reparto adiacente, facendosi carico delle complessità altrui e rinunciando all'ottimizzazione del proprio indice, vengono penalizzati economicamente e giudicati deboli dalla direzione;
-- Se massimizzano rigidamente il proprio parametro scaricando costi occulti, scarti e inefficienze sul processo a valle, incassano il plauso formale e il premio di risultato.
+## La domanda
 
-In questo contesto, il cinismo organizzativo subentra come una **difesa omeostatica**. Di fronte a un'organizzazione vissuta come priva di coerenza sistemica, i quadri smettono di credere nelle dichiarazioni di collaborazione aziendale; creano **archivi paralleli e fogli di calcolo clandestini** per proteggersi preventivamente dalle imboscate altrui. I dati vengono segregati non per malevolenza verso l'impresa, ma come dispositivi di sopravvivenza in un ecosistema che remunera il feudo e punisce l'integrazione sistemica.
+Prima di proiettare una tabella contro un collega, o di rispondere a un numero che ti mette all'angolo, la domanda da farti è questa:
 
-## Il segnale è reale, il foglio Excel è una scelta
+> **Sto usando questo dato per capire quanto costa davvero all'azienda, o per vincere una battaglia di reparto?**
 
-Durante lo scontro in sala Garda, il corpo di Valerio non ha eseguito un calcolo razionale. La laringe serrata, la scarica calda alle carotidi, il gelo improvviso alle guance e le unghie affondate nelle cosce sono stati una risposta immediata.
+E subito sotto la verifica pratica: **che cosa succede a valle della mia colonna?** Quale costo, scarto o ritardo sto lasciando fuori dallo schermo.
 
-Il contributo delle neuroscienze affettive e gli studi di Antonio Damasio sui **marcatori somatici** dimostrano che il corpo registra le variazioni dello stato relazionale prima che la corteccia deliberata abbia terminato di formulare un enunciato logico. L'organismo reagisce alla minaccia di declassamento sociale o di pubblica umiliazione mobilitando le stesse risorse fisiologiche necessarie a fronteggiare un'aggressione fisica: vasocostrizione periferica, accelerazione cardiaca, inibizione della motilità gastrica e focalizzazione attentiva selettiva sul bersaglio ostile.
+**D'istinto:** «I miei numeri escono dal gestionale e sono inattaccabili: il disordine sul piazzale è un problema tuo.»
 
-Il segnale corporeo è indiscutibilmente reale: dentro Valerio stava accadendo qualcosa di autentico e rilevante. La tensione muscolare e l'allarme viscerale segnalavano con precisione che il suo sistema nervoso aveva classificato l'intervento di Marcolini come un pericolo critico per la propria sopravvivenza professionale.
+**In processo:** «Il mio foglio dice −78.400 sul prezzo d'acquisto e il tuo dice +92.650 sul magazzino: mettiamo le due righe nello stesso conto e vediamo cosa ci manca ancora.»
 
-Tuttavia, il segnale corporeo **non contiene in sé la propria spiegazione causale**.
-
-La gola serrata certifica la presenza di un allarme; non dimostra che Claudio sia un sabotatore animato da odio personale. La vasocostrizione testimonia una mobilitazione biologica; non autorizza la conclusione giuridica che i dati della logistica siano un falso costruito ad arte. Soprattutto: la risposta somatica genera un impulso motorio verso l'attacco difensivo, ma **non impone la proiezione del file clandestino come unico comportamento possibile**.
-
-Tra la contrazione del massetere e l'estrazione del contro-dossier intercorre uno spazio: una frazione temporale in cui il segnale corporeo può essere riconosciuto come una spia sul cruscotto interiore, anziché venire convertito in una scarica di artiglieria contro il vicino di tavolo. Confondere il segnale viscerale con la certezza dell'intenzione altrui significa trasformare ogni allarme fisiologico in una condanna a morte della cooperazione.
-
-## La stessa cifra, trincee opposte
-
-Paul Watzlawick ha chiarito che ogni atto comunicativo trasporta due dimensioni inseparabili: un livello di **contenuto** (la grandezza oggettiva trasmessa) e un livello di **relazione** (il modo in cui i partecipanti definiscono il rispettivo potere, la fiducia reciproca e il confine dei rispettivi ruoli). Quando la dimensione relazionale è compromessa dalla diffidenza, il contenuto perde la propria neutralità algebrica e viene risucchiato nella contesa di status.
-
-George Lakoff, sul versante della linguistica cognitiva, ha evidenziato come la **cornice concettuale (*frame*)** determini interamente il senso che la mente attribuisce ai medesimi elementi informativi.
-
-Si consideri la grandezza centrale della controversia di Sommacampagna: **€ 78.400**.
-- Nella cornice degli Acquisti, € 78.400 è un *risparmio virtuoso*: rappresenta il valore della negoziazione dura, il recupero di marginalità dopo la ferita di Apex, la prova provata della fedeltà agli obiettivi societari;
-- Nella cornice della Logistica, € 78.400 è una *frode operativa*: rappresenta il costo differito dello scarto, l'alibi per comprare acciaio scadente, la violazione del rispetto per il lavoro delle banchine e l'ingolfamento delle campate.
-
-La cifra numerica è la medesima, al centesimo. Ciò che muta radicalmente è la cornice di riferimento in cui viene collocata. All'interno della trincea di reparto, ogni tentativo di discutere il numero viene vissuto come una provocazione: chi difende il dato crede di difendere la realtà; chi lo contesta crede di svelare un inganno.
-
-Finché l'azienda consente che i dati restino ancorati ai confini funzionali dei singoli reparti, ogni riunione di coordinamento riprodurrà la dinamica della sala Garda. Non si esce dalla guerra delle trincee moltiplicando le spiegazioni difensive, ma allargando la cornice fino a comprendere l'intero ciclo del valore.
-
-## Una mappa minima
-
-Per decodificare la sequenza che trasforma una metrica contabile in una frattura organizzativa, una mappa lineare in sei passaggi:
-
-$$\mathbf{Fatto} \longrightarrow \mathbf{Significato\ Attribuito} \longrightarrow \mathbf{Emozione} \longrightarrow \mathbf{Impulso} \longrightarrow \mathbf{Comportamento} \longrightarrow \mathbf{Conseguenza}$$
-
-Applicata alla dinamica tra Valerio e Claudio:
-
-* **Fatto (osservabile e verificabile):**  
-  Mercoledì 14 gennaio, ore 14:26: l'Ufficio Acquisti presenta a consuntivo un foglio di calcolo con un risparmio nominale di € 78.400 sul lotto pilota del Q4; la Direzione Logistica scaglia sul tavolo una memoria USB con una telemetria alternativa attestante 84 bancali in quarantena, 320 mq di corsie occupate e costi occulti quantificati in € 92.650.
-* **Significato Attribuito:**  
-  - *Per Valerio:* «Claudio ha preparato un'imboscata pubblica premeditata per screditarmi davanti a Luca e Sara, farmi perdere il bonus e mettere a rischio il mio posto».  
-  - *Per Claudio:* «Valerio è un cinico burocrate che compra materiale inservibile pur di intascare il premio annuale, scaricando i costi occulti sul piazzale».
-* **Emozione:**  
-  Rabbia territoriale intensa; allarme da minaccia di status e declassamento sociale; indignazione morale per la percepita slealtà del collega.
-* **Impulso Somatico:**  
-  Attacco simmetrico immediato; estrazione di dossier riservati di ritorsione; bisogno imperioso di distruggere la credibilità dell'interlocutore prima di soccombere.
-* **Comportamento Espresso:**  
-  Urla, accuse reciproche di incompetenza e falsificazione contabile, proiezione incrociata di fogli di calcolo clandestini, chiusura violenta dei computer e sospensione della seduta.
-* **Conseguenze Sistemiche:**  
-  1. *Immediate:* Blocco delle forniture per le commesse Kuka e Hydac; magazzino ingombro; rottura delle comunicazioni e segregazione informatica tra uffici.  
-  2. *Differite:* Perdita economica reale consolidata per O.M.P. pari a -€ 14.250 all'anno; diffusione del cinismo tra i collaboratori; paralisi della filiera di distretto.
-
-## La domanda di processo
-
-Di fronte a una controversia imperniata su dati contrapposti, la prima reazione consiste quasi sempre nel perfezionare la propria tabella, affinare le formule di ritorsione o cercare un'autorità gerarchica che imponga la propria versione dei fatti.
-
-La domanda trasformativa da porre a se stessi prima di proiettare una cifra o di replicare a una metrica accusatoria sposta l'attenzione dall'autodifesa al processo comune:
-
-> **«Questo dato numerico lo sto usando per illuminare una verità materiale comune o per vincere una battaglia territoriale contro un collega?»**
-
-Se l'analisi onesta della propria intenzione rivela che il numero viene impugnato per blindare il reparto, zittire una controparte o coprire un'inefficienza sistemica, il dato non sta producendo conoscenza: sta alimentando la trincea. Disarmare il dato significa toglierlo dalla disponibilità esclusiva del feudo per sottoporlo alla verifica congiunta dell'intera catena di trasformazione.
-
-## Tornare nella sala
+## Un foglio solo
 
 Giovedì 15 gennaio, ore 11:15.
 
-La sala riunioni della sede direzionale di Omnia Servizi era immersa in un silenzio teso, quasi chirurgico.
+Nella sala riunioni di Omnia non c'era nessuna chiavetta sul tavolo. Sullo schermo era aperto un solo modello, preparato la mattina presto da Enrico De Marchi con i vincoli incrociati di O.M.P. e LogiDistretto — il primo file di rete che presentava da solo dopo le regole concordate con Andrea a dicembre.
 
-Sul grande schermo interattivo da settantacinque pollici non c'era alcun foglio Excel aperto. C'era unicamente una schermata bianca con un diagramma di flusso tracciato da Enrico De Marchi, che sedeva a fianco di Luca con un taccuino e una calcolatrice finanziaria. Sara occupava la sedia accanto alla porta, le braccia appoggiate al tavolo e lo sguardo attento.
+Luca sedeva al centro, Sara vicino alla porta. Valerio aveva di nuovo penna e taccuino allineati sul bordo, la mascella tesa; Claudio teneva i gomiti sul tavolo nella stessa felpa blu del giorno prima.
 
-Valerio Guidotti sedeva sul lato destro con un completo blu pulito. Le mani erano intrecciate sopra il blocco appunti immacolato, la penna allineata a filo con il bordo di radica; ma i muscoli masseteri erano serrati e la sagoma massiccia di Claudio Marcolini a capotavola teneva i suoi trapezi tesi come tiranti d'acciaio. Claudio vestiva la solita felpa tecnica blu scuro, chiusa con la zip fin sotto il mento, i gomiti piantati sul piano e gli occhi fissi sul diagramma vuoto.
+«Ieri avete chiuso la sala con due cartelle private e ottantaquattro bancali fermi in corsia,» attaccò Luca, asciutto. «Oggi non si discute chi ha ragione. Si calcola quanto ci costa davvero una barra dal cancello di ingresso fino al camion per la Germania. Enrico, vai tu.»
 
-Nessuno dei due aveva portato con sé chiavette USB, né fogli clandestini.
+Enrico non fece premesse. Proiettò una sola riga in cima alla schermata:
 
-Luca prese la parola senza preamboli, la voce asciutta del responsabile che ha passato anni a gestire i tempi ciclo delle linee di montaggio:
+> **Costo reale materia prima = Prezzo d'acquisto + Costi di non conformità e perizie + Stoccaggio extra e soste autisti + Impatto su utensili e tempi ciclo**
 
-«Ieri avete dato spettacolo davanti a tutti. Adesso basta. C'è una sola cosa che mi dovete spiegare: chi di voi due ha calcolato quanto ci costa davvero quel metallo dal momento in cui entra dal cancello a quando il pezzo finito sale sul camion per la Germania?»
+«Abbiamo incrociato le fatture di O.M.P. con i registri di scarico di LogiDistretto e le note di Silvano,» disse Enrico. «Sulla Ferrometalli Sebina lo sconto del quarto trimestre proietta settantottomilaquattrocento euro l'anno. Nel solo ultimo trimestre però le soste passive degli autisti hanno fatto centoquattordici ore, cioè settemilanovecentottanta euro; aggiungendo lo spazio bloccato nelle campate, lo smistamento e le perizie, la proiezione annua di costo logistico arriva a novantaduemilaseicentocinquanta euro. Saldo netto: meno quattordicimiladuecentocinquanta euro l'anno, senza ancora contare gli inserti scheggiati sui torni.»
 
-Luca premette un tasto sul telecomando. Sullo schermo comparve un'unica equazione formattata a caratteri cubitali:
+Valerio guardò lo schermo senza interrompere. «Il contratto con la Sebina però è trimestrale. E io devo comunque recuperare margine dopo Apex: tornare ai vecchi grossisti ci rimette sul listino pieno.»
 
-$$\text{Costo Reale della Materia Prima} = \text{Prezzo d'Acquisto} + \text{Costo di Non Conformità} + \text{Costo di Stoccaggio Straordinario} + \text{Impatto sui Tempi Ciclo} + \text{Rischio Penali SLA Fermo Linea Cliente Finale (Kuka/Hydac)}$$
+«Infatti non torniamo ai vecchi grossisti,» intervenne Enrico, passando alla seconda tabella. «Abbiamo simulato l'offerta di un trafilatore certificato del distretto, le Trafilerie Venete. Costano il cinque per cento in più della Sebina: il risparmio lordo rispetto allo storico scende a quarantottomila euro l'anno. Però consegnano barre pelate in tolleranza h7, con conformità al novantanove virgola otto per cento. Togliendo circa millecinquecento euro l'anno tra sfrido fisiologico e controlli minimi, il beneficio netto stimato resta di quarantaseimilacinquecento euro l'anno. Zero corsie bloccate, tolleranze centesimali per i torni di Silvano.»
 
-Luca lasciò che la formula saturasse lo sguardo dei due manager, poi guardò Valerio e Claudio dritto negli occhi:
+Claudio fissò la riga della tolleranza h7 e si passò una mano sulla barba. «Le Trafilerie Venete le conosco. Se arrivano in h7, i miei scaricano in venti minuti e i fasci vanno dritti in officina senza quarantena. Ma prima dobbiamo sgomberare gli ottantaquattro bancali già in casa.»
 
-«Nessuno dei due,» continuò Luca, la voce ferma, senza alzare il tono. «Ognuno si è scavato la sua trincea, ha fatto i conti per conto proprio e ha aspettato che l'azienda pagasse il conto.»
+Valerio prese la penna e controllò i conti sul bordo del taccuino. «Quarantaseimilacinquecento netti reggono il budget acquisti, purché il prezzo sia confermato sul volume trimestrale. Sugli ottantaquattro bancali devo aprire subito la contestazione formale alla Sebina per le partite fuori tolleranza e chiedere il ritiro o la nota di credito.»
 
-Valerio si irrigidì sulla sedia; i muscoli del collo si tesero contro il colletto della camicia.
+«E c'è un'altra cosa che riguarda tutti e due,» aggiunse Sara. «Finché gli acquisti vengono premiati solo sul prezzo d'acquisto e il magazzino solo sulle baie libere, fra sei mesi siamo di nuovo in questa stanza con due file diversi. Io e Luca portiamo agli amministratori di O.M.P. e LogiDistretto la proposta di agganciare una quota dei premi a un solo margine di consegna effettivo, al netto di scarti e soste.»
 
-«Io devo rispondere della cassa, Luca!» sbottò Valerio, la voce tirata ma ferma. «Andrea mi ha chiesto di tagliare i costi vivi dopo il buco lasciato da Apex! Se non stringo sul prezzo franco partenza con i fornitori, chi glielo dice ai soci che il conto economico non chiude in pareggio? Il mio mandato era abbattere il listino, e l'ho abbattuto!»
+«Proposta, appunto,» precisò Luca. «I premi li decidono i consigli delle due aziende, non noi quattro oggi. Quello che invece parte stamattina è questo.»
 
-Claudio batté il palmo aperto sul tavolo, sporgendosi in avanti:
+Sul tavolo fissarono tre punti operativi e lasciarono chiari quelli ancora aperti.
 
-«E io rispondo dell'incolumità sulle baie! Non faccio rischiare la testa ai miei carrellisti con fasci di barre sbilanciate che scivolano dalle forche perché hanno tre decimi di pancia! E se la Kuka ci addebita le penali di fermo linea perché i pezzi restano bloccati a Sommacampagna, quelle penali non le paga LogiDistretto con i miei premi!»
+**Quello che partiva subito.** Stop agli ordini ulteriori alla Sebina; verifica congiunta entro venerdì pomeriggio — Valerio, Claudio e Silvano insieme nelle campate 4 e 5 — per separare i fasci recuperabili da quelli da contestare e restituire; richiesta di conferma scritta e lotto prova alle Trafilerie Venete; uso obbligatorio della scheda unica di costo sul gestionale di rete prima di chiudere qualsiasi nuovo fornitore, senza presentazioni separate in comitato.
 
-«Nessuno pagherà penali e nessuno lavorerà alla cieca,» intervenne Luca, alzando appena la mano per fermare l'onda d'urto. Fece un cenno deciso verso Enrico. «Mostra i numeri consolidati.»
+**Quello che restava scoperto.** La chiusura anticipata con la Sebina poteva aprire un contenzioso sulle forniture già in corso, e gli ottantaquattro bancali sarebbero rimasti in corsia finché il fornitore non avesse accettato il reso. Il prezzo delle Trafilerie Venete era ancora una simulazione da confermare in trattativa. E la revisione dei premi di risultato restava sulla scrivania degli amministratori, senza garanzia di approvazione prima della primavera.
 
-Enrico si alzò, collegò il portatile all'interfaccia centrale e richiamò l'architettura MES di NexSys. Sullo schermo si aprì una matrice integrata con dati provenienti in tempo reale dai database di O.M.P. e di LogiDistretto:
+Nell'atrio d'uscita Claudio si infilò le chiavi del piazzale in tasca e si fermò accanto a Valerio.
 
-«Abbiamo incrociato i mastrini di tesoreria con i registri di carico e le ore macchina dell'officina,» spiegò Enrico, indicando le colonne con il cursore. «I numeri dimostrano che la fornitura bresciana della Ferrometalli Sebina, a fronte di un risparmio nominale di € 78.400 su base annua, genera già solo sul magazzino novantaduemilaseicentocinquanta euro di costi vivi: centoquattordici ore di sosta passiva degli autisti terzi a settanta euro all'ora, pari a € 7.980; trecentoventi metri quadri di campate bloccate per sessanta giorni a tariffa maggiorata; perizie metallurgiche terze e movimentazioni straordinarie. Il solo disavanzo logistico produce una perdita secca consolidata di **€ 14.250 all'anno**. A questa perdita si aggiungono le frese in metallo duro scheggiate e i rallentamenti denunciati da Silvano sui centri Mori Seiki a causa delle barre ovalizzate di tre decimi, a cui si somma il rischio critico delle penali SLA per fermo linea con i committenti tedeschi.»
+«Guidotti, domani mattina alle sei e mezza passa sulle baie. Così vedi dal vivo cosa fa un fascio con tre decimi di pancia sulle forche di un trilaterale.»
 
-Nella stanza il silenzio divenne pesante. Valerio fissava la colonna dei costi logistici; la mandibola non si muoveva.
+Valerio chiuse la borsa. La tensione nelle spalle non era sparita, ma la voce uscì piana.
 
-Enrico passò alla seconda schermata del modello:
+«Alle sei e mezza ci sono. E poi sali dieci minuti in ufficio a vedere i listini delle materie prime dopo Apex, prima di darmi del furbo davanti alla direzione.»
 
-«Abbiamo fatto una simulazione alternativa inserendo un trafilatore industriale certificato di Vicenza, le Trafilerie Venete. Il suo prezzo d'acquisto è più alto del **5%** rispetto a Brescia, riducendo il risparmio teorico lordo a **€ 48.000**. Tuttavia, l'indice di conformità dimensionale è del 99,8% con barre pelate e forate in classe di tolleranza h7. Dedotto lo 0,2% di sfrido fisiologico e tolleranza dimensionale a nostro carico pari a **€ 1.500**, il beneficio netto consolidato reale per l'azienda è di **€ 46.500 all'anno**. Risultato materiale: zero bancali in quarantena, zero soste passive degli autisti, e tolleranze millimetriche garantite per i torni dell'officina.»
+Non ci furono pacche sulle spalle. Si strinsero la mano una volta sola e uscirono verso due parcheggi diversi. Le differenze tra i due uffici restavano intere, ma i numeri avevano smesso di viaggiare su due schermi separati.
 
-Claudio fissò le specifiche tecniche della schermata. Si passò la mano ruvida sulla barba ispida, poi guardò Valerio dall'altro lato del tavolo:
+## Mettilo in pratica: la scheda del costo completo
 
-«Le Trafilerie Venete le conosco. Lavorano con tolleranza h7 senza sgarrare. I miei mulettisti scaricano i fasci in venti minuti e vanno dritti a bordo macchina senza passare dal polmone di quarantena.»
+Prima di entrare in una riunione interreparto con una tabella che «dimostra che hai ragione», fermati cinque minuti e rispondi per iscritto a quattro righe. È lo strumento per disarmare i numeri prima che diventino una rissa.
 
-Valerio prese la penna, ricalcolò rapidamente il margine sull'angolo del taccuino, poi rialzò la testa:
+1. **Che cosa misura la mia tabella — e che cosa lascia fuori schermo.** Scrivi la metrica che stai portando (es. sconto in fattura, ore di consegna, costo orario) e subito accanto due costi o attriti che quel file **non** registra.
+2. **Chi paga gli effetti a valle.** Nome del reparto o della persona che riceve le conseguenze della tua scelta (magazzino, officina, assistenza clienti, amministrazione). Se non glielo hai chiesto, il tuo calcolo è incompleto.
+3. **Quale incentivo mi spinge a difendere questo numero.** Metti nero su bianco se questo dato protegge il tuo premio, il tuo budget o la tua immagine davanti alla direzione. Riconoscerlo non lo invalida: ti impedisce di spacciarlo per neutralità assoluta.
+4. **La domanda per unificare lo schermo.** Prepara una sola frase di apertura per fondere le due tabelle invece di contrapporle: *«Il mio file misura X e il tuo misura Y: quali righe dobbiamo mettere nello stesso conto per vedere il saldo reale per l'azienda?»*
 
-«Con quarantaseimila e cinquecento euro di risparmio netto certificato alla consegna, il budget acquisti copre il target concordato con Andrea e la fornitura Kuka è blindata.»
-
-L'accordo operativo richiese trentacinque minuti di lavoro tecnico, registrato direttamente a verbale su tre punti inderogabili:
-1. **Dismissione immediata dei fogli di calcolo proprietari:** divieto formale per qualunque ufficio di gestire cartelle o database paralleli non sincronizzati con la piattaforma centrale;
-2. **Istituzione della Scheda Unica di Fornitura su architettura MES NexSys:** ogni nuovo lotto di materia prima deve essere validato congiuntamente da Acquisti, Logistica e Capo Officina mediante l'algoritmo unificato di *Total Cost of Ownership*;
-3. **Accordo Quadro di Filiera Interaziendale sugli MBO:** deliberato dal Comitato di Rete sotto la regia di Omnia Servizi, con il coordinamento di Sara per gli aspetti organizzativi e di Luca per i flussi operativi, e sottoposto a formale ratifica dei rispettivi Consigli di Amministrazione di O.M.P. Precision e LogiDistretto. Gli incentivi individuali vengono svincolati dalle metriche isolate di reparto e ancorati a un KPI comune di filiera: il **Margine Operativo Netto di Consegna Effettiva** (prezzo pattuito al netto di scarti, soste logistiche, tempi di fermo macchina e penali di fornitura).
-
-Quando la riunione terminò, Claudio si fermò nell'atrio d'uscita, con la felpa aperta sul petto e le chiavi del piazzale strette nel pugno.
-
-Fissò Valerio mentre riponeva il taccuino nella borsa di cuoio:
-
-«Guidotti... vieni a farti un giro sulle baie domani mattina alle sei e mezza. Così vedi con i tuoi occhi cosa succede quando un bilico scarica barre con tre decimi di pancia e i carrelli trilaterali non riescono a inforcarle.»
-
-Valerio chiuse la cerniera della borsa. I muscoli masseteri conservavano una traccia di tensione, ma il gelo dello scontro si era sciolto in una sobria lucidità:
-
-«Ci sarò alle sei e mezza, Marcolini. E tu vieni a guardare i contratti di fornitura delle Trafilerie Venete prima di dare del truffatore a chi tratta sul centesimo di euro per difendere il margine dell'azienda.»
-
-Non nacque un'amicizia, non ci furono pacche sulle spalle né concessioni al sentimentalismo. Valerio rimase un contabile spigoloso e intransigente sui numeri; Claudio rimase un ruvido comandante di banchina.
-
-Ma quando si strinsero la mano nell'atrio ventoso, la presa fu solida, d'acciaio freddo. I fogli di calcolo avevano smesso di essere trincee territoriali ed erano tornati a funzionare per ciò che erano: strumenti di lavoro per navigare insieme nella complessità del distretto.
-
-## Mettilo in pratica
-
-Il protocollo del **Dato Disarmato** si applica nelle riunioni decisionali ogni volta che emergono metriche contrapposte tra reparti, quando un dato contabile viene impugnato per attaccare un'altra funzione aziendale, o prima di proiettare tabelle suscettibili di innescare una guerra di posizione.
-
-Compila sette passaggi operativi:
-
-1. **Fatto.**  
-   Registra esclusivamente ciò che una registrazione audio-visiva o un verbale asseverato certificherebbe: numeri precisi, date, ore, testi di bolle o contratti, comportamenti osservabili. Espungi categoricamente ogni inferenza di dolo, pigrizia o malafede altrui.
-2. **Elemento notato.**  
-   Identifica il singolo stimolo che ha catturato la tua attenzione e innescato l'allarme territoriale: una discrepanza di margine, un ritardo di scarico, una chiavetta USB estratta a sorpresa, una voce di costo imprevista.
-3. **Significato attribuito.**  
-   Trascrivi per esteso la narrazione automatica costruita dal tuo apparato cognitivo sotto l'effetto del principio WYSIATI: quale intenzione hai imputato al collega? In che modo la sua condotta è stata catalogata come incompetenza, sabotaggio o minaccia al tuo status professionale?
-4. **Emozione e impulso somatico.**  
-   Riconosci e annota i marcatori somatici dell'attivazione simpatica: contrazione alla gola, battito accelerato, calore al viso, rigidità alle spalle. Verso quale azione difensiva ti spinge l'allarme corporeo (es. aprire un contro-dossier, negare i dati, interrompere la comunicazione)?
-5. **Comportamento espresso o rettificato.**  
-   Descrivi l'azione effettivamente compiuta (es. replica aggressiva, sbandieramento di tabelle rivali) oppure l'azione correttiva scelta: sospendere la discussione, astenersi dal proiettare numeri non verificati, chiedere una pausa di ricognizione.
-6. **Conseguenze accertate.**  
-   Distingui gli effetti su due orizzonti temporali:  
-   - *Immediati:* clima della riunione, chiusura comunicativa, irrigidimento delle posizioni;  
-   - *Sistemici:* impatto economico reale sulla filiera, moltiplicazione di costi occulti, nascita di feudi informativi clandestini.
-7. **Spiegazione alternativa plausibile e metro comune.**  
-   Formula un'ipotesi tecnica neutrale compatibile con tutti i dati emersi: in che misura il disaccordo deriva da indicatori di prestazione (KPI/MBO) disallineati stabiliti dall'azienda? Quale metrica di *Total Cost of Ownership* o di processo integrato può unificare i due punti di vista, sostituendo la guerra dei feudi con un'ottimizzazione complessiva?
+Se i due reparti lavorano su obiettivi che si danneggiano a vicenda, portate il conflitto di incentivi in direzione insieme: nessun foglio di calcolo risolve da solo un sistema di premi sbagliato.
 
 ## Da ricordare
 
-- **I numeri non mentono mai, ma chi li seleziona omette quasi sempre ciò che non gli conviene (*WYSIATI*).** Il pensiero rapido costruisce certezze assolute basandosi solo sui dati presenti nel proprio campo visivo, restando totalmente cieco rispetto ai costi occulti scaricati sui reparti adiacenti.
-- **I fogli di calcolo clandestini sono il termometro del cinismo organizzativo.** Quando i responsabili creano archivi paralleli per proteggersi dalle imboscate dei colleghi, l'organizzazione ha violato il contratto psicologico e i manager usano i dati non per collaborare, ma per sopravvivere.
-- **Gli incentivi disallineati fabbricano la guerra civile interna.** Se un'impresa premia un dirigente sul risparmio d'acquisto unitario e l'altro sui tempi di rotazione del magazzino, sta remunerando la distruzione del valore comune a favore del feudo locale.
-- **L'euristica dell'affetto colonizza l'oggettività del dato (*Slovic*).** Il cervello umano non legge i numeri con freddezza notarile: investe le proprie matrici di valore positivo («competenza, salvezza») e percepisce le metriche altrui come armi ostili da neutralizzare.
-- **Il costo reale di una risorsa non coincide con il prezzo d'acquisto in fattura.** L'efficienza economica reale si misura unicamente sul *Total Cost of Ownership*, che integra acquisto, conformità materiale, stoccaggio logistico, tempi ciclo di trasformazione e rispetto dei vincoli contrattuali verso il cliente finale.
-- **Il dato disarmato non è un compromesso diplomatico, ma una convergenza di processo.** La cooperazione industriale non richiede amicizia personale né conformismo relazionale: esige la condivisione trasparente di una telemetria comune e l'eliminazione delle asimmetrie informative proprietarie.
+**I numeri sono veri anche quando sono parziali.** Il meccanismo WYSIATI ti fa trattare la schermata che hai davanti come l'intera azienda, rendendoti cieco ai costi che hai scaricato sul reparto accanto.
+
+**Non leggi mai una tabella a mente fredda.** Se un numero difende il tuo premio o il tuo ruolo, tendi a vederne solo i benefici e a minimizzare gli effetti a valle; davanti ai numeri di un altro reparto accade l'opposto.
+
+**I fogli clandestini sono un sintomo di incentivi sbagliati.** Prima di processare un collega per malafede, controlla se l'azienda vi sta pagando per ottimizzare due colonne che si distruggono a vicenda.
 
 ---
 
-Nel Capitolo 5 abbiamo superato la trappola dell'accentratore imparando a delegare con parametri espliciti; in questo Capitolo 6 abbiamo disarmato la guerra dei territori unificando la telemetria di filiera su metriche condivise.
+Qui Valerio e Claudio avevano due interessi opposti e due tabelle vere, e sono dovuti uscire dai propri schermi per vedere il saldo comune.
 
-Ma cosa accade quando la frattura aziendale non riguarda matrici contabili o bancali di metallo, ma investe la ferita più bruciante, silenziosa e devastante che un lavoratore storico possa subire all'interno di un'organizzazione?
+Nel prossimo capitolo la frattura non corre più tra due uffici alla pari, ma dentro il patto silenzioso tra un'azienda e chi l'ha tenuta in piedi per ventidue anni. Che cosa succede quando la riconoscenza che aspettavi non arriva, e la delusione rischia di trasformare il tuo mestiere in resa silenziosa?
 
-Cosa succede quando una figura cardine dell'officina come Marta Bellamoli, con ventidue anni di fedeltà assoluta alla fabbrica, che ha dato l'anima per l'azienda sacrificando sabati, notti e famiglia, si vede scavalcata nella promozione da un ingegnere assunto dall'esterno, ricevendo soltanto una pacca sulla spalla e una targa di ringraziamento?
-
-Quale veleno si deposita nei muscoli quando la riconoscenza attesa viene negata e l'ingiustizia percepita attiva gli stessi circuiti neurali del dolore fisico?
-
-Il Capitolo 7 scende nella ferita del disincanto: **La ferita della riconoscenza negata**.
+Il Capitolo 7 entra in quel passaggio: **La ferita della riconoscenza negata.**
