@@ -16,3 +16,14 @@ Questa triade governa sia il **Protocollo Universale dei 180 Secondi**, sia le *
 
 ## Conseguenze
 Il Toolkit diventa un dispositivo integrato psicosomatico e industriale: impedisce la psicologizzazione astratta dei problemi tecnici e contemporaneamente impedisce la disumanizzazione burocratica dei conflitti relazionali.
+
+## Aggiornamento del 29 novembre 2026
+
+La decisione resta valida nella sostanza: il toolkit tiene insieme corpo, relazione e processo. Cambiano i nomi e alcuni contenuti, per allinearli alla riscrittura dell'epilogo e dei capitoli 1-9:
+
+- la triade si chiama **Io · L'altro · Il processo** (prima IO · ALTRI · ALTRO);
+- il «Protocollo Universale dei 180 Secondi» diventa **«La sequenza dei tre minuti»**, con tempi dichiarati come indicativi;
+- le «9 Schede Tascabili di Pronto Soccorso Relazionale» diventano **«Le nove schede tascabili»**;
+- sono tolti la «respirazione 4-7-8», lo «shutdown vagale» e i riferimenti alla teoria polivagale (Porges), che il libro non usa più. Per il corpo resta solo l'espirazione lenta, più lunga dell'inspirazione, come nella scena della Sala Verde del cap. 3.
+
+Il testo originale qui sopra resta come documento storico.
