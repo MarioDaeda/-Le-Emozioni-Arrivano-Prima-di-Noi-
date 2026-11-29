@@ -291,7 +291,7 @@ Un perita dall'ultima fila alzò la mano a metà. «Marco, ma noi dobbiamo preoc
 
 «Sì, un po'. Non per lo stipendio di oggi. Per il fatto che un'azienda con un buon utile non dovrebbe passare un giovedì con trecentoquaranta euro sul conto.» Prese fiato. «Da lunedì mettiamo la cassa settimanale a schermo di tutti, non solo mia. Se una cosa del genere vi arriva addosso di venerdì sera, voglio che la vediate arrivare prima.»
 
-Alle 17:40 il saldo era trecentoquaranta euro e dodici centesimi.
+Alle 17:40 il saldo era trecentoquaranta euro e ventidue centesimi.
 
 Venerdì 28 alle 11:20 la banca accreditò i trecentomila. Marco pagò i fornitori sospesi, rientrò dal blocco credito e chiuse il mese.
 
