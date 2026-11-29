@@ -1465,3 +1465,21 @@ Nuovo canone per i capitoli 1-4. I capitoli 5-9 e l'epilogo si allineano quando 
 - **Aspiratori delle rettifiche:** rotti da ottobre 2025.
 - **Incontro mensile:** il primo lunedì lavorativo del mese alle 7, davanti al terminale di reparto, con l'amministratore, Moretti, Marta e i delegati.
 - **Halden:** sui lotti di serie la penale resta di 3.000 euro al giorno. L'addendum del cap. 4 l'aveva sospesa solo sulla pre-serie di dicembre.
+
+---
+
+## Decisioni dell'autore: riscrittura del capitolo 5 (29 novembre 2026)
+
+**Calendario:** giovedì 11 dicembre 2025, ore 19:14-19:35 (cella F148); Andrea lavora fino alle 3:30 e rientra a casa alle 4:00; venerdì 12, poco prima delle 6:00 (cucina), ore 9:00 (Comitato di rete nella sala del consorzio logistico), ore 15:45 (Andrea ed Enrico); prima riunione delle nuove regole lunedì 15 alle 8:00; comitato di metà gennaio (cap. 6: 14-15 gennaio 2026).
+
+**Personaggi e dati:**
+- **Enrico De Marchi:** 27 anni, ingegneria gestionale, analista di Omnia assunto da tre mesi (settembre 2025). Venerdì 12 aveva preparato un file di passaggio di consegne; come andrà a finire resta aperto.
+- **Provvedimento:** è quello della banca sul fido ponte di fine novembre (cap. 3): 3% sulla sola quota di ricerca e sviluppo documentata, 5,85% sul resto delle fatture anticipate. Andrea l'aveva tenuto per sé e lo consegna a Enrico il 12 dicembre.
+- **Incassi dei clienti tedeschi:** 90 giorni da fattura, 120 se il collaudo slitta, media storica 115 giorni.
+- **Il modello di Enrico:** secondo trimestre a +410.500 euro, che diventano −88.200 una volta corretti i parametri (differenza 498.700).
+- **La banca non ha nome** (come nel cap. 3). Tolta «Banca Popolare del Distretto».
+
+**Fatti:**
+- Le tre regole di Andrea: vincoli per iscritto con la loro fonte; controllo a metà, con le correzioni fatte da Enrico; firma e presentazione di Enrico al comitato di metà gennaio.
+- La scheda dei vincoli ha cinque voci: risultato, vincoli e fonte, che cosa decide da solo, controllo a metà, due domande prima di riprenderti il lavoro.
+- L'asimmetria nel giudicare sé e gli altri si spiega qui; il cap. 8 la nomina e la richiama.

@@ -9,10 +9,10 @@
 
 | Punto | Stato | Nota |
 |---|---|---|
-| A1 Capitolo 5 | **in attesa** | La scheda 5 e la riga 5 della mappa sinottica restano come nella riscrittura dell'autore fino alla revisione di `CAPITOLO_05_RIVISTO.md`. Da controllare allora: domanda cardine testuale, concetti e autori, segnale nel corpo, nome dello strumento, **numero di voci della scheda dei vincoli** (l'epilogo ne indica quattro, la bozza del cap. 5 ne avrebbe cinque), riga 5 della tabella delle nove frasi. |
+| A1 Capitolo 5 | **chiuso** (commit `b851636`): scheda 5 con cinque voci e la domanda «Questo vincolo non te l'avevo messo per iscritto: eccolo. Lo correggi tu e mi dici che cosa ti serve per la prossima volta?»; riga 5 della mappa con la domanda cardine testuale; riga 5 della tabella con la battuta «In processo» testuale. Nota originale: | La scheda 5 e la riga 5 della mappa sinottica restano come nella riscrittura dell'autore fino alla revisione di `CAPITOLO_05_RIVISTO.md`. Da controllare allora: domanda cardine testuale, concetti e autori, segnale nel corpo, nome dello strumento, **numero di voci della scheda dei vincoli** (l'epilogo ne indica quattro, la bozza del cap. 5 ne avrebbe cinque), riga 5 della tabella delle nove frasi. |
 | B2 Domande cardine nella mappa | applicato | Prese testualmente dalla sezione «La domanda» (cap. 1: «La prima domanda») dei capitoli 1-4 e 6-9, secondo il criterio C6. |
 | B3 Domande delle schede | applicato | Tutte generalizzate, senza riferimenti a bilico, perizia, Comitato o macchine di O.M.P. La scheda 5 resta in attesa (A1). |
-| B4 Tabella delle frasi | applicato | Il titolo diventa «Le nove frasi che chiudono la stanza». Ogni riga ha la frase «D'istinto» e la battuta «In processo» testuali del capitolo; la colonna «Che cosa rompe» è nuova, ricavata dalle mappe minime. Sono tolte le frasi che non compaiono nel libro («Pensavo fosse ovvio», «Vieni con la soluzione…», «Non è niente di personale», «Se non ti sta bene…», «Ne parliamo lunedì»), più «Qui siamo una famiglia», «È una promozione morale» e «I numeri non mentono», che non sono le frasi «D'istinto» dei capitoli. **La riga 5 è provvisoria** («Faccio prima a farlo io»), in attesa del cap. 5. |
+| B4 Tabella delle frasi | applicato | Il titolo diventa «Le nove frasi che chiudono la stanza». Ogni riga ha la frase «D'istinto» e la battuta «In processo» testuali del capitolo; la colonna «Che cosa rompe» è nuova, ricavata dalle mappe minime. Sono tolte le frasi che non compaiono nel libro («Pensavo fosse ovvio», «Vieni con la soluzione…», «Non è niente di personale», «Se non ti sta bene…», «Ne parliamo lunedì»), più «Qui siamo una famiglia», «È una promozione morale» e «I numeri non mentono», che non sono le frasi «D'istinto» dei capitoli. La riga 5, prima provvisoria, è stata allineata al cap. 5 rivisto. |
 | B5 NexSys | applicato | Tolto «Solutions». |
 | C6 Formule assolute | applicato | «spesso non è ancora accertata»; «può aiutare a frenare»; «può reagire con un allarme simile» (scheda 3); «rischia di trasformare» (scheda 8). |
 | C7 Sequenza dei tre minuti | applicato | Aggiunto «circa» alle soglie e la riga «I tempi sono indicativi: contano l'ordine dei passi e la pausa, non il cronometro». La sequenza usa solo elementi già presenti nel libro: il respiro di Marco nella Sala Verde, la telecamera, «plausibile non significa ancora accertato», il punto cieco del cap. 8, gli incentivi del cap. 6. |
@@ -37,5 +37,5 @@ Le parole salgono perché la mappa e la tabella ora riportano domande e battute 
 
 ## Per l'autore
 
-1. **Capitolo 5.** Dopo la sua revisione vanno allineate la scheda 5, la riga 5 della mappa e la riga 5 della tabella delle frasi.
+1. **Capitolo 5.** Allineamento fatto (`b851636`).
 2. **Colonna «Che cosa rompe».** È l'unico testo nuovo della tabella. Va riletta per controllare che ogni riga corrisponda alla conseguenza della mappa minima del capitolo.
