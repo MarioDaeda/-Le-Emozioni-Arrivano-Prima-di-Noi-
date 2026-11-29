@@ -1,0 +1,54 @@
+# Lessico di pronuncia per l'audiolibro.
+# Una riga per voce: TESTO<TAB>COME VA LETTO. Le voci si applicano in ordine, prima delle regole automatiche.
+# Righe che iniziano con # sono commenti. Per una regola con espressione regolare, inizia il testo con re:
+[ERR#MES-4091]	Errore MES quattromilanovantuno.
+RHE-MED-04	erre acca e, med, zero quattro
+RHE-MED-03	erre acca e, med, zero tre
+VR-2026-8891-CONF	vu erre, duemilaventisei, ottantotto novantuno, conf
+VR-2026-8891	vu erre, duemilaventisei, ottantotto novantuno
+REPORT_ACQUISTI_Q4.xlsx	report acquisti, quarto trimestre
+DISSERVIZI_LOGISTICA_Q4.xlsx	disservizi logistica, quarto trimestre
+PIANO_EMERGENZA_NOVEMBRE.xlsx	piano emergenza novembre
+SATURAZIONE ISOLE 3–4 — 1 → 18 DICEMBRE	Saturazione delle isole tre e quattro, dall'uno al diciotto dicembre.
+(2 macchine × 24 h × 15)	(due macchine per ventiquattro ore per quindici giorni)
+(1 h/giorno/macchina)	(un'ora al giorno per macchina)
+114 h × 70 €/h = 7.980 €	centoquattordici ore per settanta euro l'ora, uguale settemilanovecentottanta euro
+(78.400 − 92.650): −14.250 €	(settantottomilaquattrocento meno novantaduemilaseicentocinquanta): meno quattordicimiladuecentocinquanta euro
+10:30–19:30	dalle dieci e trenta alle diciannove e trenta
+Capitoli 1-2	Capitoli uno e due
+2026–2029	duemilaventisei, duemilaventinove
+R&D	ricerca e sviluppo
+Ownership · Resilienza · Trasparenza · Crescita	Ownership, resilienza, trasparenza, crescita.
+Lazarus & Folkman	Lazarus e Folkman
+Camerer, Loewenstein & Weber	Camerer, Loewenstein e Weber
+Dean, Brandes & Dharwadkar	Dean, Brandes e Dharwadkar
+Eisenberger & Lieberman	Eisenberger e Lieberman
+OPERATIONS & PRODUZIONE	operations e produzione
+Turni & Manutenzione	turni e manutenzione
+Ing. Gianluca	ingegner Gianluca
+WYSIATI	uìsiati
+re:O\.M\.P\.(?=\s+[A-ZÀÈÉÌÒÙ«])(?!\s+Precision)	O emme pi.
+O.M.P.	O emme pi
+Ø130	diametro centotrenta
+F148	effe centoquarantotto
+T2	ti due
+Q4	quarto trimestre
+RSU	erre esse u
+APS	a pi esse
+PMI	pi emme i
+KPI	cappa pi i
+USB	u esse bi
+PEC	pec
+RIBA	riba
+MES	mes
+mq	metri quadri
+Atto II	Atto secondo
+Atto III	Atto terzo
+Atto IV	Atto quarto
+Atto I	Atto primo
+re:\b1°	primo
+re:(\d+) h\b	\1 ore
+re:€/h	euro l'ora
+re:(\d) ?€	\1 euro
+contenuto/relazione	contenuto e relazione
+re:ore/macchina	ore per macchina
