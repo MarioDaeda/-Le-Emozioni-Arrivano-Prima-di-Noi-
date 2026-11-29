@@ -6,13 +6,13 @@
 
 In queste pagine non abbiamo incontrato aziende da manuale né dirigenti infallibili. Abbiamo attraversato sale riunioni con tre celle gialle sul proiettore, capannoni freddi alle cinque del mattino, uffici deserti prima di una scadenza regionale, baie di carico bloccate e mense piene di silenzi.
 
-All'inizio avevamo messo a confronto due idee di impresa. Il **Modello A** tratta l'azienda come un ingranaggio puro e le emozioni come scorie da spegnere con la forza di volontà o da coprire con una borraccia aziendale. Il **Modello B**, quello seguito in questo libro, parte dal terreno reale: aziende attraversate da vincoli di cassa, incentivi che si scontrano, promesse non scritte e persone intere che arrivano al lavoro con il proprio corpo e la propria storia.
+All'inizio avevamo messo a confronto due idee di impresa. Il **Modello A** tratta l'azienda come un ingranaggio puro e le emozioni come scorie da spegnere con la forza di volontà o da coprire con una borraccia aziendale. Il **Modello B**, quello seguito in questo libro, parte dal terreno reale. Le aziende sono attraversate da vincoli di cassa, incentivi che si scontrano e promesse non scritte; le persone arrivano al lavoro intere, con il proprio corpo e la propria storia.
 
 Dopo nove capitoli, il filo che li tiene insieme sta in tre punti semplici.
 
 1. **Il tuo corpo ha ragione su come stai.** La mandibola serrata di Andrea, il nodo allo stomaco di Sara, la fitta acida di Marco, il calore dietro la nuca di Silvano, il peso freddo nello sterno di Marta: nessuno di questi segnali è inventato. Registrano un carico, un conflitto di valori, una scadenza o una frattura reale. Ignorarli non li fa sparire; li sposta sul turno dopo.
 
-2. **La storia che costruisci sopra quel segnale va verificata.** La tensione fisica ti avvisa che qualcosa conta, ma non dimostra che il tuo socio voglia screditarti, che la banca abbia già detto di no, che un collega ti stia sabotando o che la tua ansia sia un buon motivo per riprenderti tutto il lavoro. «Tu no» significa questo: il segnale è reale, la sentenza che ne ricavi a caldo quasi mai è già accertata.
+2. **La storia che costruisci sopra quel segnale va verificata.** La tensione fisica ti avvisa che qualcosa conta, ma non dimostra che il tuo socio voglia screditarti, che la banca abbia già detto di no, che un collega ti stia sabotando o che la tua ansia sia un buon motivo per riprenderti tutto il lavoro. «Tu no» significa questo: il segnale è reale, la sentenza che ne ricavi a caldo spesso non è ancora accertata.
 
 3. **Il margine sta nello spazio tra il segnale e la mossa.** Guidare un'impresa o un reparto non significa restare freddi davanti a una crisi. Significa fermarsi abbastanza a lungo da accendere la telecamera sui fatti, cercare che cosa manca dallo schermo e portare sul tavolo una domanda di processo al posto di una condanna.
 
@@ -22,21 +22,21 @@ Gli strumenti che seguono raccolgono quel margine in forma rapida, da tenere sul
 
 ## La sequenza dei tre minuti
 
-Quando in riunione, in officina o davanti a una mail senti salire l'urgenza di rispondere subito, di sbattere un foglio o di mettere qualcuno in copia conoscenza, hai bisogno di una sequenza breve. Tre minuti bastano per non dire la frase che poi non puoi più ritirare.
+Quando in riunione, in officina o davanti a una mail senti salire l'urgenza di rispondere subito, di sbattere un foglio o di mettere qualcuno in copia conoscenza, hai bisogno di una sequenza breve. Tre minuti bastano per non dire la frase che poi non puoi più ritirare. I tempi sono indicativi: contano l'ordine dei passi e la pausa, non il cronometro.
 
-### 1. Fermare il corpo (0–30 secondi)
+### 1. Fermare il corpo (circa 0–30 secondi)
 
-Prima delle parole viene la postura. Pianta i piedi a terra e appoggia i palmi aperti sul tavolo o sulle ginocchia: tenere le mani aperte frena l'impulso di battere sul piano o puntare il dito. Non parlare per trenta secondi. Fai due o tre espirazioni lente, più lunghe dell'inspirazione. Non ti farà sparire la tensione, ma può rallentare la spinta a reagire di scatto quanto basta per farti scegliere la prossima frase.
+Prima delle parole viene la postura. Pianta i piedi a terra e appoggia i palmi aperti sul tavolo o sulle ginocchia: tenere le mani aperte può aiutare a frenare l'impulso di battere sul piano o puntare il dito. Non parlare per trenta secondi. Fai due o tre espirazioni lente, più lunghe dell'inspirazione. Non ti farà sparire la tensione, ma può rallentare la spinta a reagire di scatto quanto basta per farti scegliere la prossima frase.
 
 *Domanda interna:* «Il mio corpo mi sta segnalando un peso reale. Devo davvero parlare in questo secondo, o posso prendermi mezzo minuto?»
 
-### 2. Accendere la telecamera (30–90 secondi)
+### 2. Accendere la telecamera (circa 30–90 secondi)
 
 Chiediti che cosa avrebbe registrato un obiettivo con microfono, senza pensieri né paure. Separa i verbi di descrizione (parole dette, orari, cifre, documenti consegnati o mancanti) dai verbi di attribuzione (*vuole umiliarmi, se ne frega, mi sta fregando*). Rileggi il testo esatto della mail o il numero sul foglio.
 
 *Regola di controllo:* **plausibile non significa ancora accertato.**
 
-### 3. Cercare il punto cieco (90–150 secondi)
+### 3. Cercare il punto cieco (circa 90–150 secondi)
 
 Chiediti che cosa manca dalla tua schermata. Tu conosci ogni ora del tuo sonno perso e ogni pressione che hai addosso; dell'altro vedi solo il gesto o la sedia vuota. Verifica tre possibilità prima di chiudere il giudizio:
 
@@ -44,7 +44,7 @@ Chiediti che cosa manca dalla tua schermata. Tu conosci ogni ora del tuo sonno p
 * quale informazione o documento davo per scontato che l'altro avesse?
 * c'è un premio o un obiettivo di reparto che ci sta pagando per tirare in direzioni opposte?
 
-### 4. Portare la domanda di processo (150–180 secondi)
+### 4. Portare la domanda di processo (circa 150–180 secondi)
 
 Rientra nella conversazione senza processi morali e senza ironia. Evita le domande che contengono già il verdetto (*«Ti sembra il modo di lavorare?»*, *«Perché non controlli mai?»*). Porta una domanda aperta sui dati, sui tempi, sulle responsabilità o sui limiti materiali del lavoro.
 
@@ -63,7 +63,7 @@ Ogni scheda riassume una delle nove fratture viste nel libro su tre livelli: **I
 * **Io:** riconosci la tensione (mandibola, calore al viso, voglia di chiudere subito la discussione) come difesa del tuo ruolo, non come prova di malafede altrui.
 * **L'altro:** chi chiede un controllo può temere di esporsi su una cifra importante senza avere gli stessi elementi che hai tu.
 * **Il processo:** separa il livello di relazione dai numeri; isola le sole voci dubbie, fissa un budget e una scadenza per la verifica e scrivi la regola per le decisioni future.
-* **Domanda:** «Quale rischio concreto stai cercando di evitare, e quali due voci verifichiamo prima di firmare?»
+* **Domanda:** «Quale rischio concreto stai cercando di evitare, e quali dati mancano ancora prima di decidere?»
 
 ### Scheda 2 — Il sollievo che sposta il carico
 *Riferimento: Capitolo 2 — Sara, Davide e Marta, O.M.P. Precision*
@@ -72,16 +72,16 @@ Ogni scheda riassume una delle nove fratture viste nel libro su tre livelli: **I
 * **Io:** distingui ciò che ti fa stare meglio adesso (piacevole) da ciò che risolve il turno (utile). Il sollievo segnala la fine del tuo imbarazzo, non la fine del problema.
 * **L'altro:** chi ha una difficoltà personale ha bisogno di supporto chiaro dentro regole trasparenti; chi eredita il turno dopo ha diritto di sapere subito se resta scoperto.
 * **Il processo:** applica le **tre caselle del rinvio** prima di chiudere la porta: chi copre oggi, entro quale data e ora si riapre la pratica, chi altro va avvisato subito (a partire da chi ha aperto la segnalazione).
-* **Domanda:** «Sul verbale ci torniamo lunedì. Adesso però il turno continua: chi firma i controlli di oggi prima che parta la consegna?»
+* **Domanda:** «Sulla pratica ci torniamo lunedì, ma il lavoro continua: chi copre oggi, e chi lo deve sapere?»
 
 ### Scheda 3 — Il panico prima della risposta
-*Riferimento: Capitolo 3 — Marco Vantini, NexSys Solutions*
+*Riferimento: Capitolo 3 — Marco Vantini, NexSys*
 
 * **Quando scatta:** arriva una comunicazione ambigua da una banca o da un cliente chiave, e in poche ore monti lo scenario peggiore preparando diffide o tagli ciechi.
-* **Io:** il corpo reagisce con un allarme simile davanti a un buco di cassa reale e davanti a una revoca solo immaginata. La stretta allo stomaco conferma il carico presente, non l'esito futuro.
+* **Io:** il corpo può reagire con un allarme simile davanti a un buco di cassa reale e davanti a una revoca solo immaginata. La stretta allo stomaco conferma il carico presente, non l'esito futuro.
 * **L'altro:** un rinvio istruttorio o una richiesta documentale può dipendere da una regola di conformità interna, non da un rifiuto già deciso.
 * **Il processo:** usa il **filtro a tre colonne** (*fatto presente · rischio plausibile · esito dato per certo*); cancella dalle bozze ogni frase nata dalla terza colonna e sospendi l'invio finché non hai la risposta alla verifica.
-* **Domanda:** «Che cosa manca esattamente sulla pratica perché possiate decidere?»
+* **Domanda:** «Che cosa manca, esattamente, perché possiate decidere?»
 
 ### Scheda 4 — La promessa impossibile e la rabbia di reparto
 *Riferimento: Capitolo 4 — Silvano e Fabio, O.M.P. Precision*
@@ -90,7 +90,7 @@ Ogni scheda riassume una delle nove fratture viste nel libro su tre livelli: **I
 * **Io:** il calore della rabbia segnala che è stato toccato un limite reale del lavoro; colpire la persona invece del vincolo fa pagare il conto (fermi, testimoni, torto spostato) al tuo stesso reparto.
 * **L'altro:** dietro una firma azzardata possono esserci mesi di portafoglio vuoto, pressione sui volumi e paura di perdere il cliente, non per forza un piano contro di te.
 * **Il processo:** usa la scheda **Limite vs Posizione**. Metti sul tavolo i limiti fisici e legali come dati fissi (ore macchina, velocità di taglio, riposo settimanale) e tratta sulle posizioni (pre-serie, lotti parziali, date, penali).
-* **Domanda:** «Quanti pezzi servono davvero subito per partire, e con quali ore li facciamo senza rompere le macchine?»
+* **Domanda:** «Quanto ti serve davvero subito, e con quali risorse lo facciamo senza superare i limiti?»
 
 ### Scheda 5 — La prima delega e il riflesso del «faccio prima io»
 *Riferimento: Capitolo 5 — Andrea ed Enrico, Omnia Servizi Direzionali*
@@ -108,7 +108,7 @@ Ogni scheda riassume una delle nove fratture viste nel libro su tre livelli: **I
 * **Io:** nota quanto l'attaccamento al tuo premio o al tuo budget ti spinga a vedere solo i vantaggi del tuo file e solo gli errori di quello altrui.
 * **L'altro:** il collega non difende un capriccio; spesso difende un altro indicatore su cui l'azienda lo valuta.
 * **Il processo:** chiudi i file separati e compila la **scheda del costo completo** su un solo schermo (acquisto + conformità + magazzino + impatto in produzione). Se i premi dei due reparti si danneggiano a vicenda, porta il nodo in direzione.
-* **Domanda:** «Il mio foglio misura il prezzo d'acquisto e il tuo misura le corsie bloccate: mettiamo tutte le righe nello stesso conto per vedere il saldo vero?»
+* **Domanda:** «Il mio foglio misura una cosa e il tuo un'altra: quali righe mettiamo nello stesso conto per vedere il saldo reale?»
 
 ### Scheda 7 — La promessa taciuta che si spezza
 *Riferimento: Capitolo 7 — Marta e Gianluca Moretti, O.M.P. Precision*
@@ -117,16 +117,16 @@ Ogni scheda riassume una delle nove fratture viste nel libro su tre livelli: **I
 * **Io:** l'esclusione può pesare nel corpo come una ferita reale; il ritiro silenzioso però logora il tuo mestiere prima ancora di colpire l'azienda.
 * **L'altro:** un nuovo responsabile arrivato da fuori può avere competenze complementari alle tue e bisogno del tuo presidio tecnico per non fare danni.
 * **Il processo:** usa la **mappa del patto esplicito**. Separa le aspettative verbali dal valore concreto che reggi ogni giorno e porta al tavolo richieste verificabili (autorità di firma, inquadramento, tempo protetto) con una scadenza di risposta.
-* **Domanda:** «Lasciamo fuori le promozioni morali: chi ha l'autorità scritta di fermare le macchine sulle derive critiche, e con quale riconoscimento formale?»
+* **Domanda:** «Lasciamo fuori le promesse a voce: che cosa reggo ogni giorno, con quale autorità scritta e con quale riconoscimento?»
 
 ### Scheda 8 — Il gelo tra soci alla pari
 *Riferimento: Capitolo 8 — Andrea e Luca, Omnia Servizi Direzionali*
 
 * **Quando scatta:** un'assenza o una consegna mancata del tuo socio sotto scadenza ti appare come disimpegno volontario, e la mano corre alla mail formale con consulenti in copia.
-* **Io:** la stanchezza accumulata fa leggere ogni vuoto come un tradimento; scrivere di notte con terzi in copia trasforma una crisi gestibile in un contenzioso.
+* **Io:** la stanchezza accumulata fa leggere ogni vuoto come un tradimento; scrivere di notte con terzi in copia rischia di trasformare una crisi gestibile in un contenzioso.
 * **L'altro:** dietro una porta chiusa o un biglietto sbrigativo può esserci un limite fisico o familiare che l'altro non si sente più al sicuro di nominare davanti a te.
 * **Il processo:** applica le **quattro verifiche prima di scrivere a un socio** (telecamera, punto cieco, voce prima della copia conoscenza, carichi sul tavolo). Fissa un controllo periodico breve sulla tenuta dei carichi e regole chiare per gestire gli stalli.
-* **Domanda:** «Ieri ho chiuso io l'urgenza. Vediamoci domattina da soli per capire che cosa è successo e che carico riusciamo davvero a reggere.»
+* **Domanda:** «L'urgenza l'ho chiusa io. Prima di scrivere a chiunque, vediamoci da soli: che cosa è successo, e che carico reggiamo davvero?»
 
 ### Scheda 9 — Il cinismo di reparto
 *Riferimento: Capitolo 9 — Dario, Sara e la direzione, O.M.P. Precision*
@@ -135,26 +135,25 @@ Ogni scheda riassume una delle nove fratture viste nel libro su tre livelli: **I
 * **Io:** se guidi, controlla l'irritazione di vederti smontato in pubblico; se lavori in reparto, verifica se il sarcasmo ti sta proteggendo da una delusione o ti sta bloccando una trattativa concreta.
 * **L'altro:** il cinismo di fabbrica nasce spesso da promesse mancate e contraddizioni materiali accumulate negli anni, non da cattiva volontà.
 * **Il processo:** applica le **quattro verifiche prima di chiedere fiducia**: nomina i debiti aperti, elimina le contraddizioni visibili tra spese e manutenzioni, sostituisci gli slogan con date, cifre e verifiche mensili sui numeri reali.
-* **Domanda:** «Mettiamo via le slide e guardiamo i conti aperti: quali date verificabili possiamo scrivere oggi su premi, impianti e consegne?»
+* **Domanda:** «Mettiamo via le slide: quali conti aperti possiamo chiudere con date verificabili?»
 
 ---
 
-## Le dieci frasi che chiudono la stanza — e come riscriverle
+## Le nove frasi che chiudono la stanza — e come riscriverle
 
-Le parole usate sotto tensione non descrivono soltanto il conflitto: spesso lo producono. Quando una frase chiude la porta alla verifica, l'altra persona smette di guardare il problema e comincia a difendere se stessa.
+Le parole usate sotto tensione non descrivono soltanto il conflitto: spesso lo producono. Quando una frase chiude la porta alla verifica, l'altra persona smette di guardare il problema e comincia a difendere se stessa. Ecco le nove che hai già sentito nel libro, una per capitolo, accanto alla frase che ha riaperto la stanza.
 
-| Espressione d'istinto | Che cosa rompe | Traduzione di processo |
-| :--- | :--- | :--- |
-| «Faccio prima a farlo io.» | Trasforma un errore correggibile in dipendenza dal fondatore. | «Il vincolo è su questa riga: cambialo tu adesso e poi lo rivediamo insieme.» |
-| «Pensavo fosse ovvio.» | Scarica sull'altro l'assenza di una regola mai scritta. | «Ho dato per scontato un parametro che non ti avevo consegnato: scriviamolo.» |
-| «Qui siamo una famiglia.» | Mescola affetto e contratto, alimentando cinismo al primo taglio. | «Siamo una squadra legata da un patto chiaro: ecco gli impegni e le date.» |
-| «È una promozione morale.» | Riconosce a parole ciò che nega su inquadramento e potere di firma. | «Ecco il perimetro scritto della tua autorità e la proposta economica entro venerdì.» |
-| «I numeri non mentono.» | Usa una tabella parziale come clava per chiudere la discussione. | «Questa colonna misura X: quali costi a valle restano fuori dallo schermo?» |
-| «Ne parliamo lunedì.» | Ottiene sollievo subito lasciando scoperto il turno successivo. | «Sul verbale torniamo lunedì; prima fissiamo chi copre oggi e chi lo sa.» |
-| «Vieni con la soluzione, non col problema.» | Blocca le segnalazioni precoci finché il difetto diventa scarto. | «Segnalami subito lo scostamento: mettiamo in sicurezza il lotto e poi vediamo come.» |
-| «Non è niente di personale.» | Nega l'impatto concreto della decisione sul ruolo dell'altro. | «So che questa scelta pesa sul tuo lavoro: rivediamo insieme il perimetro.» |
-| «Se non ti sta bene, quella è la porta.» | Sostituisce i vincoli tecnici con la minaccia e zittisce chi vede i rischi. | «La scadenza contrattuale è fissa: quali risorse o tagli di lotto servono per reggerla?» |
-| «Prendo atto del tuo disimpegno» *(con terzi in copia)* | Chiude ogni uscita dignitosa e spinge l'altro verso l'avvocato. | «Vediamoci domattina da soli a porte chiuse per capire cosa è successo.» |
+| Cap. | D'istinto | Che cosa rompe | In processo |
+| :---: | :--- | :--- | :--- |
+| **1** | «Non si fida più di me e mi sta screditando davanti a tutti.» | Trasforma una richiesta di verifica in un'accusa da respingere. | «Quale rischio concreto sta cercando di evitare, e quali dati mancano ancora sul tavolo?» |
+| **2** | «Stai tranquillo, per oggi non metto niente a verbale. Vai a casa, ci pensiamo lunedì.» | Ti dà sollievo subito e lascia scoperto il turno dopo. | «Sul verbale ci torniamo lunedì. Adesso però il turno continua: chi firma i collaudi di oggi prima che parta il bilico?» |
+| **3** | «È finita, martedì ci chiudono i fidi. Mando la diffida prima che mi affondino.» | Tratta un rinvio come un rifiuto, e rischia di provocarlo. | «Che cosa manca, esattamente, sulla perizia perché il Comitato possa decidere martedì?» |
+| **4** | «Hai promesso l'impossibile per il tuo premio: prendi le carte e sparisci.» | Colpisce la persona invece del vincolo e sposta il torto dalla tua parte. | «Quanti pezzi ti servono davvero subito, e con quali ore li facciamo?» |
+| **5** | «Faccio prima a farlo io.» | Trasforma un errore correggibile in dipendenza dal fondatore. | «Il vincolo è su questa riga: cambialo tu adesso e poi lo rivediamo insieme.» |
+| **6** | «I miei numeri escono dal gestionale e sono inattaccabili: il disordine sul piazzale è un problema tuo.» | Usa una tabella vera ma parziale come una clava. | «Il mio foglio misura il prezzo d'acquisto e il tuo il magazzino: mettiamo le due righe nello stesso conto e vediamo cosa ci manca ancora.» |
+| **7** | «Ventidue anni buttati: me ne vado senza dire niente e vediamo come fanno senza di me.» | Lascia il valore del tuo lavoro senza una riga scritta. | «Lasciamo fuori le promozioni morali. Qui sul tavolo c'è un punto tecnico preciso: chi ha l'autorità scritta di fermare le macchine quando le quote scappano, e con quale inquadramento?» |
+| **8** | «Prendo atto del tuo disimpegno e convoco il consiglio straordinario con il commercialista in copia.» | Chiude ogni uscita dignitosa e spinge l'altro verso l'avvocato. | «Ieri ho chiuso io il bando alle 23:44. Domattina alle sette e mezza ci vediamo da soli in ufficio per capire che cosa è successo e come reggiamo i carichi.» |
+| **9** | «È il solito disfattismo di chi rema contro» / «Tanto ci fregano un'altra volta: lasciamoli fare da soli.» | Da una parte zittisce chi segnala le contraddizioni, dall'altra rinuncia a trattare. | «Mettiamo via le slide e guardiamo i tre conti aperti: i premi bloccati, gli aspiratori e le consegne del mese. Che cosa possiamo mettere per iscritto con date verificabili?» |
 
 ---
 
@@ -163,14 +162,14 @@ Le parole usate sotto tensione non descrivono soltanto il conflitto: spesso lo p
 | Cap. | Frattura organizzativa | Segnale nel corpo | Concetto chiave | Domanda cardine | Strumento del lunedì mattina |
 | :---: | :--- | :--- | :--- | :--- | :--- |
 | **1** | Richiesta di controllo tra soci | Mandibola serrata, vampata | Appraisal, marcatori somatici, emozioni costruite, contenuto/relazione *(Lazarus, Damasio, Barrett, Kahneman, Watzlawick)* | Che cosa è accaduto realmente e che cosa sto aggiungendo io? | Griglia base in sette righe |
-| **2** | Richiamo evitato e carico spostato | Nodo allo stomaco, poi sollievo fittizio | Valenza vs utilità, coping, evitamento e ricompensa del sollievo *(Tamir, Lazarus & Folkman, Vervliet)* | Questa decisione mi dà sollievo subito o risolve la situazione materiale? | Le tre caselle del rinvio |
-| **3** | Mail ambigua e cassa scoperta | Cuore in gola, fitta acida, insonnia | Cervello predittivo applicato alle emozioni, stress e incertezza *(Barrett, de Berker)* | Il corpo reagisce a un fatto presente, a un rischio plausibile o a un esito dato per certo? | Filtro a tre colonne |
-| **4** | Promessa commerciale e macchina satura | Calore dietro la nuca, fischio alle orecchie | Rabbia e colpa volontaria, errore fondamentale di attribuzione *(Lazarus)* | Questa rabbia difende un limite reale o cerca un colpevole da colpire? | Scheda Limite vs Posizione |
+| **2** | Richiamo evitato e carico spostato | Nodo allo stomaco, poi sollievo fittizio | Valenza vs utilità, coping, evitamento e ricompensa del sollievo *(Tamir, Lazarus & Folkman, Vervliet)* | Questa decisione mi sta dando un sollievo immediato o sta risolvendo la situazione materiale? | Le tre caselle del rinvio |
+| **3** | Mail ambigua e cassa scoperta | Cuore in gola, fitta acida, insonnia | Cervello predittivo applicato alle emozioni, stress e incertezza *(Barrett, de Berker)* | A che cosa sta reagendo il mio corpo adesso: a un fatto presente, a un rischio plausibile o a un esito che sto dando per accertato? | Filtro a tre colonne |
+| **4** | Promessa commerciale e macchina satura | Calore dietro la nuca, fischio alle orecchie | Rabbia e colpa volontaria, errore fondamentale di attribuzione *(Lazarus)* | Questa rabbia mi sta spingendo a colpire un colpevole o a difendere un limite reale del lavoro? | Scheda Limite vs Posizione |
 | **5** | Prima delega e ripresa del controllo | Aria ferma in gola, mandibola chiusa | Appraisal, risorse percepite, asimmetria di attribuzione *(Lazarus)* | Sto correggendo un errore o togliendo il lavoro per calmare la mia ansia? | Scheda dei vincoli |
-| **6** | Dati parziali e incentivi opposti | Gola chiusa, battito al collo | WYSIATI, euristica dell'affetto, incentivi disallineati *(Kahneman, Slovic, Watzlawick)* | Uso questo dato per capire il costo reale o per vincere una battaglia di reparto? | Scheda del costo completo |
-| **7** | Riconoscenza negata e patto taciuto | Peso freddo allo sterno, ginocchia deboli | Contratto psicologico, dolore sociale, perdita irrevocabile *(Rousseau, Eisenberger & Lieberman, Lazarus)* | Sto aspettando una promessa non firmata o sto trattando il valore del mio lavoro? | Mappa del patto esplicito |
-| **8** | Assenza del socio sotto scadenza | Mandibola chiusa, calore alle tempie | Percezione immediata di causalità, asimmetria attore-osservatore, colpa vs limite *(Michotte, Kahneman, Lazarus)* | Sto leggendo la fatica dell'altro come un tradimento deliberato? | Quattro verifiche prima di scrivere a un socio |
-| **9** | Retorica aziendale e sarcasmo operaio | Mascella ferma, nodo allo stomaco | Cinismo organizzativo, contratto psicologico, distanziamento *(Dean, Brandes & Dharwadkar, Rousseau, Lazarus & Folkman)* | Questo cinismo protegge da una delusione o impedisce di trattare su fatti veri? | Quattro verifiche prima di chiedere fiducia |
+| **6** | Dati parziali e incentivi opposti | Gola chiusa, battito al collo | WYSIATI, euristica dell'affetto, incentivi disallineati *(Kahneman, Slovic, Watzlawick)* | Sto usando questo dato per capire quanto costa davvero all'azienda, o per vincere una battaglia di reparto? | Scheda del costo completo |
+| **7** | Riconoscenza negata e patto taciuto | Peso freddo allo sterno, ginocchia deboli | Contratto psicologico, dolore sociale, perdita irrevocabile *(Rousseau, Eisenberger & Lieberman, Lazarus)* | Sto ancora aspettando il conto di una promessa che nessuno ha firmato, o sto trattando il valore reale del mio lavoro? | Mappa del patto esplicito |
+| **8** | Assenza del socio sotto scadenza | Mandibola chiusa, calore alle tempie | Percezione immediata di causalità, asimmetria attore-osservatore, colpa vs limite *(Michotte, Kahneman, Lazarus)* | Sto leggendo la fatica o il limite dell'altro come un tradimento deliberato nei miei confronti? | Quattro verifiche prima di scrivere a un socio |
+| **9** | Retorica aziendale e sarcasmo operaio | Mascella ferma, nodo allo stomaco | Cinismo organizzativo, contratto psicologico, distanziamento *(Dean, Brandes & Dharwadkar, Rousseau, Lazarus & Folkman)* | Questo cinismo sta proteggendo da una nuova delusione, o sta impedendo di verificare se oggi esistono condizioni concrete su cui trattare? | Quattro verifiche prima di chiedere fiducia |
 
 ---
 
@@ -178,8 +177,8 @@ Le parole usate sotto tensione non descrivono soltanto il conflitto: spesso lo p
 
 L'illusione più tenace, in chi guida un'impresa, è pensare che un'azienda funzioni bene solo quando non c'è attrito.
 
-Chiunque abbia visto lavorare un pezzo in officina sa il contrario. Quando un tagliente incide una barra di titanio sotto il getto dell'emulsione, l'attrito scalda il metallo e consuma l'utensile: se lo ignori, rovini la fresa e butti il pezzo; se provi a eliminarlo del tutto, non tagli niente. La forma nasce solo dentro un attrito misurato e governato.
+Chiunque abbia visto lavorare un pezzo in officina sa il contrario. Quando un tagliente incide una barra di titanio sotto il getto dell'emulsione, l'attrito scalda il metallo e consuma l'utensile. Se lo ignori, rovini la fresa e butti il pezzo; se provi a eliminarlo del tutto, non tagli niente. La forma nasce solo dentro un attrito misurato e governato.
 
-Dentro un'impresa succede la stessa cosa. Due soci che vedono il rischio in modo diverso, un commerciale che spinge e un capofficina che difende le ore macchina, un ufficio acquisti che guarda il listino e un magazzino che conta le corsie, un tecnico esperto che chiede riconoscimento scritto, un reparto che pretende fatti prima di fidarsi: l'attrito non è un incidente lungo la strada. È la materia stessa del lavoro insieme.
+Dentro un'impresa succede la stessa cosa. Due soci vedono il rischio in modo diverso. Un commerciale spinge e un capofficina difende le ore macchina. Un ufficio acquisti guarda il listino e un magazzino conta le corsie. Un tecnico esperto chiede un riconoscimento scritto, un reparto pretende fatti prima di fidarsi. L'attrito non è un incidente lungo la strada: è la materia stessa del lavoro insieme.
 
 Il tuo corpo continuerà ad arrivare prima dei tuoi ragionamenti, e continuerà ad avere ragione sul fatto che qualcosa, in quella stanza, conta. A te spetta il passo successivo: non trasformare quel segnale in una sentenza, accendere la telecamera e portare sul tavolo la domanda che tiene aperta l'azienda.
