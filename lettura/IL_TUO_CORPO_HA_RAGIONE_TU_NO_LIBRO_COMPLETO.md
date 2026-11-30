@@ -2189,7 +2189,7 @@ Elena scosse la testa, irritata. «Le cause tra soci al cinquanta per cento io l
 
 Andrea esitò. «No.»
 
-«E sai almeno com'è messo in questo periodo?» continuò lei. «A novembre Luca ti ha chiesto una verifica esterna e tu hai deciso da solo che cosa voleva dire. Adesso stai rifacendo la stessa cosa. Ti sei chiesto mezzo secondo se stava male davvero, prima di fucilarlo davanti al commercialista?»
+«E sai almeno com'è messo in questo periodo?» continuò lei. «A novembre Luca ti ha chiesto una verifica esterna e tu hai deciso da solo che cosa voleva dire. Poi la relazione è arrivata lunedì e vi ha dato ragione a metà: sui costi di avviamento avevi visto giusto tu, sui tempi d'incasso di Fasoli aveva visto giusto lui. Adesso stai rifacendo la stessa cosa. Ti sei chiesto mezzo secondo se stava male davvero, prima di fucilarlo davanti al commercialista?»
 
 Andrea rimase fermo. Non lo sapeva. E non aveva composto il numero di Luca una sola volta in sei ore.
 
