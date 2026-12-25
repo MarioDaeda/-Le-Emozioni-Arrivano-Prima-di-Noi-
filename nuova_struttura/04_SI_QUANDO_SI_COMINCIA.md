@@ -184,7 +184,7 @@ Poi cammini un’ora, alzi la testa, e la cima è esattamente dov’era.
 
 La cima non ti ha preso in giro. È vera, ed è bella quanto sembra. **È la distanza che inganna.**
 
-L’entusiasmo è una mattina così. Marco, nella nebbia, vedeva burroni che forse non c’erano. Silvano vede una biblioteca che c’è davvero, e la vede così bene che gli sembra già fatta. Sul foglio, dopo due ore, ci sono anche i libri. In mezzo mancano soltanto alcuni mesi di lavoro.
+L’entusiasmo è una mattina così. Samuele, nella nebbia, vedeva burroni che forse non c’erano. Silvano vede una biblioteca che c’è davvero, e la vede così bene che gli sembra già fatta. Sul foglio, dopo due ore, ci sono anche i libri. In mezzo mancano soltanto alcuni mesi di lavoro.
 
 ### Il corpo aveva ragione
 
@@ -208,7 +208,7 @@ Chi vive in montagna sa anche un’altra cosa. Quel torrente è alto la sera, do
 
 Per questo la voglia è così forte *prima*. In un piccolo studio, otto persone aspettavano di giocare per vincere del denaro. Più la vincita possibile era alta, più si accendeva una zona del cervello legata alla ricompensa, e più si dicevano contente. Non avevano ancora vinto niente. (Neanche Silvano aveva ancora piantato un chiodo.)
 
-**L’adrenalina** è quella dell’acquazzone, e con ogni probabilità c’è anche qui. La ricercatrice Alison Wood Brooks fa notare che ansia ed entusiasmo, da dentro, si somigliano molto: in tutti e due il corpo è acceso. Marco non dormiva per la paura e Silvano non dorme per la gioia. A guardarli da fuori, erano due uomini svegli a notte fonda.
+**L’adrenalina** è quella dell’acquazzone, e con ogni probabilità c’è anche qui. La ricercatrice Alison Wood Brooks fa notare che ansia ed entusiasmo, da dentro, si somigliano molto: in tutti e due il corpo è acceso. Samuele non dormiva per la paura e Silvano non dorme per la gioia. A guardarli da fuori, erano due uomini svegli a notte fonda.
 
 È una tendenza, come sempre, e non una ricetta. C’è chi riceve la notizia più bella della sua vita e dice «ah, bene». (Poi, di solito, la racconta a tutti.)
 
@@ -234,7 +234,7 @@ Quando diciamo di sì a una cosa bella, di solito guardiamo soltanto lei. Ma ogn
 
 ### Correre incontro
 
-Luca ha attaccato, Vittoria è scappata, Marco ha fatto tutte e due le cose da fermo. E Silvano?
+Luca ha attaccato, Vittoria è scappata, Samuele ha fatto tutte e due le cose da fermo. E Silvano?
 
 Silvano corre incontro. L’entusiasmo non nasce da un pericolo: nasce da qualcosa che ti attira, e il corpo ci va. È il bello di questa emozione. Senza di lei nessuno costruirebbe biblioteche, e probabilmente nessuno si sposerebbe.
 
