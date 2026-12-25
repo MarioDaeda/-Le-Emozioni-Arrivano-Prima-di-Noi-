@@ -224,7 +224,7 @@ Attenzione, però: è una tendenza, non una ricetta. Le dosi cambiano da persona
 
 La prima riguarda il tempo. Quando Andrea si è seduto in macchina il temporale era già passato, ma il torrente era ancora gonfio. E lui, invece di aspettare, ci ha messo del suo: il pollice, il pranzo, la faccia di Luca. A ogni prova ricominciava a piovere.
 
-La seconda riguarda la paura. Paolo Borzacchiello, che alla chimica delle relazioni ha dedicato un libro, la racconta con due di questi ruscelli, l’adrenalina e il cortisolo. Per questo, da dentro, paura e rabbia possono somigliarsi parecchio. Come fai a distinguerle? Guarda dove punta il dito. La paura indica te: *ho paura di non essere all’altezza*. La rabbia indica un altro: *tu non ti fidi di me*.
+La seconda riguarda la paura. Più di cent’anni fa il fisiologo Walter Cannon, che ha studiato come il corpo si prepara ad attaccare o a scappare, trovò l’adrenalina in tutte e due: nella paura e nella rabbia. Per questo, da dentro, possono somigliarsi parecchio. Come fai a distinguerle? Guarda dove punta il dito. La paura indica te: *ho paura di non essere all’altezza*. La rabbia indica un altro: *tu non ti fidi di me*.
 
 Andrea, in cucina, lo ha detto senza accorgersene: *mi sono sentito un ragazzino*. Prima, per un attimo, è arrivata quella paura lì. Poi il dito si è girato, e davanti c’era Luca.
 
@@ -296,6 +296,7 @@ Andrea, quella sera, ha avuto qualcuno che si è seduto dalla sua parte. Ma che 
 
 **Riferimenti del capitolo**
 
+- W. B. Cannon, *Bodily Changes in Pain, Hunger, Fear and Rage*, Appleton, 1915. L’adrenalina nella paura e nella rabbia, studiata soprattutto negli animali.
 - R. S. Lazarus, *Emotion and Adaptation*, Oxford University Press, 1991. Emozione e ciò che per noi conta.
 - A. Tversky, D. Kahneman, «Judgment under Uncertainty: Heuristics and Biases», *Science*, 185, 1974, pp. 1124-1131. Le euristiche.
 - J. S. Lerner, D. Keltner, «Fear, Anger, and Risk», *Journal of Personality and Social Psychology*, 81(1), 2001, pp. 146-159. Rabbia e senso di certezza.
@@ -304,5 +305,4 @@ Andrea, quella sera, ha avuto qualcuno che si è seduto dalla sua parte. Ma che 
 - W. G. Moons, N. I. Eisenberger, S. E. Taylor, «Anger and fear responses to stress have different biological profiles», *Brain, Behavior, and Immunity*, 24, 2010, pp. 215-219. In una prova davanti a dei giudici, più rabbia si accompagna a più cortisolo.
 - E. H. Siegel e altri, «Emotion fingerprints or emotion populations?», *Psychological Bulletin*, 144(4), 2018. Perché nessuna emozione ha un’impronta unica nel corpo.
 - B. Ditzen e altri, «Effects of different kinds of couple interaction on cortisol and heart rate responses to stress in women», *Psychoneuroendocrinology*, 32, 2007, pp. 565-574. Il contatto del compagno.
-- P. Borzacchiello, *La chimica segreta delle interazioni umane*, ROI Edizioni, 2023. I mix chimici; tensione e dissenso.
 - P. Watzlawick, J. H. Beavin, D. D. Jackson, *Pragmatics of Human Communication*, Norton, 1967. Contenuto e relazione.
