@@ -230,7 +230,7 @@ Anche questa volta passiamo di qui.
 
 La causa, per Samuele, era sicura: *mi stanno mandando via*. Aveva perfino le prove, un punto al posto di un punto esclamativo. L’emozione invece la negava: *non ho paura, sono solo preoccupato, è una questione di lavoro*.
 
-Nel primo capitolo abbiamo detto che la causa va girata, come un fungo, prima di metterla nel cesto. Con la paura c’è una difficoltà in più: il fungo non è ancora spuntato. Come fai a girare una cosa che deve ancora succedere? Non puoi. Puoi solo accorgerti che nel cesto non c’è niente. (Samuele quel fungo lo aveva già raccolto, cucinato e digerito male.)
+Nel primo capitolo abbiamo detto che la causa va girata, come un fungo, prima di metterla nel cesto. Con la paura di una possibilità, di una cosa che forse succederà e forse no, c’è una difficoltà in più: il fungo non è ancora spuntato. Come fai a girare una cosa che non è ancora successa? Non puoi. Puoi solo accorgerti che nel cesto non c’è niente. (Samuele quel fungo lo aveva già raccolto, cucinato e digerito male.)
 
 In cucina Giulia comincia dalla parte giusta. Prima di «che cosa è successo» chiede: «Che cosa ti fa paura?». E Samuele lo dice: *di non farcela, con voi*. È la prima frase vera di tutto il fine settimana.
 
