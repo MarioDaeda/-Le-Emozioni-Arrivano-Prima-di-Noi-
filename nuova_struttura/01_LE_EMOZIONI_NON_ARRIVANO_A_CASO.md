@@ -168,7 +168,9 @@ Mario era già in studio. Appena lo vide, Luca sentì i denti stringersi di nuov
 
 Appoggiò le chiavi. La frase che gli veniva era: *Allora, sentiamo, che cosa ci sarebbe da controllare?*
 
-Quella mattina, alle sei e mezza, aveva guardato Lara salire sul pullman, con lo zaino più grande di lei. Pensò a *guardo solo*. Aprì un po’ la bocca, per staccare i denti.
+Quella mattina, alle sei e mezza, aveva guardato Lara salire sul pullman, con lo zaino più grande di lei. Gli tornò in mente la sera prima: lui in ginocchio davanti a quello zaino già chiuso, che le ripeteva «Guardo solo». E lei: «Non ti fidi mai di me». Invece di lei si fidava. Forse anche Mario, il giorno prima, voleva solo guardare.
+
+Aprì un po’ la bocca, per staccare i denti.
 
 «Ieri mi sono arrabbiato» disse. «Ho pensato che non ti fidassi di me.»
 
