@@ -12,7 +12,7 @@ Torniamo alla tua frase. Un attimo prima di dirla, qualcosa nel corpo si era gi�
 
 Tu fai lo stesso. A volte attacchi, e ti esce una risposta tagliente. A volte scappi, e ci riesci benissimo anche da seduto: cambi discorso, guardi il telefono, dici «va bene» e te ne vai con la testa.
 
-Tutto questo ha una chimica. Ci sono sostanze di cui hai sentito parlare mille volte, come l’adrenalina, il cortisolo e la dopamina, che si muovono dentro di te e si mescolano, come ruscelli che finiscono nello stesso torrente. E quando cambia l’acqua, cambia anche quello che vedi. Prendi la mail di un cliente: leggila dopo una bella notizia, poi rileggila dopo una notte in bianco, e ti sembrerà scritta da due persone diverse. Stessa mail. Stesso cliente. (E magari hai risposto a quello sbagliato. Succede.)
+Tutto questo ha una chimica. Ci sono sostanze di cui hai sentito parlare mille volte, come l’adrenalina, il cortisolo e la dopamina, che si muovono dentro di te e si mescolano, come ruscelli che finiscono nello stesso torrente. E quando l’acqua si intorbida, il fondo è sempre quello, ma tu lo vedi in un altro modo. Prendi la mail di un cliente: leggila dopo una bella notizia, poi rileggila dopo una notte in bianco, e ti sembrerà scritta da due persone diverse. Stessa mail. Stesso cliente. (E magari hai risposto a quello sbagliato. Succede.)
 
 L’idea del libro è tutta qui: il tuo corpo ha ragione. Se si è mosso, qualcosa che per te conta è stato toccato. L’errore arriva un istante dopo, quando decidi in fretta che cosa è stato e di chi è la colpa. Il ramo si è spezzato davvero. Il lupo ce l’hai messo tu.
 

@@ -206,9 +206,9 @@ Questa emozione ha un nome che di solito non ci piace: **colpa**. Lo psicologo R
 
 Quindi lo stomaco aveva ragione. Diceva: *qui c’è una persona che per te è importante, stai attenta*. Che dire la verità a Davide volesse dire fargli del male, lo stomaco non lo sapeva. Quello lo ha aggiunto Sara.
 
-### Che cosa si muove nel torrente
+### Che cosa si muove nell’acqua
 
-Nel capitolo precedente abbiamo visto il torrente della rabbia, che corre e fa rumore. Quello della colpa trova un tronco di traverso: l’acqua spinge, ma non passa.
+Nel capitolo precedente abbiamo visto la rabbia. È un torrente: corre in una sola direzione. La colpa somiglia al punto in cui il fiume incontra la marea: una corrente spinge avanti, l’altra spinge indietro, e l’acqua resta lì.
 
 **La colpa** muove il corpo in due direzioni insieme. Un gruppo di ricercatori canadesi l’ha misurata su un centinaio di persone, mentre guardavano dei video scelti apposta. Rispetto ad altre emozioni cambiavano il ritmo dello stomaco, il modo di deglutire e perfino il sudore sulla pelle. Una parte del corpo si preparava a fare qualcosa e un’altra frenava. Se ti è capitato di avere una cosa da dire e di sentirla fermarsi a metà strada, tra la gola e la pancia, sai di che cosa sto parlando.
 
@@ -230,13 +230,13 @@ Come fai a distinguerle? Guarda che cosa succede quando l’altro parla ancora. 
 
 Attenzione: mandarlo da suo padre era giusto. Un padre in ospedale viene prima di un catalogo. Il problema non è il «vai da tuo padre». È il «tranquillo», che ha chiuso il discorso proprio mentre Davide provava ad aprirlo.
 
-### Chi paga l’acqua
+### Chi resta senz’acqua
 
 Immagina di avere due vasi sul balcone e un solo annaffiatoio. Una pianta ha le foglie basse, ti dispiace, e le dai tutta l’acqua. Lei si riprende e tu ti senti meglio. L’altra è dietro la porta. Non la vedi e non si lamenta.
 
 La colpa fa spesso così. Ilona de Hooge e i suoi colleghi hanno chiesto ad alcune persone di dividere una somma di denaro tra un amico verso cui si sentivano in colpa, una raccolta di beneficenza e se stesse. Chi si sentiva in colpa era più generoso con l’amico. Bello, vero? Poi sono andati a vedere da dove venivano quei soldi. Non dalle tasche di chi divideva: quella parte restava più o meno uguale. Venivano dalla beneficenza.
 
-Sara ha dato tutta l’acqua a Davide. A pagare sono stati una pizza, un marito e un bambino di nove anni che ha detto «va bene». E anche Sara, che si stava preparando a passare la domenica davanti allo schermo. Tra il lavoro e la casa non c’è una porta, te lo ricordi? L’acqua è la stessa.
+Sara ha dato tutta l’acqua a Davide. Senz’acqua sono rimasti suo marito, un bambino di nove anni che ha detto «va bene» e anche lei, che si stava preparando a passare la domenica davanti allo schermo. Tra il lavoro e la casa non c’è una porta, te lo ricordi? L’acqua è la stessa.
 
 ### Dove si perde il pensiero critico
 
@@ -288,7 +288,7 @@ Alla fine del primo capitolo hai lavorato su una frase che avresti voluto non av
 
 1. **Che cosa ho sentito, e dove nel corpo?** Prima di dirla, e subito dopo.
 2. **È risolto, o ha solo smesso di farmi male?** Se ha solo smesso, eri all’ombra. Non c’è niente di male, basta saperlo.
-3. **Chi ha pagato l’acqua?** Un figlio, un socio, tu di domenica. Cerca il vaso dietro la porta.
+3. **Chi è rimasto senz’acqua?** Un figlio, un socio, tu di domenica. Cerca il vaso dietro la porta.
 
 Anche questa volta non devi telefonare a nessuno. Se però ti viene in mente un nome, scrivilo.
 

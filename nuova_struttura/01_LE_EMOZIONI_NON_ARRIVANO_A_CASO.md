@@ -52,7 +52,7 @@ Quando Mario rientrò, Luca aveva la giacca addosso.
 
 Mancava un’ora e mezza all’uscita da scuola.
 
-Rimase in macchina davanti alla scuola con il motore spento. Mise insieme le prove. Il messaggio di martedì a cui Mario aveva risposto con un pollice. Il pranzo della settimana prima, quando era andato via presto. La faccia di stamattina. Più ci pensava e più i pezzi andavano a posto da soli, e quando Giulia bussò al finestrino non aveva più dubbi.
+Rimase in macchina davanti alla scuola con il motore spento. Mise insieme le prove. Il messaggio di martedì a cui Mario aveva risposto con un pollice. Il pranzo della settimana prima, quando era andato via presto. La faccia di stamattina. Più ci pensava e più i pezzi andavano a posto da soli, e quando Lara bussò al finestrino non aveva più dubbi.
 
 Mario non si fidava di lui. Forse non si era mai fidato.
 
@@ -60,7 +60,7 @@ Fermati qui un momento, prima di andare avanti. Eri in quella stanza anche tu. S
 
 ## Guardo solo
 
-Lo zaino di Giulia era in corridoio, già chiuso, con il sacco a pelo legato sotto. Giulia aveva quattordici anni e il mattino dopo, alle sei e mezza, partiva per due giorni di cammino con gli scout.
+Lo zaino di Lara era in corridoio, già chiuso, con il sacco a pelo legato sotto. Lara aveva quattordici anni e il mattino dopo, alle sei e mezza, partiva per due giorni di cammino con gli scout.
 
 Luca si inginocchiò e aprì la cerniera.
 
@@ -70,7 +70,7 @@ Luca si inginocchiò e aprì la cerniera.
 
 Tirò fuori la giacca a vento, la rimise dentro più in alto. Cercò la torcia. Controllò che si accendesse.
 
-«C’è tutto» disse Giulia. «Ho la lista.»
+«C’è tutto» disse Lara. «Ho la lista.»
 
 «Lo so che c’è tutto. Guardo solo.»
 
@@ -78,7 +78,7 @@ Tirò fuori la giacca a vento, la rimise dentro più in alto. Cercò la torcia. 
 
 Lo disse piano, con la faccia di una che lo pensa da tempo, e andò in camera. La porta si chiuse. Luca restò in ginocchio con la torcia accesa in mano.
 
-A cena parlò poco. Quando Giulia si alzò da tavola, Cecilia, sua moglie, non sparecchiò. Lo guardò passarsi due dita sotto l’orecchio, dove la mandibola si attacca.
+A cena parlò poco. Quando Lara si alzò da tavola, Cecilia, sua moglie, non sparecchiò. Lo guardò passarsi due dita sotto l’orecchio, dove la mandibola si attacca.
 
 «Ti fa male?»
 
@@ -110,7 +110,7 @@ Luca si aspettava una domanda e aveva già pronta la risposta. Rimase con la ris
 
 «E io lì.» Guardò la tovaglia. «Mi sono sentito un ragazzino. Come quando porti il compito alla cattedra.»
 
-Cecilia gli mise una mano sulla schiena, tra le scapole, e la lasciò lì. Nessuno dei due parlò. In fondo al corridoio si sentiva la musica di Giulia, bassa. Dopo un minuto, forse due, Luca si accorse che stava respirando e che prima, a quanto pare, lo faceva poco. I denti si erano staccati.
+Cecilia gli mise una mano sulla schiena, tra le scapole, e la lasciò lì. Nessuno dei due parlò. In fondo al corridoio si sentiva la musica di Lara, bassa. Dopo un minuto, forse due, Luca si accorse che stava respirando e che prima, a quanto pare, lo faceva poco. I denti si erano staccati.
 
 Solo allora lei chiese: «Che parole ha usato?»
 
@@ -142,7 +142,7 @@ Luca seguì il suo sguardo.
 
 Si fermò.
 
-*Non ti fidi mai di me.* E invece di Giulia si fidava eccome. Aveva aperto quello zaino perché a portarlo per due giorni, sotto la pioggia, sarebbe stata lei. Di uno zaino qualunque non gli sarebbe importato niente.
+*Non ti fidi mai di me.* E invece di Lara si fidava eccome. Aveva aperto quello zaino perché a portarlo per due giorni, sotto la pioggia, sarebbe stata lei. Di uno zaino qualunque non gli sarebbe importato niente.
 
 Pensò a Mario, che di quel progetto non avrebbe firmato neanche una pagina. Poteva dire che era tutto bello e bersi il suo caffè. Se fosse andata male, sarebbe andata male a Luca.
 
@@ -160,7 +160,7 @@ Gli stava venendo un dubbio, e non era piacevole. Era più facile essere arrabbi
 
 «Allora hai due cose da dirgli.»
 
-Luca annuì. Poi si alzò, andò in corridoio, rimise la torcia al suo posto e chiuse lo zaino. Restò un attimo davanti alla porta di Giulia prima di bussare.
+Luca annuì. Poi si alzò, andò in corridoio, rimise la torcia al suo posto e chiuse lo zaino. Restò un attimo davanti alla porta di Lara prima di bussare.
 
 ## Il giorno dopo
 
@@ -168,7 +168,7 @@ Mario era già in studio. Appena lo vide, Luca sentì i molari riavvicinarsi, pu
 
 Appoggiò le chiavi. La frase che gli veniva era: *Allora, sentiamo, che cosa ci sarebbe da controllare?*
 
-Quella mattina, alle sei e mezza, aveva guardato Giulia salire sul pullman, con lo zaino più grande di lei. Pensò a *guardo solo*. Aprì un po’ la bocca, per staccare i denti.
+Quella mattina, alle sei e mezza, aveva guardato Lara salire sul pullman, con lo zaino più grande di lei. Pensò a *guardo solo*. Aprì un po’ la bocca, per staccare i denti.
 
 «Ieri mi sono arrabbiato» disse. «Ho pensato che non ti fidassi di me.»
 
@@ -212,13 +212,13 @@ I denti, però, sanno dire una cosa sola: *qui c’è qualcosa che ti importa*. 
 
 Hai mai visto un torrente di montagna dopo un temporale? L’acquazzone dura dieci minuti. Poi esce il sole, tu pensi che sia finita, e l’acqua continua a salire.
 
-Dentro Luca è successo più o meno questo. E i ruscelli principali erano tre.
+Dentro Luca è successo più o meno questo. E le sostanze principali erano tre.
 
 **L’adrenalina** è l’acquazzone. Arriva in pochi istanti, fa correre il cuore, prepara i muscoli e se ne va quasi altrettanto in fretta.
 
 **Il cortisolo** è la piena che arriva dopo. Tiene pronta l’energia finché il pericolo sembra ancora lì, e di solito tocca il punto più alto tra i venti e i quaranta minuti da quando tutto è cominciato. Sai che cosa lo fa salire parecchio? Sentirti giudicato davanti a qualcuno, senza poterci fare niente. Due clienti seduti di fronte, per esempio.
 
-**Il testosterone** (ce l’hanno anche le donne, in quantità minori) accompagna la sfida. È la spinta a farti avanti e a dire «dimmelo adesso, qui, davanti a loro».
+**Il testosterone** (ce l’hanno anche le donne, in quantità minori) accompagna la sfida. È la corrente che spinge in avanti, quella che ti fa dire «dimmelo adesso, qui, davanti a loro».
 
 Attenzione, però: è una tendenza, non una ricetta. Le dosi cambiano da persona a persona e da un giorno all’altro, e nessun esame del sangue ti dirà mai «ecco, questa è rabbia». Ma sapere che c’è un torrente ti aiuta a capire due cose.
 
@@ -261,11 +261,11 @@ E anche la faccia della relazione si può leggere in due modi. *Ti controllo per
 
 Cecilia non lo ha convinto. Gli ha fatto notare che Mario aveva parlato del progetto, mentre lui stava parlando di loro due. Poi ha guardato verso il corridoio. Il resto lo ha fatto lo zaino.
 
-Al mattino Mario voleva riguardare il suo progetto già finito. Alla sera era Luca a riguardare lo zaino di sua figlia, già chiuso. Stesso gesto, visto dall’altra parte. E lui di Giulia si fidava.
+Al mattino Mario voleva riguardare il suo progetto già finito. Alla sera era Luca a riguardare lo zaino di sua figlia, già chiuso. Stesso gesto, visto dall’altra parte. E lui di Lara si fidava.
 
 Cambiare punto di vista è molto più facile quando ti ricordi di esserci già stato.
 
-Nota anche che cosa non è cambiato. Il giorno dopo Luca ha visto Mario e i denti si sono stretti di nuovo. È normale: capire una cosa la sera non impedisce che la mattina ricominci a piovere. Questa volta, però, sapeva che cos’era, e prima di parlare ha aperto un po’ la bocca. Un po’ di dubbio gli è rimasto. E il modo di Mario era sbagliato, tanto che glielo ha detto. Girare il fungo non vuol dire che il fungo sia buono: qualche volta è velenoso davvero. Ma è meglio scoprirlo prima di mangiarlo.
+Nota anche che cosa non è cambiato. Il giorno dopo Luca ha visto Mario e i denti si sono stretti di nuovo. È normale: capire una cosa la sera non impedisce che la mattina ricominci a piovere. Questa volta, però, sapeva che cos’era, e prima di parlare ha aperto un po’ la bocca. Un po’ di dubbio gli è rimasto. E il modo di Mario era sbagliato, tanto che glielo ha detto. Girare il fungo non vuol dire che ti sei sbagliato per forza: qualche volta è davvero un porcino. Ma è meglio saperlo prima di mangiarlo.
 
 ## Da tenere
 
