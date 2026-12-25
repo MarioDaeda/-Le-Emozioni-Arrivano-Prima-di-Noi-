@@ -12,17 +12,17 @@ Quella mattina, al tavolo delle riunioni, c’erano due clienti di Andrea, marit
 
 Luca si avvicinò con la tazza in mano. Scorse i fogli e su uno tornò indietro. Ci mise un po’ troppo a rispondere.
 
-«Prima di mandarlo, io lo farei vedere anche a qualcun altro.»
+«Prima di mandarlo, io gli darei un’altra occhiata. Insieme, se vuoi.»
 
 Lo disse guardando i fogli sparsi sul tavolo. Non guardava Andrea.
 
 Andrea sentì i denti stringersi. I molari di destra, sempre quelli. Poi il calore, dal colletto fino alle orecchie.
 
-«Qualcun altro chi?»
+«Un’altra occhiata a che cosa?»
 
-«Non lo so. Uno che non ci ha lavorato.»
+«Così, in generale. A mente fresca.»
 
-«Ci ho lavorato io.»
+«Lo guardo da tre settimane.»
 
 «Appunto.»
 
@@ -34,7 +34,7 @@ Andrea aveva quarantacinque anni e da quindici lavorava per conto suo. A quel pr
 
 Luca posò la tazza. «Non ho detto che c’è qualcosa che non va.»
 
-«Hai detto che serve qualcuno che mi controlli.»
+«Hai detto che il mio lavoro va controllato.»
 
 «Ho detto un’altra cosa, Andrea.»
 
@@ -114,11 +114,11 @@ Elena gli mise una mano sulla schiena, tra le scapole, e la lasciò lì. Nessuno
 
 Solo allora lei chiese: «Che parole ha usato?»
 
-«Che bisogna farlo controllare.»
+«Che il mio lavoro va controllato.»
 
 «Ha detto controllare?»
 
-Andrea ci pensò. «Ha detto: "Io lo farei vedere anche a qualcun altro."»
+Andrea ci pensò. «Ha detto: "Io gli darei un’altra occhiata."» Poi, più piano: «"Insieme, se vuoi."»
 
 «E che sei un incapace, quando l’ha detto?»
 
@@ -152,7 +152,7 @@ Elena aspettò.
 
 La cosa che gli stava salendo in gola non era piacevole. Era più facile essere arrabbiato. Da arrabbiato aveva ragione, e in macchina, per un’ora e mezza, avere ragione gli aveva tenuto compagnia.
 
-«Quel progetto l’ho finito alle due di notte» disse. «Alle due di notte non mi accorgo nemmeno se ho messo le scarpe uguali.» Si strofinò la faccia. «Ha ragione lui. Va fatto vedere.»
+«Quel progetto l’ho finito alle due di notte» disse. «Alle due di notte non mi accorgo nemmeno se ho messo le scarpe uguali.» Si strofinò la faccia. «Ha ragione lui. Va riguardato.»
 
 «E sul modo?»
 
@@ -166,7 +166,7 @@ Andrea annuì. Poi si alzò, andò in corridoio, rimise la torcia al suo posto e
 
 Luca era già in studio. Appena lo vide, Andrea sentì i molari riavvicinarsi, puntuali, come se la sera prima non fosse servita a niente.
 
-Appoggiò le chiavi. La frase che gli veniva era: *Allora, chi vorresti chiamare, sentiamo.*
+Appoggiò le chiavi. La frase che gli veniva era: *Allora, sentiamo, che cosa ci sarebbe da controllare?*
 
 Quella mattina, alle sei e mezza, aveva guardato Giulia salire sul pullman, con lo zaino più grande di lei. Pensò a *guardo solo*. Aprì un po’ la bocca, per staccare i denti.
 
@@ -182,11 +182,11 @@ Andrea non sapeva se credergli del tutto. Una parte di lui stava ancora contando
 
 «Che cosa hai visto che io non vedo?»
 
-«Forse niente» disse Luca. «Per questo ieri non ho detto dove. Vieni, ti faccio vedere un punto.»
+«Un dettaglio che non mi torna. Forse non è niente» disse Luca. «Davanti a loro non sapevo come dirtelo. Vieni, guardiamolo.»
 
 Andrea prese una sedia e si mise dalla sua parte del tavolo.
 
-A chi farlo vedere, quella mattina, non lo decisero. Su un nome non erano d’accordo, e per un attimo la voce di Andrea tornò veloce. Poi prese il telefono, chiamò i suoi clienti e chiese ancora qualche giorno.
+Su quel dettaglio non si trovarono subito d’accordo, e per un attimo la voce di Andrea tornò veloce. Poi ripresero a guardarlo, insieme. Nel pomeriggio Andrea chiamò i suoi clienti e chiese qualche giorno in più.
 
 ## Che cosa è successo
 
@@ -196,7 +196,7 @@ Per arrivarci hai usato pochissimo: un colore, una forma, il ricordo di altri bo
 
 Per questo chi va a funghi ha un’abitudine: prima di metterlo nel cesto, lo gira e guarda sotto. E se resta un dubbio, lo fa vedere a qualcuno che li conosce. Nessun cercatore si offende.
 
-Andrea, in studio, ha visto un cappello bruno tra le foglie. Una frase, una tazza in mano, due clienti che si guardano. Ha riconosciuto al volo una cosa che aveva già incontrato, il compito portato alla cattedra, e se l’è messa nel cesto senza girarla.
+Andrea, in studio, ha visto un cappello bruno tra le foglie. Una frase, una tazza in mano, due clienti che si guardano. Ha riconosciuto al volo una cosa che aveva già incontrato, il compito portato alla cattedra, e se l’è messa nel cesto senza girarla. Una parola, «insieme», gli è caduta per strada.
 
 ### Il corpo aveva ragione
 
@@ -250,7 +250,7 @@ Una volta calmo, Andrea ha potuto girare la frase e guardarla sotto. E ci ha tro
 
 Paul Watzlawick, che ha studiato la comunicazione tra le persone, diceva che ogni messaggio ha un contenuto e, insieme, dice qualcosa della relazione tra chi parla e chi ascolta. Sono le due facce della stessa medaglia:
 
-- **l’informazione:** questo progetto va fatto vedere a qualcun altro;
+- **l’informazione:** questo progetto merita un’altra occhiata;
 - **la relazione:** ecco che cosa sei tu per me.
 
 La prima faccia Luca l’aveva detta. La seconda no, e Andrea l’ha riempita da solo: *per me sei un incapace*. Ha poi risposto a quella, con i clienti davanti, mentre Luca continuava a parlare dell’altra. Quando due persone litigano così, ciascuna può avere ragione sulla propria faccia e sembrare matta all’altra.
