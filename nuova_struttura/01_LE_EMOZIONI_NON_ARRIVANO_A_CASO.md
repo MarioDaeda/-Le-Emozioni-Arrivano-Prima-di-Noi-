@@ -4,7 +4,7 @@
 
 ## La frase di Luca
 
-Andrea e Luca erano architetti e dividevano uno studio di due stanze, l’affitto e la macchina del caffè. I clienti no: ognuno aveva i suoi.
+Andrea e Luca erano architetti e dividevano uno studio di due stanze, l’affitto e la macchina del caffè. Non erano soci: ognuno aveva i suoi clienti.
 
 Quella mattina, al tavolo delle riunioni, c’erano i clienti di Andrea: Paola e suo marito Giorgio. Andrea, seduto di fronte a loro, aveva appena girato l’ultimo foglio del progetto. Paola aveva già la penna in mano. Luca era passato a prendersi un caffè e si era fermato accanto al tavolo.
 
