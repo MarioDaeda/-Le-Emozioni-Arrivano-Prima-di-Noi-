@@ -259,7 +259,7 @@ In uno Marco era quello che aveva ricevuto la nebbia. Nell’altro era quello ch
 
 Nota che Marco non passa a pensare che andrà tutto bene. Sarebbe stata altra nebbia, solo dipinta di rosa. Dice: *magari non lo sa. Però magari è vero.* Torna a non sapere, e questa volta sa di non sapere. È molto più scomodo di una certezza, e molto più utile.
 
-Poi prende una busta e divide le due cose: quello che so, quello che sto prevedendo. Una riga contro una busta piena. In montagna, quando c’è nebbia, non cerchi la cima. Cerchi il prossimo segno sul sasso, quello bianco e rosso. Arrivi lì, e da lì cerchi quello dopo. *Lunedì, alle dieci, da loro*: era l’unico segno che si vedeva. Bastava.
+Poi prende una busta e divide le due cose: quello che so, quello che sto prevedendo. Una riga contro una busta piena. Sui sentieri di montagna, ogni tanto, trovi un segno bianco e rosso dipinto su un sasso: ti dice che la strada è quella. Quando c’è nebbia non cerchi la cima. Cerchi il primo segno che riesci a vedere, arrivi lì, e da lì cerchi quello dopo. Il primo segno di Marco era questo: *lunedì, alle dieci, da loro*. Non ne vedeva altri, ma per il momento bastava.
 
 E nota anche che cosa non è cambiato. Lunedì mattina il cuore era di nuovo in gola. Il lavoro perso è perso, e a primavera i conti saranno più stretti. Marco avrà ancora paura, probabilmente già giovedì. Ma adesso, quando non vede niente, ha una domanda da farsi: il burrone lo vedo, o ce lo sto mettendo io?
 
@@ -278,7 +278,7 @@ Pensa a una cosa che stai aspettando e che ti preoccupa: una risposta, una telef
 
 1. **Che cosa sento, e dove nel corpo?** Se ti viene da scrivere «sono solo preoccupato», prova anche con la parola paura e guarda se ci sta.
 2. **Che cosa so già, e che cosa sto prevedendo?** Una parte per ciascuna. Non serve che la seconda sia sbagliata. Basta che non stia nella prima.
-3. **Qual è il prossimo segno sul sasso?** Una cosa sola, piccola, che puoi fare o chiedere oggi.
+3. **Qual è il prossimo passo che riesci a vedere?** Nella nebbia non cerchi la cima, cerchi il primo segno bianco e rosso del sentiero. Scegli una cosa sola, piccola, che puoi fare o chiedere oggi.
 
 Poi, se vuoi, guarda gli ultimi messaggi che hai mandato. Se ne trovi uno che assomiglia a *poi ti dico*, qui un’eccezione la facciamo: scrivi pure a quella persona. Due parole in più.
 
