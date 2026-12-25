@@ -78,7 +78,7 @@ Tirò fuori la giacca a vento, la rimise dentro più in alto. Cercò la torcia. 
 
 Lo disse piano, con la faccia di una che lo pensa da tempo, e andò in camera. La porta si chiuse. Luca restò in ginocchio con la torcia accesa in mano.
 
-A cena parlò poco. Quando Giulia si alzò da tavola, Elena, sua moglie, non sparecchiò. Lo guardò passarsi due dita sotto l’orecchio, dove la mandibola si attacca.
+A cena parlò poco. Quando Giulia si alzò da tavola, Cecilia, sua moglie, non sparecchiò. Lo guardò passarsi due dita sotto l’orecchio, dove la mandibola si attacca.
 
 «Ti fa male?»
 
@@ -90,7 +90,7 @@ A cena parlò poco. Quando Giulia si alzò da tavola, Elena, sua moglie, non spa
 
 Il coso era nel cassetto del bagno, nella sua scatola. Il dentista gli aveva mostrato i molari allo specchio: consumati. *Lei stringe,* gli aveva detto. *Che cos’è che non dice?*
 
-Elena spostò la sedia dalla sua parte, così che non se lo trovasse di fronte. «Sei arrabbiato da quando sei entrato.»
+Cecilia spostò la sedia dalla sua parte, così che non se lo trovasse di fronte. «Sei arrabbiato da quando sei entrato.»
 
 «Mario mi ha dato dell’incapace davanti ai clienti.»
 
@@ -110,7 +110,7 @@ Luca si aspettava una domanda e aveva già pronta la risposta. Rimase con la ris
 
 «E io lì.» Guardò la tovaglia. «Mi sono sentito un ragazzino. Come quando porti il compito alla cattedra.»
 
-Elena gli mise una mano sulla schiena, tra le scapole, e la lasciò lì. Nessuno dei due parlò. In fondo al corridoio si sentiva la musica di Giulia, bassa. Dopo un minuto, forse due, Luca si accorse che stava respirando e che prima, a quanto pare, lo faceva poco. I denti si erano staccati.
+Cecilia gli mise una mano sulla schiena, tra le scapole, e la lasciò lì. Nessuno dei due parlò. In fondo al corridoio si sentiva la musica di Giulia, bassa. Dopo un minuto, forse due, Luca si accorse che stava respirando e che prima, a quanto pare, lo faceva poco. I denti si erano staccati.
 
 Solo allora lei chiese: «Che parole ha usato?»
 
@@ -130,11 +130,11 @@ Aprì la bocca. La tazza, il pollice di martedì, la risata sul pianerottolo. In
 
 «Quindi ho capito male.»
 
-«Non lo so, io non c’ero» disse Elena. «Però ti ha detto una cosa sul progetto, e tu mi stai raccontando una cosa su voi due. Sono tutte e due importanti. Vorrei solo capire quale delle due ha detto lui.»
+«Non lo so, io non c’ero» disse Cecilia. «Però ti ha detto una cosa sul progetto, e tu mi stai raccontando una cosa su voi due. Sono tutte e due importanti. Vorrei solo capire quale delle due ha detto lui.»
 
 «Ma se uno ti vuole controllare il lavoro, che cosa vuol dire? Vuol dire che non si fida.»
 
-Elena non rispose. Guardò verso il corridoio, dove lo zaino era ancora aperto.
+Cecilia non rispose. Guardò verso il corridoio, dove lo zaino era ancora aperto.
 
 Luca seguì il suo sguardo.
 
@@ -148,7 +148,7 @@ Pensò a Mario, che di quel progetto non avrebbe firmato neanche una pagina. Pot
 
 «Se non gliene importasse,» disse lentamente «avrebbe detto che andava bene.»
 
-Elena aspettò.
+Cecilia aspettò.
 
 Gli stava venendo un dubbio, e non era piacevole. Era più facile essere arrabbiato. Da arrabbiato aveva ragione, e in macchina, per un’ora e mezza, avere ragione gli aveva tenuto compagnia.
 
@@ -238,9 +238,9 @@ Ecco il punto da cui passa tutto il libro.
 
 In macchina, davanti alla scuola, Luca era sicurissimo della causa: Mario non si fida di me. Dell’emozione non si era nemmeno accorto. Se tu avessi bussato al finestrino e gli avessi chiesto se era arrabbiato, ti avrebbe risposto di no, che stava solo ragionando. (Alzando la voce.) E in effetti ragionava, solo che aveva già deciso e stava cercando le prove. Con la rabbia capita facilmente. Jennifer Lerner e Dacher Keltner, che l’hanno studiata, la collegano a un forte senso di certezza: chi è arrabbiato tende a sentirsi sicuro di come stanno le cose, più di chi ha paura.
 
-In cucina è successo il contrario. Elena non ha discusso la causa e non ha difeso Mario. Si è occupata prima di come stava Luca, e finché lui non ha ripreso a respirare non gli ha chiesto che cosa era successo. Prova a immaginare la stessa scena con un «ma sei sicuro?» all’inizio: Elena si sarebbe trovata di colpo dall’altra parte del tavolo, seduta vicino a Mario.
+In cucina è successo il contrario. Cecilia non ha discusso la causa e non ha difeso Mario. Si è occupata prima di come stava Luca, e finché lui non ha ripreso a respirare non gli ha chiesto che cosa era successo. Prova a immaginare la stessa scena con un «ma sei sicuro?» all’inizio: Cecilia si sarebbe trovata di colpo dall’altra parte del tavolo, seduta vicino a Mario.
 
-Un torrente in piena non si attraversa: si aspetta che scenda. Elena ha aspettato, e intanto gli ha messo una mano sulla schiena. Sembra poco. Eppure in uno studio su sessantasette donne, chi prima di una prova difficile aveva ricevuto un massaggio alle spalle dal compagno mostrava meno cortisolo di chi era rimasta sola. Con le sole parole di sostegno, la differenza non si vedeva. (Conta anche di chi è la mano. Se quella mattina ce l’avesse messa Mario, il torrente sarebbe uscito dagli argini.)
+Un torrente in piena non si attraversa: si aspetta che scenda. Cecilia ha aspettato, e intanto gli ha messo una mano sulla schiena. Sembra poco. Eppure in uno studio su sessantasette donne, chi prima di una prova difficile aveva ricevuto un massaggio alle spalle dal compagno mostrava meno cortisolo di chi era rimasta sola. Con le sole parole di sostegno, la differenza non si vedeva. (Conta anche di chi è la mano. Se quella mattina ce l’avesse messa Mario, il torrente sarebbe uscito dagli argini.)
 
 Prima l’emozione, poi il contenuto. Vale quando aiuti qualcuno. E vale quando quel qualcuno sei tu.
 
@@ -259,7 +259,7 @@ E anche la faccia della relazione si può leggere in due modi. *Ti controllo per
 
 ### Che cosa ha fatto cambiare idea a Luca
 
-Elena non lo ha convinto. Gli ha fatto notare che Mario aveva parlato del progetto, mentre lui stava parlando di loro due. Poi ha guardato verso il corridoio. Il resto lo ha fatto lo zaino.
+Cecilia non lo ha convinto. Gli ha fatto notare che Mario aveva parlato del progetto, mentre lui stava parlando di loro due. Poi ha guardato verso il corridoio. Il resto lo ha fatto lo zaino.
 
 Al mattino Mario voleva riguardare il suo progetto già finito. Alla sera era Luca a riguardare lo zaino di sua figlia, già chiuso. Stesso gesto, visto dall’altra parte. E lui di Giulia si fidava.
 
