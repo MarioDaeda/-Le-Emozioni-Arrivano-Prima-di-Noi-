@@ -10,7 +10,7 @@ Era il titolare dell’azienda di mobili. *Lunedì dobbiamo parlare. Alle dieci 
 
 Nient’altro. Neanche un ciao.
 
-Marco sentì il cuore salire in gola. Un colpo, poi un altro, così forti che gli sembrò di doverli mandare giù. Rimase con lo scolapasta in mano, e l’acqua continuava a gocciolare.
+Marco sentì il cuore salire in gola. Un colpo, poi un altro, così forti che li sentiva nelle orecchie. Rimase con lo scolapasta in mano, e l’acqua continuava a gocciolare.
 
 Scrisse: *Certo, di che cosa si tratta?*
 
@@ -52,7 +52,7 @@ Prese la coperta dal divano e gliela mise sulle spalle. Poi avvicinò una sedia 
 
 «Ti batte fortissimo il cuore» disse. «E sei seduto.»
 
-«Fa così da venerdì.» Marco si toccò la gola. «Lo sento qui. Non riesco a mandarlo giù.»
+«Fa così da venerdì.» Marco si toccò la gola. «Me lo sento battere fin qui.»
 
 «Che cosa ti fa paura?»
 
