@@ -48,11 +48,11 @@ Giulia accese la luce piccola, quella sopra il lavandino.
 
 «Anche.»
 
-Prese la coperta dal divano e gliela mise sulle spalle. Poi avvicinò una sedia, si sedette e gli appoggiò due dita sul polso, come faceva con Nina quando aveva la febbre.
+Prese la coperta dal divano e gliela mise sulle spalle. Poi avvicinò una sedia e si sedette accanto a lui. Gli prese la mano e, sotto le dita, sentì il polso: i battiti erano veloci, uno addosso all’altro, come dopo una corsa.
 
-«Sta correndo» disse.
+«Ti batte fortissimo il cuore» disse. «E sei seduto.»
 
-«È tutto qui.» Marco si toccò la gola. «Da venerdì.»
+«Fa così da venerdì.» Marco si toccò la gola. «Lo sento qui. Non riesco a mandarlo giù.»
 
 «Che cosa ti fa paura?»
 
