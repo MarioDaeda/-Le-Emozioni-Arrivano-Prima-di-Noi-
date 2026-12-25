@@ -6,11 +6,15 @@
 
 Andrea e Luca erano architetti e dividevano uno studio di due stanze, l’affitto e la macchina del caffè. Non erano soci: ognuno aveva i suoi clienti.
 
-Quella mattina, al tavolo delle riunioni, c’erano i clienti di Andrea: Paola e suo marito Giorgio. Andrea, seduto di fronte a loro, aveva appena girato l’ultimo foglio del progetto. Paola aveva già la penna in mano. Luca era passato a prendersi un caffè e si era fermato accanto al tavolo.
+Quella mattina, al tavolo delle riunioni, c’erano due clienti di Andrea, marito e moglie. Andrea, seduto di fronte a loro, aveva appena girato l’ultimo foglio del progetto. La donna aveva già la penna in mano. Luca uscì dalla sua stanza per prendersi un caffè, e lei ne approfittò.
+
+«Lei che è del mestiere, che cosa ne dice?»
+
+Luca si avvicinò con la tazza in mano. Ci mise un po’ troppo a rispondere.
 
 «Prima di mandarlo, io lo farei vedere anche a qualcun altro.»
 
-Luca lo disse con la tazza in mano, guardando i fogli sparsi sul tavolo. Non guardava Andrea.
+Lo disse guardando i fogli sparsi sul tavolo. Non guardava Andrea.
 
 Andrea sentì i denti stringersi. I molari di destra, sempre quelli. Poi il calore, dal colletto fino alle orecchie.
 
@@ -22,7 +26,7 @@ Andrea sentì i denti stringersi. I molari di destra, sempre quelli. Poi il calo
 
 «Appunto.»
 
-Paola guardò il marito. Giorgio guardò la finestra.
+La donna guardò il marito. Il marito guardò la finestra.
 
 Andrea aveva quarantacinque anni e da quindici lavorava per conto suo. A quel progetto aveva dato tre settimane di sere. Lo aveva finito la notte prima al tavolo della cucina, con la casa che dormiva, e alle sette aveva bevuto il caffè in piedi pensando che finalmente, per qualche mese, avrebbe smesso di fare i conti prima di addormentarsi.
 
@@ -36,9 +40,9 @@ Luca posò la tazza. «Non ho detto che c’è qualcosa che non va.»
 
 «Io ho sentito questa.»
 
-La voce gli era uscita bassa e veloce. Paola rimise la penna nella borsa, con garbo, e disse che forse era meglio se ci pensavano tutti fino a lunedì. Andrea rispose che non c’era niente da pensare, che era tutto a posto, e intanto stava già raccogliendo i fogli.
+La voce gli era uscita bassa e veloce. La donna rimise la penna nella borsa, con garbo, e disse che forse era meglio se ci pensavano tutti fino a lunedì. Andrea rispose che non c’era niente da pensare, che era tutto a posto, e intanto stava già raccogliendo i fogli.
 
-Luca li accompagnò alla porta. Dalla stanza Andrea sentì le voci sul pianerottolo, poi una risata breve, di Paola o di Luca. Non distinse una parola. Non gli serviva: la conversazione se la immaginò tutta. *Scusatelo, è un periodo. Ci penso io.*
+Luca li accompagnò alla porta. Dalla stanza Andrea sentì le voci sul pianerottolo, poi una risata breve, della donna o di Luca. Non distinse una parola. Non gli serviva: la conversazione se la immaginò tutta. *Scusatelo, è un periodo. Ci penso io.*
 
 Quando Luca rientrò, Andrea aveva la giacca addosso.
 
@@ -140,9 +144,9 @@ Si fermò.
 
 *Non ti fidi mai di me.* E lui, in ginocchio, di Giulia si fidava eccome. Aveva aperto quello zaino perché dentro c’era sua figlia, in un certo senso, due giorni sotto la pioggia. Di uno zaino qualunque non gli sarebbe importato niente.
 
-Pensò a Luca, che di quel progetto non avrebbe firmato neanche una pagina. Poteva bere il suo caffè e stare zitto. Se fosse andata male, sarebbe andata male ad Andrea.
+Pensò a Luca, che di quel progetto non avrebbe firmato neanche una pagina. Poteva dire che era tutto bello e bersi il suo caffè. Se fosse andata male, sarebbe andata male ad Andrea.
 
-«Se non gliene importasse,» disse lentamente «non avrebbe detto niente.»
+«Se non gliene importasse,» disse lentamente «avrebbe detto che andava bene.»
 
 Elena aspettò.
 
@@ -172,7 +176,7 @@ Luca alzò la testa. «Ma che dici?»
 
 «È quello che ho pensato. E davanti ai clienti mi ha dato fastidio, questo te lo dico.»
 
-Luca ci mise un po’. «Sì. Potevo aspettare che uscissero.» Girò la sedia. «Ti ho visto in faccia, ieri mattina. Sembravi uno che non dorme da un mese. Paola aveva già la penna in mano e mi sono preoccupato.»
+Luca ci mise un po’. «Sì. Potevo dirtelo dopo, da soli.» Girò la sedia. «Ti ho visto in faccia, ieri mattina. Sembravi uno che non dorme da un mese. La signora aveva già la penna in mano e mi sono preoccupato.»
 
 Andrea non sapeva se credergli del tutto. Una parte di lui stava ancora contando le tazze e i pollici. Fece lo stesso la domanda che il giorno prima non aveva fatto.
 
