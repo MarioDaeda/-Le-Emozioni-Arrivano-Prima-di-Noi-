@@ -12,13 +12,15 @@ Torniamo alla tua frase. Un attimo prima di dirla, qualcosa nel corpo si era gi�
 
 Anche tu fai così. A volte attacchi, con una risposta tagliente. A volte scappi, e puoi riuscirci restando seduto: cambi discorso, guardi il telefono, dici «va bene» e te ne vai con la testa.
 
+Quello che senti in quel momento ha anche una chimica. Nel sangue e nel cervello si muovono sostanze di cui hai sentito parlare mille volte, adrenalina, cortisolo, dopamina, e si mescolano come l’acqua di più ruscelli che scendono nello stesso torrente. Cambia l’acqua, e cambia il mondo che vedi: la stessa mail del cliente, letta dopo una bella notizia o dopo una notte in bianco, sembra scritta da due persone diverse. Ti sarà successo. E magari hai pure risposto a quella sbagliata.
+
 Il tuo corpo, in quel momento, ha ragione: qualcosa che per te conta è stato toccato. L’errore arriva un istante dopo, quando decidi in fretta che cosa è stato e di chi è la colpa. Il ramo si è spezzato davvero. Che fosse un lupo l’hai aggiunto tu.
 
 Questo libro parla di quell’istante, ed è diviso in tre parti.
 
 **Nella prima leggi delle storie.** Persone che lavorano in proprio, con una famiglia, un mutuo, qualcuno che le aspetta a cena. Leggile come leggeresti un romanzo e lascia che ti facciano effetto.
 
-**Nella seconda guardiamo le emozioni una per una**, prima quelle che pesano e poi quelle che fanno bene: che cosa ti stanno dicendo, da dove arrivano, quali domande le fanno muovere.
+**Nella seconda guardiamo le emozioni una per una**, prima quelle che pesano e poi quelle che fanno bene: quale mescolanza si muove nel corpo, che cosa ti sta dicendo, quali domande la fanno cambiare.
 
 **Nella terza le usi**, a casa e al lavoro. E alla fine c’è un gioco: una storia nuova, senza spiegazioni, in cui sei tu a trovare che cosa sta succedendo.
 

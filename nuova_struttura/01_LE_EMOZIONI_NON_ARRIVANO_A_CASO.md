@@ -200,6 +200,26 @@ La frase di Luca non era entrata in una stanza vuota. Dentro c’erano tre setti
 
 I denti però potevano dirgli soltanto *qui c’è qualcosa che ti importa*. Che Luca lo considerasse un incapace, i denti non potevano saperlo.
 
+### Il torrente dopo la pioggia
+
+Hai mai visto un torrente di montagna dopo un temporale? L’acquazzone dura dieci minuti. Poi esce il sole, tu pensi che sia finita, e l’acqua continua a salire.
+
+Dentro Andrea è successo qualcosa di simile, e i ruscelli principali erano tre.
+
+**L’adrenalina** è l’acquazzone. Arriva in pochi istanti, accelera il cuore, prepara i muscoli, e se ne va quasi altrettanto in fretta.
+
+**Il cortisolo** è l’acqua che scende dopo. Tiene a disposizione l’energia finché il pericolo sembra aperto, e di solito tocca il punto più alto fra i venti e i quaranta minuti da quando tutto è cominciato. Una delle situazioni che lo muovono di più è sentirsi giudicati davanti a qualcuno senza poterci fare niente. Due clienti seduti di fronte, per esempio.
+
+**Il testosterone**, che hanno anche le donne, in quantità minori, accompagna la sfida. È la spinta a farsi avanti e a dire «dimmelo adesso, qui, davanti a loro».
+
+Questa mescolanza è una tendenza, non una ricetta. Le dosi cambiano da persona a persona e da un giorno all’altro, e nessun esame del sangue potrebbe dirti «ecco, questa è rabbia». Ma ti aiuta a capire due cose.
+
+La prima riguarda il tempo. Quando Andrea si è seduto in macchina il temporale era passato, e il torrente era ancora gonfio. In più, a ogni prova che aggiungeva, il pollice, il pranzo, la faccia di stamattina, ricominciava a piovere.
+
+La seconda riguarda la paura. Paolo Borzacchiello, che ha dedicato un libro alla chimica delle relazioni, la racconta proprio con adrenalina e cortisolo: due dei nostri tre ruscelli. Da dentro, quindi, paura e rabbia si somigliano parecchio. Per distinguerle guarda dove punta il dito. La paura indica me, la rabbia indica un altro. *Ho paura di non essere all’altezza. Tu non ti fidi di me.*
+
+Andrea, in cucina, l’ha detto senza accorgersene: *mi sono sentito un ragazzino*. Prima della rabbia, per un attimo, c’era stata quella paura lì. Poi l’acqua ha trovato una faccia verso cui scorrere, e la faccia era quella di Luca.
+
 ### Dove si perde il pensiero critico
 
 Ecco il punto da cui passa tutto il libro.
@@ -208,9 +228,11 @@ Ecco il punto da cui passa tutto il libro.
 >
 > **Lo ritrovi quando inverti le due cose: prendi per vera l’emozione, ti occupi di lei, e solo dopo guardi la causa e decidi.**
 
-In macchina, davanti alla scuola, Andrea era sicurissimo della causa: Luca non si fida. Dell’emozione non si era nemmeno accorto; se glielo avessi chiesto, avrebbe risposto che stava ragionando. E in effetti ragionava, solo che cercava prove per una sentenza già scritta. Con la rabbia capita facilmente. Le ricerche di Jennifer Lerner e Dacher Keltner la collegano a un forte senso di certezza: chi è arrabbiato tende a sentirsi sicuro di come stanno le cose, più di chi ha paura.
+In macchina, davanti alla scuola, Andrea era sicurissimo della causa: Luca non si fida. Dell’emozione non si era nemmeno accorto. Se glielo avessi chiesto, avrebbe risposto che lui non era arrabbiato, stava ragionando, e te lo avrebbe detto alzando la voce. E in effetti ragionava, solo che cercava prove per una sentenza già scritta. Con la rabbia capita facilmente. Le ricerche di Jennifer Lerner e Dacher Keltner la collegano a un forte senso di certezza: chi è arrabbiato tende a sentirsi sicuro di come stanno le cose, più di chi ha paura.
 
 In cucina l’ordine si è rovesciato. Elena non ha discusso la causa e non ha difeso Luca. Si è occupata prima di come stava Andrea, e finché lui non ha ripreso a respirare non gli ha chiesto niente di quello che era successo. Se avesse cominciato da «ma sei sicuro?», si sarebbe trovata dall’altra parte del tavolo, insieme a Luca.
+
+Un torrente in piena non si attraversa: si aspetta che scenda. Elena ha aspettato, e intanto ha aiutato l’acqua a scendere. Si è seduta accanto e gli ha appoggiato una mano sulla schiena. In uno studio su sessantasette donne, quelle che prima di una prova difficile avevano ricevuto un massaggio alle spalle dal compagno mostravano meno cortisolo di quelle rimaste sole; con le sole parole di sostegno, la differenza non si vedeva. Conta anche di chi è la mano. Se quella mattina l’avesse appoggiata Luca, probabilmente il torrente avrebbe rotto gli argini.
 
 Prima l’emozione, poi il contenuto. Vale quando aiuti qualcuno, e vale quando quel qualcuno sei tu.
 
@@ -233,7 +255,7 @@ Elena non lo ha convinto. Gli ha fatto notare che stava parlando della relazione
 
 Un punto di vista cambia più facilmente quando ti ricordi di averlo già occupato.
 
-Nota anche che cosa non è cambiato. Il giorno dopo i denti si sono stretti di nuovo. Un po’ di dubbio è rimasto. Il modo di Luca era sbagliato, e Andrea glielo ha detto. Verificare non vuol dire concludere che l’altro è buono: qualche volta il fungo è velenoso davvero. Ma lo scopri prima di mangiarlo.
+Nota anche che cosa non è cambiato. Il giorno dopo è bastato vedere Luca e i denti si sono stretti di nuovo: capire una cosa la sera non impedisce che la mattina ricominci a piovere. Andrea però sapeva che cos’era, e ha aperto un po’ la bocca prima di aprire il discorso. Un po’ di dubbio è rimasto. Il modo di Luca era sbagliato, e Andrea glielo ha detto. Verificare non vuol dire concludere che l’altro è buono: qualche volta il fungo è velenoso davvero. Ma lo scopri prima di mangiarlo.
 
 ## Da tenere
 
@@ -241,14 +263,14 @@ Queste quattro cose le ritroverai in ogni storia.
 
 1. **Il corpo ha ragione:** qualcosa che per te conta è stato toccato.
 2. **La causa va girata,** come un fungo, prima di metterla nel cesto.
-3. **Prima l’emozione, poi il contenuto.**
+3. **Prima l’emozione, poi il contenuto:** il torrente si attraversa quando è sceso.
 4. **Ogni frase ha due facce:** l’informazione e la relazione.
 
 ## Da fare
 
 Riprendi la frase che ti è venuta in mente all’inizio del libro, quella che avresti voluto riprenderti. Pensa a che cosa ti avevano detto un attimo prima e rispondi a tre domande, nell’ordine.
 
-1. **Che cosa ho sentito, e dove nel corpo?** Resta qui finché non trovi una parola che ti convince.
+1. **Che cosa ho sentito, e dove nel corpo?** Resta qui finché non trovi una parola che ti convince. Se è rabbia, guarda se sotto c’era una paura.
 2. **Quali parole ha usato l’altro?** Solo quelle, come le ripeteresti a chi non c’era.
 3. **Che cosa ho aggiunto io sulla nostra relazione?**
 
@@ -267,4 +289,10 @@ Andrea, quella sera, aveva qualcuno che si è seduto dalla sua parte. Ma che cos
 - R. S. Lazarus, *Emotion and Adaptation*, Oxford University Press, 1991. Emozione e ciò che per noi conta.
 - A. Tversky, D. Kahneman, «Judgment under Uncertainty: Heuristics and Biases», *Science*, 185, 1974, pp. 1124-1131. Le euristiche.
 - J. S. Lerner, D. Keltner, «Fear, Anger, and Risk», *Journal of Personality and Social Psychology*, 81(1), 2001, pp. 146-159. Rabbia e senso di certezza.
+- S. S. Dickerson, M. E. Kemeny, «Acute Stressors and Cortisol Responses», *Psychological Bulletin*, 130(3), 2004, pp. 355-391. Giudizio degli altri, cortisolo e suoi tempi (208 studi).
+- N. Herrero e altri, «What happens when we get angry?», *Hormones and Behavior*, 57, 2010, pp. 276-283. Rabbia e testosterone, su 30 uomini; qui il cortisolo scende.
+- W. G. Moons, N. I. Eisenberger, S. E. Taylor, «Anger and fear responses to stress have different biological profiles», *Brain, Behavior, and Immunity*, 24, 2010, pp. 215-219. In una prova davanti a dei giudici, più rabbia si accompagna a più cortisolo.
+- E. H. Siegel e altri, «Emotion fingerprints or emotion populations?», *Psychological Bulletin*, 144(4), 2018. Perché nessuna emozione ha un’impronta unica nel corpo.
+- B. Ditzen e altri, «Effects of different kinds of couple interaction on cortisol and heart rate responses to stress in women», *Psychoneuroendocrinology*, 32, 2007, pp. 565-574. Il contatto del compagno.
+- P. Borzacchiello, *La chimica segreta delle interazioni umane*, ROI Edizioni, 2023. I mix chimici; tensione e dissenso.
 - P. Watzlawick, J. H. Beavin, D. D. Jackson, *Pragmatics of Human Communication*, Norton, 1967. Contenuto e relazione.
