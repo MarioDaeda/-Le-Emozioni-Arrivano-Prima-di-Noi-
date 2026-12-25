@@ -14,7 +14,7 @@ Luca si avvicinò con la tazza in mano. Scorse i fogli e su uno tornò indietro.
 
 «Prima di mandarlo, io gli darei un’altra occhiata. Insieme, se vuoi.»
 
-Lo disse guardando i fogli sparsi sul tavolo. Non guardava Andrea.
+Lo disse guardando i fogli, non Andrea.
 
 Andrea sentì i denti stringersi. I molari di destra, sempre quelli. Poi il calore, dal colletto fino alle orecchie.
 
@@ -48,11 +48,11 @@ Quando Luca rientrò, Andrea aveva la giacca addosso.
 
 «Ne parliamo?» chiese Luca.
 
-«Devo andare a prendere Giulia.»
+«Devo andare a prendere mia figlia.»
 
-Mancava un’ora e mezza all’uscita di Giulia.
+Mancava un’ora e mezza all’uscita da scuola.
 
-Rimase in macchina davanti alla scuola con il motore spento. Mise insieme le prove. Il messaggio di martedì a cui Luca aveva risposto con un pollice. Il pranzo della settimana prima, quando era andato via presto. La faccia di stamattina. Più ci pensava e più i pezzi andavano a posto da soli, e quando sua figlia bussò al finestrino non aveva più dubbi.
+Rimase in macchina davanti alla scuola con il motore spento. Mise insieme le prove. Il messaggio di martedì a cui Luca aveva risposto con un pollice. Il pranzo della settimana prima, quando era andato via presto. La faccia di stamattina. Più ci pensava e più i pezzi andavano a posto da soli, e quando Giulia bussò al finestrino non aveva più dubbi.
 
 Luca non si fidava di lui. Forse non si era mai fidato.
 
@@ -60,7 +60,7 @@ Fermati qui un momento, prima di andare avanti. Eri in quella stanza anche tu. S
 
 ## Guardo solo
 
-Lo zaino di Giulia era in corridoio, già chiuso, con il sacco a pelo legato sotto. Quattordici anni, due giorni di cammino con gli scout, partenza alle sei e mezza.
+Lo zaino di Giulia era in corridoio, già chiuso, con il sacco a pelo legato sotto. Giulia aveva quattordici anni e il mattino dopo, alle sei e mezza, partiva per due giorni di cammino con gli scout.
 
 Andrea si inginocchiò e aprì la cerniera.
 
@@ -78,7 +78,7 @@ Tirò fuori la giacca a vento, la rimise dentro più in alto. Cercò la torcia. 
 
 Lo disse piano, con la faccia di una che lo pensa da tempo, e andò in camera. La porta si chiuse. Andrea restò in ginocchio con la torcia accesa in mano.
 
-A cena parlò poco. Quando Giulia si alzò da tavola, Elena non sparecchiò. Lo guardò passarsi due dita sotto l’orecchio, dove la mandibola si attacca.
+A cena parlò poco. Quando Giulia si alzò da tavola, Elena, sua moglie, non sparecchiò. Lo guardò passarsi due dita sotto l’orecchio, dove la mandibola si attacca.
 
 «Ti fa male?»
 
@@ -142,7 +142,7 @@ Andrea seguì il suo sguardo.
 
 Si fermò.
 
-*Non ti fidi mai di me.* E lui, in ginocchio, di Giulia si fidava eccome. Aveva aperto quello zaino perché dentro c’era sua figlia, in un certo senso, due giorni sotto la pioggia. Di uno zaino qualunque non gli sarebbe importato niente.
+*Non ti fidi mai di me.* E invece di Giulia si fidava eccome. Aveva aperto quello zaino perché a portarlo per due giorni, sotto la pioggia, sarebbe stata lei. Di uno zaino qualunque non gli sarebbe importato niente.
 
 Pensò a Luca, che di quel progetto non avrebbe firmato neanche una pagina. Poteva dire che era tutto bello e bersi il suo caffè. Se fosse andata male, sarebbe andata male ad Andrea.
 
@@ -150,7 +150,7 @@ Pensò a Luca, che di quel progetto non avrebbe firmato neanche una pagina. Pote
 
 Elena aspettò.
 
-La cosa che gli stava salendo in gola non era piacevole. Era più facile essere arrabbiato. Da arrabbiato aveva ragione, e in macchina, per un’ora e mezza, avere ragione gli aveva tenuto compagnia.
+Gli stava venendo un dubbio, e non era piacevole. Era più facile essere arrabbiato. Da arrabbiato aveva ragione, e in macchina, per un’ora e mezza, avere ragione gli aveva tenuto compagnia.
 
 «Quel progetto l’ho finito alle due di notte» disse. «Alle due di notte non mi accorgo nemmeno se ho messo le scarpe uguali.» Si strofinò la faccia. «Ha ragione lui. Va riguardato.»
 
@@ -190,43 +190,43 @@ Su quel dettaglio non si trovarono subito d’accordo, e per un attimo la voce d
 
 ## Che cosa è successo
 
-Immagina di camminare in un bosco d’autunno. Tra le foglie vedi un cappello bruno, tondo, lucido. Prima ancora di chinarti hai già pensato: porcino.
+Immagina di essere in un bosco, in autunno. Tra le foglie vedi un cappello marrone, tondo, lucido. Non ti sei ancora chinato e hai già pensato: porcino.
 
-Per arrivarci hai usato pochissimo: un colore, una forma, il ricordo di altri boschi. Il cervello lavora così di continuo. Da pochi indizi riconosce in fretta una cosa intera, prendendo il resto da quello che ha già incontrato. Gli psicologi chiamano queste scorciatoie **euristiche**. Sono come i sentieri già battuti: ti portano quasi sempre dove devi andare, e senza di loro impiegheresti una giornata per attraversare la strada. Ogni tanto portano nel posto sbagliato, e mentre cammini la sensazione è identica.
+Come hai fatto? Avevi pochissimo: un colore, una forma, il ricordo di altri boschi. Il resto lo ha aggiunto il cervello, che lavora così tutto il giorno: vede un pezzetto, riconosce il tutto e va avanti. Gli psicologi chiamano queste scorciatoie **euristiche**. La parola è difficile, la cosa è semplice: sono sentieri già battuti, quelli che prendi senza pensarci e che quasi sempre ti portano a casa. Ogni tanto, però, ti portano da un’altra parte. E il guaio è che, mentre cammini, non senti nessuna differenza.
 
-Per questo chi va a funghi ha un’abitudine: prima di metterlo nel cesto, lo gira e guarda sotto. E se resta un dubbio, lo fa vedere a qualcuno che li conosce. Nessun cercatore si offende.
+Per questo chi va a funghi fa sempre la stessa cosa: prima di mettere il fungo nel cesto, lo gira e guarda sotto. Se ha un dubbio, lo guarda insieme a qualcuno che li conosce. E nessuno si offende.
 
-Andrea, in studio, ha visto un cappello bruno tra le foglie. Una frase, una tazza in mano, due clienti che si guardano. Ha riconosciuto al volo una cosa che aveva già incontrato, il compito portato alla cattedra, e se l’è messa nel cesto senza girarla. Una parola, «insieme», gli è caduta per strada.
+Andrea, in studio, ha visto un cappello marrone tra le foglie: una frase, una tazza in mano, due clienti in silenzio. Ci ha riconosciuto al volo una cosa che conosceva bene, il ragazzino con il compito alla cattedra, e l’ha messa nel cesto. Senza girarla. Per strada ha perso una parola sola, «insieme». Era quella che cambiava tutto.
 
 ### Il corpo aveva ragione
 
 I denti stretti e il calore in faccia non erano un capriccio. Qualcosa di importante era stato toccato davvero.
 
-La frase di Luca non era entrata in una stanza vuota. Dentro c’erano tre settimane di sere, il sollievo di aver finito, i conti prima di addormentarsi, quindici anni passati a dimostrare di potercela fare da solo. Lo psicologo Richard Lazarus ha dedicato gran parte del suo lavoro a questo punto: un’emozione nasce dal rapporto tra ciò che accade e ciò che per noi conta. Se di quel progetto ad Andrea non fosse importato niente, la stessa frase gli sarebbe scivolata addosso.
+La frase di Luca, infatti, non è entrata in una stanza vuota. Dentro c’erano già tre settimane di sere, il sollievo di aver finito, i conti prima di addormentarsi e quindici anni passati a dimostrare di potercela fare da solo. Lo psicologo Richard Lazarus ha dedicato gran parte del suo lavoro proprio a questo: un’emozione nasce quando quello che succede tocca quello che per te conta. Se ad Andrea di quel progetto non fosse importato niente, la stessa frase gli sarebbe scivolata addosso come la pioggia su una foglia.
 
-È una valutazione, ma non somiglia a una riunione in cui pesi i pro e i contro. Avviene in un attimo, quasi sempre senza parole, e te ne accorgi dagli effetti. Nel caso di Andrea, dai denti. Un corpo che si prepara a mordere e una persona che si trattiene: la rabbia, in lui, abita lì.
+Dentro di te, insomma, qualcosa valuta. Lo fa di continuo, in un attimo, senza chiederti il permesso. Non è una riunione in cui metti in fila i pro e i contro: te ne accorgi dopo, dagli effetti. Andrea se ne accorge dai denti. Il corpo si prepara a mordere, lui si trattiene, e la rabbia resta lì, tra i molari.
 
-I denti però potevano dirgli soltanto *qui c’è qualcosa che ti importa*. Che Luca lo considerasse un incapace, i denti non potevano saperlo.
+I denti, però, sanno dire una cosa sola: *qui c’è qualcosa che ti importa*. Che Luca lo considerasse un incapace, non potevano saperlo. Quello lo ha aggiunto Andrea.
 
 ### Il torrente dopo la pioggia
 
 Hai mai visto un torrente di montagna dopo un temporale? L’acquazzone dura dieci minuti. Poi esce il sole, tu pensi che sia finita, e l’acqua continua a salire.
 
-Dentro Andrea è successo qualcosa di simile, e i ruscelli principali erano tre.
+Dentro Andrea è successo più o meno questo. E i ruscelli principali erano tre.
 
-**L’adrenalina** è l’acquazzone. Arriva in pochi istanti, accelera il cuore, prepara i muscoli, e se ne va quasi altrettanto in fretta.
+**L’adrenalina** è l’acquazzone. Arriva in pochi istanti, fa correre il cuore, prepara i muscoli e se ne va quasi altrettanto in fretta.
 
-**Il cortisolo** è l’acqua che scende dopo. Tiene a disposizione l’energia finché il pericolo sembra aperto, e di solito tocca il punto più alto fra i venti e i quaranta minuti da quando tutto è cominciato. Una delle situazioni che lo muovono di più è sentirsi giudicati davanti a qualcuno senza poterci fare niente. Due clienti seduti di fronte, per esempio.
+**Il cortisolo** è la piena che arriva dopo. Tiene pronta l’energia finché il pericolo sembra ancora lì, e di solito tocca il punto più alto tra i venti e i quaranta minuti da quando tutto è cominciato. Sai che cosa lo fa salire parecchio? Sentirti giudicato davanti a qualcuno, senza poterci fare niente. Due clienti seduti di fronte, per esempio.
 
-**Il testosterone**, che hanno anche le donne, in quantità minori, accompagna la sfida. È la spinta a farsi avanti e a dire «dimmelo adesso, qui, davanti a loro».
+**Il testosterone** (ce l’hanno anche le donne, in quantità minori) accompagna la sfida. È la spinta a farti avanti e a dire «dimmelo adesso, qui, davanti a loro».
 
-Questa mescolanza è una tendenza, non una ricetta. Le dosi cambiano da persona a persona e da un giorno all’altro, e nessun esame del sangue potrebbe dirti «ecco, questa è rabbia». Ma ti aiuta a capire due cose.
+Attenzione, però: è una tendenza, non una ricetta. Le dosi cambiano da persona a persona e da un giorno all’altro, e nessun esame del sangue ti dirà mai «ecco, questa è rabbia». Ma sapere che c’è un torrente ti aiuta a capire due cose.
 
-La prima riguarda il tempo. Quando Andrea si è seduto in macchina il temporale era passato, e il torrente era ancora gonfio. In più, a ogni prova che aggiungeva, il pollice, il pranzo, la faccia di stamattina, ricominciava a piovere.
+La prima riguarda il tempo. Quando Andrea si è seduto in macchina il temporale era già passato, ma il torrente era ancora gonfio. E lui, invece di aspettare, ci ha messo del suo: il pollice, il pranzo, la faccia di Luca. A ogni prova ricominciava a piovere.
 
-La seconda riguarda la paura. Paolo Borzacchiello, che ha dedicato un libro alla chimica delle relazioni, la racconta proprio con adrenalina e cortisolo: due dei nostri tre ruscelli. Da dentro, quindi, paura e rabbia si somigliano parecchio. Per distinguerle guarda dove punta il dito. La paura indica me, la rabbia indica un altro. *Ho paura di non essere all’altezza. Tu non ti fidi di me.*
+La seconda riguarda la paura. Paolo Borzacchiello, che alla chimica delle relazioni ha dedicato un libro, la racconta con due di questi ruscelli, l’adrenalina e il cortisolo. Per questo, da dentro, paura e rabbia possono somigliarsi parecchio. Come fai a distinguerle? Guarda dove punta il dito. La paura indica te: *ho paura di non essere all’altezza*. La rabbia indica un altro: *tu non ti fidi di me*.
 
-Andrea, in cucina, l’ha detto senza accorgersene: *mi sono sentito un ragazzino*. Prima della rabbia, per un attimo, c’era stata quella paura lì. Poi l’acqua ha trovato una faccia verso cui scorrere, e la faccia era quella di Luca.
+Andrea, in cucina, lo ha detto senza accorgersene: *mi sono sentito un ragazzino*. Prima, per un attimo, è arrivata quella paura lì. Poi il dito si è girato, e davanti c’era Luca.
 
 ### Dove si perde il pensiero critico
 
@@ -236,34 +236,36 @@ Ecco il punto da cui passa tutto il libro.
 >
 > **Lo ritrovi quando inverti le due cose: prendi per vera l’emozione, ti occupi di lei, e solo dopo guardi la causa e decidi.**
 
-In macchina, davanti alla scuola, Andrea era sicurissimo della causa: Luca non si fida. Dell’emozione non si era nemmeno accorto. Se glielo avessi chiesto, avrebbe risposto che lui non era arrabbiato, stava ragionando, e te lo avrebbe detto alzando la voce. E in effetti ragionava, solo che cercava prove per una sentenza già scritta. Con la rabbia capita facilmente. Le ricerche di Jennifer Lerner e Dacher Keltner la collegano a un forte senso di certezza: chi è arrabbiato tende a sentirsi sicuro di come stanno le cose, più di chi ha paura.
+In macchina, davanti alla scuola, Andrea era sicurissimo della causa: Luca non si fida di me. Dell’emozione non si era nemmeno accorto. Se tu avessi bussato al finestrino e gli avessi chiesto se era arrabbiato, ti avrebbe risposto di no, che stava solo ragionando. (Alzando la voce.) E in effetti ragionava, solo che aveva già deciso e stava cercando le prove. Con la rabbia capita facilmente. Jennifer Lerner e Dacher Keltner, che l’hanno studiata, la collegano a un forte senso di certezza: chi è arrabbiato tende a sentirsi sicuro di come stanno le cose, più di chi ha paura.
 
-In cucina l’ordine si è rovesciato. Elena non ha discusso la causa e non ha difeso Luca. Si è occupata prima di come stava Andrea, e finché lui non ha ripreso a respirare non gli ha chiesto niente di quello che era successo. Se avesse cominciato da «ma sei sicuro?», si sarebbe trovata dall’altra parte del tavolo, insieme a Luca.
+In cucina è successo il contrario. Elena non ha discusso la causa e non ha difeso Luca. Si è occupata prima di come stava Andrea, e finché lui non ha ripreso a respirare non gli ha chiesto che cosa era successo. Prova a immaginare la stessa scena con un «ma sei sicuro?» all’inizio: Elena si sarebbe trovata di colpo dall’altra parte del tavolo, seduta vicino a Luca.
 
-Un torrente in piena non si attraversa: si aspetta che scenda. Elena ha aspettato, e intanto ha aiutato l’acqua a scendere. Si è seduta accanto e gli ha appoggiato una mano sulla schiena. In uno studio su sessantasette donne, quelle che prima di una prova difficile avevano ricevuto un massaggio alle spalle dal compagno mostravano meno cortisolo di quelle rimaste sole; con le sole parole di sostegno, la differenza non si vedeva. Conta anche di chi è la mano. Se quella mattina l’avesse appoggiata Luca, probabilmente il torrente avrebbe rotto gli argini.
+Un torrente in piena non si attraversa: si aspetta che scenda. Elena ha aspettato, e intanto gli ha messo una mano sulla schiena. Sembra poco. Eppure in uno studio su sessantasette donne, chi prima di una prova difficile aveva ricevuto un massaggio alle spalle dal compagno mostrava meno cortisolo di chi era rimasta sola. Con le sole parole di sostegno, la differenza non si vedeva. (Conta anche di chi è la mano. Se quella mattina ce l’avesse messa Luca, il torrente sarebbe uscito dagli argini.)
 
-Prima l’emozione, poi il contenuto. Vale quando aiuti qualcuno, e vale quando quel qualcuno sei tu.
+Prima l’emozione, poi il contenuto. Vale quando aiuti qualcuno. E vale quando quel qualcuno sei tu.
 
 ### Le due facce della medaglia
 
-Una volta calmo, Andrea ha potuto girare la frase e guardarla sotto. E ci ha trovato due cose attaccate insieme.
+Una volta calmo, Andrea ha potuto finalmente girare la frase e guardarla sotto. E ci ha trovato due cose, non una.
 
-Paul Watzlawick, che ha studiato la comunicazione tra le persone, diceva che ogni messaggio ha un contenuto e, insieme, dice qualcosa della relazione tra chi parla e chi ascolta. Sono le due facce della stessa medaglia:
+Paul Watzlawick, che ha studiato la comunicazione tra le persone, diceva che ogni messaggio porta con sé un contenuto e, insieme, qualcosa sulla relazione tra chi parla e chi ascolta. È come una medaglia: ha due facce, e non puoi prenderne una e lasciare l’altra.
 
-- **l’informazione:** questo progetto merita un’altra occhiata;
-- **la relazione:** ecco che cosa sei tu per me.
+- **L’informazione:** questo progetto merita un’altra occhiata.
+- **La relazione:** ecco che cosa sei tu per me.
 
-La prima faccia Luca l’aveva detta. La seconda no, e Andrea l’ha riempita da solo: *per me sei un incapace*. Ha poi risposto a quella, con i clienti davanti, mentre Luca continuava a parlare dell’altra. Quando due persone litigano così, ciascuna può avere ragione sulla propria faccia e sembrare matta all’altra.
+La prima faccia Luca l’aveva detta. La seconda no. E Andrea l’ha riempita da solo: *per me sei un incapace*. Poi ha risposto a quella, davanti ai clienti, mentre Luca continuava a parlare dell’altra. Hai presente quelle discussioni in cui avete ragione tutti e due e non vi capite? Spesso succede questo: ognuno sta guardando la sua faccia della medaglia.
 
-E anche la faccia della relazione si può leggere in due modi. *Ti controllo perché non mi fido. Ti controllo perché ci tengo.* Da fuori il gesto è lo stesso: una mano che apre uno zaino già chiuso.
+E anche la faccia della relazione si può leggere in due modi. *Ti controllo perché non mi fido. Ti controllo perché ci tengo.* Da fuori il gesto è identico: una mano che apre uno zaino già chiuso.
 
 ### Che cosa ha fatto cambiare idea ad Andrea
 
-Elena non lo ha convinto. Gli ha fatto notare che stava parlando della relazione mentre Luca aveva parlato del progetto, poi ha guardato verso il corridoio. Il resto lo ha fatto lui, quando si è trovato dall’altra parte del gesto che lo aveva ferito. La stessa sera era stato Andrea per Luca e Luca per Giulia.
+Elena non lo ha convinto. Gli ha fatto notare che Luca aveva parlato del progetto, mentre lui stava parlando di loro due. Poi ha guardato verso il corridoio. Il resto lo ha fatto lo zaino.
 
-Un punto di vista cambia più facilmente quando ti ricordi di averlo già occupato.
+Al mattino Luca voleva riguardare il suo progetto già finito. Alla sera era Andrea a riguardare lo zaino di sua figlia, già chiuso. Stesso gesto, visto dall’altra parte. E lui di Giulia si fidava.
 
-Nota anche che cosa non è cambiato. Il giorno dopo è bastato vedere Luca e i denti si sono stretti di nuovo: capire una cosa la sera non impedisce che la mattina ricominci a piovere. Andrea però sapeva che cos’era, e ha aperto un po’ la bocca prima di aprire il discorso. Un po’ di dubbio è rimasto. Il modo di Luca era sbagliato, e Andrea glielo ha detto. Verificare non vuol dire concludere che l’altro è buono: qualche volta il fungo è velenoso davvero. Ma lo scopri prima di mangiarlo.
+Cambiare punto di vista è molto più facile quando ti ricordi di esserci già stato.
+
+Nota anche che cosa non è cambiato. Il giorno dopo Andrea ha visto Luca e i denti si sono stretti di nuovo. È normale: capire una cosa la sera non impedisce che la mattina ricominci a piovere. Questa volta, però, sapeva che cos’era, e prima di parlare ha aperto un po’ la bocca. Un po’ di dubbio gli è rimasto. E il modo di Luca era sbagliato, tanto che glielo ha detto. Girare il fungo non vuol dire che il fungo sia buono: qualche volta è velenoso davvero. Ma è meglio scoprirlo prima di mangiarlo.
 
 ## Da tenere
 
@@ -286,7 +288,7 @@ Se ti viene voglia di saltare alla terza, è normale. Torna alla prima.
 
 Non devi telefonare a nessuno, per ora. Della rabbia parleremo con calma nella seconda parte. Nella terza troverai una storia come questa, senza spiegazioni, e a girare il fungo sarai tu.
 
-Andrea, quella sera, aveva qualcuno che si è seduto dalla sua parte. Ma che cosa succede quando l’emozione fa così male che, pur di farla smettere, diciamo di sì?
+Andrea, quella sera, ha avuto qualcuno che si è seduto dalla sua parte. Ma che cosa succede quando l’emozione fa così male che, pur di farla smettere, diciamo di sì?
 
 *Capitolo 2 — Il sollievo che non risolve*
 
