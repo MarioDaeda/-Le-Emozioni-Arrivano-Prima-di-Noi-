@@ -16,7 +16,7 @@ Mario si avvicinò con la tazza in mano. Scorse i fogli e su uno tornò indietro
 
 Lo disse guardando i fogli, non Luca.
 
-Luca sentì i denti stringersi. I molari di destra, sempre quelli. Poi il calore, dal colletto fino alle orecchie.
+Luca sentì i denti stringersi, così forte che gli facevano male. Gli succedeva ogni volta che qualcosa gli dava fastidio e non lo diceva. Poi sentì il calore salire, dal colletto fino alle orecchie.
 
 «Un’altra occhiata a che cosa?»
 
@@ -164,7 +164,7 @@ Luca annuì. Poi si alzò, andò in corridoio, rimise la torcia al suo posto e c
 
 ## Il giorno dopo
 
-Mario era già in studio. Appena lo vide, Luca sentì i molari riavvicinarsi, puntuali, come se la sera prima non fosse servita a niente.
+Mario era già in studio. Appena lo vide, Luca sentì i denti stringersi di nuovo, puntuali, come se la sera prima non fosse servita a niente.
 
 Appoggiò le chiavi. La frase che gli veniva era: *Allora, sentiamo, che cosa ci sarebbe da controllare?*
 
@@ -204,7 +204,7 @@ I denti stretti e il calore in faccia non erano un capriccio. Qualcosa di import
 
 La frase di Mario, infatti, non è entrata in una stanza vuota. Dentro c’erano già tre settimane di sere, il sollievo di aver finito, i conti prima di addormentarsi e quindici anni passati a dimostrare di potercela fare da solo. Lo psicologo Richard Lazarus ha dedicato gran parte del suo lavoro proprio a questo: un’emozione nasce quando quello che succede tocca quello che per te conta. Se a Luca di quel progetto non fosse importato niente, la stessa frase gli sarebbe scivolata addosso come la pioggia su una foglia.
 
-Dentro di te, insomma, qualcosa valuta. Lo fa di continuo, in un attimo, senza chiederti il permesso. Non è una riunione in cui metti in fila i pro e i contro: te ne accorgi dopo, dagli effetti. Luca se ne accorge dai denti. Il corpo si prepara a mordere, lui si trattiene, e la rabbia resta lì, tra i molari.
+Dentro di te, insomma, qualcosa valuta. Lo fa di continuo, in un attimo, senza chiederti il permesso. Non è una riunione in cui metti in fila i pro e i contro: te ne accorgi dopo, dagli effetti. Luca se ne accorge dai denti. Il corpo si prepara a mordere, lui si trattiene, e la rabbia resta lì, tra i denti.
 
 I denti, però, sanno dire una cosa sola: *qui c’è qualcosa che ti importa*. Che Mario lo considerasse un incapace, non potevano saperlo. Quello lo ha aggiunto Luca.
 
