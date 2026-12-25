@@ -208,7 +208,7 @@ Quindi lo stomaco aveva ragione. Diceva: *qui c’è una persona che per te è i
 
 ### Che cosa si muove nel torrente
 
-Nel capitolo precedente abbiamo visto il torrente della rabbia, che corre e fa rumore. Quello della colpa è diverso: l’acqua sembra quasi ferma, e sotto tira.
+Nel capitolo precedente abbiamo visto il torrente della rabbia, che corre e fa rumore. Quello della colpa trova un tronco di traverso: l’acqua spinge, ma non passa.
 
 **La colpa** muove il corpo in due direzioni insieme. Un gruppo di ricercatori canadesi l’ha misurata su un centinaio di persone, mentre guardavano dei video scelti apposta. Rispetto ad altre emozioni cambiavano il ritmo dello stomaco, il modo di deglutire e perfino il sudore sulla pelle. Una parte del corpo si preparava a fare qualcosa e un’altra frenava. Se ti è capitato di avere una cosa da dire e di sentirla fermarsi a metà strada, tra la gola e la pancia, sai di che cosa sto parlando.
 
