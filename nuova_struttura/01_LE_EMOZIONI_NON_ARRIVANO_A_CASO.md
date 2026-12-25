@@ -10,7 +10,7 @@ Quella mattina, al tavolo delle riunioni, c’erano due clienti di Andrea, marit
 
 «Lei che è del mestiere, che cosa ne dice?»
 
-Luca si avvicinò con la tazza in mano. Ci mise un po’ troppo a rispondere.
+Luca si avvicinò con la tazza in mano. Scorse i fogli e su uno tornò indietro. Ci mise un po’ troppo a rispondere.
 
 «Prima di mandarlo, io lo farei vedere anche a qualcun altro.»
 
@@ -182,11 +182,11 @@ Andrea non sapeva se credergli del tutto. Una parte di lui stava ancora contando
 
 «Che cosa hai visto che io non vedo?»
 
-«Forse niente» disse Luca. «Vieni, ti faccio vedere un punto.»
+«Forse niente» disse Luca. «Per questo ieri non ho detto dove. Vieni, ti faccio vedere un punto.»
 
 Andrea prese una sedia e si mise dalla sua parte del tavolo.
 
-A chi farlo vedere, quella mattina, non lo decisero. Su un nome non erano d’accordo, e per un attimo la voce di Andrea tornò veloce. Ma i clienti li chiamarono insieme.
+A chi farlo vedere, quella mattina, non lo decisero. Su un nome non erano d’accordo, e per un attimo la voce di Andrea tornò veloce. Poi prese il telefono, chiamò i suoi clienti e chiese ancora qualche giorno.
 
 ## Che cosa è successo
 
