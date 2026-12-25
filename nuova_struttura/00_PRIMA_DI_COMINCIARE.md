@@ -2,7 +2,7 @@
 
 ## Prima di cominciare
 
-Qual è l’ultima frase che avresti voluto riprenderti dieci minuti dopo averla detta?
+Qual è l’ultima frase che, dieci minuti dopo, avresti voluto non aver detto?
 
 Prenditi un momento, perché di solito ne arriva subito una. Magari l’hai detta a un cliente, al telefono, mentre cercavi parcheggio. Magari l’hai detta a tavola, a qualcuno a cui vuoi bene, e il cliente non c’entrava niente. O forse c’entrava parecchio.
 

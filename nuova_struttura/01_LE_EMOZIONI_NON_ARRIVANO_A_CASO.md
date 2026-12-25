@@ -268,7 +268,7 @@ Queste quattro cose le ritroverai in ogni storia.
 
 ## Da fare
 
-Riprendi la frase che ti è venuta in mente all’inizio del libro, quella che avresti voluto riprenderti. Pensa a che cosa ti avevano detto un attimo prima e rispondi a tre domande, nell’ordine.
+Riprendi la frase che ti è venuta in mente all’inizio del libro, quella che avresti voluto non aver detto. Pensa a che cosa ti avevano detto un attimo prima e rispondi a tre domande, nell’ordine.
 
 1. **Che cosa ho sentito, e dove nel corpo?** Resta qui finché non trovi una parola che ti convince. Se è rabbia, guarda se sotto c’era una paura.
 2. **Quali parole ha usato l’altro?** Solo quelle, come le ripeteresti a chi non c’era.
