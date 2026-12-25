@@ -1,0 +1,270 @@
+# Parte prima — Sentire
+
+# Capitolo 1 — Le emozioni non arrivano a caso
+
+## La frase di Luca
+
+«Prima di mandarlo, io lo farei vedere anche a qualcun altro.»
+
+Luca lo disse con la tazza in mano, guardando i fogli sparsi sul tavolo. I due clienti, marito e moglie, erano seduti di fronte. Lei aveva già la penna fuori dalla borsa.
+
+Andrea sentì i denti stringersi. I molari di destra, sempre quelli. Poi il calore, dal colletto fino alle orecchie.
+
+«Qualcun altro chi?»
+
+«Non lo so. Uno che non ci ha lavorato.»
+
+«Ci ho lavorato io.»
+
+«Appunto.»
+
+La donna guardò il marito. Il marito guardò la finestra.
+
+Andrea aveva quarantacinque anni e da quindici faceva l’architetto per conto suo, in uno studio di due stanze diviso con Luca. A quel progetto aveva dato tre settimane di sere. Lo aveva finito la notte prima al tavolo della cucina, con la casa che dormiva, e alle sette aveva bevuto il caffè in piedi pensando che finalmente, per qualche mese, avrebbe smesso di fare i conti prima di addormentarsi.
+
+«Se c’è qualcosa che non va, dimmelo adesso» disse. «Qui, davanti a loro.»
+
+Luca posò la tazza. «Non ho detto che c’è qualcosa che non va.»
+
+«Hai detto che serve qualcuno che mi controlli.»
+
+«Ho detto un’altra cosa, Andrea.»
+
+«Io ho sentito questa.»
+
+La voce gli era uscita bassa e veloce. La donna rimise la penna nella borsa, con garbo, e disse che forse era meglio se ci pensavano tutti fino a lunedì. Andrea rispose che non c’era niente da pensare, che era tutto a posto, e intanto stava già raccogliendo i fogli.
+
+Luca li accompagnò alla porta. Dalla stanza Andrea sentì le voci sul pianerottolo, poi una risata breve, di lei o di Luca. Non distinse una parola. Non gli serviva: la conversazione se la immaginò tutta. *Scusatelo, è un periodo. Ci penso io.*
+
+Quando Luca rientrò, Andrea aveva la giacca addosso.
+
+«Ne parliamo?» chiese Luca.
+
+«Devo andare a prendere Giulia.»
+
+Mancava un’ora e mezza all’uscita di Giulia.
+
+Rimase in macchina davanti alla scuola con il motore spento. Mise insieme le prove. Il messaggio di martedì a cui Luca aveva risposto con un pollice. Il pranzo della settimana prima, quando era andato via presto. La faccia di stamattina. Più ci pensava e più i pezzi andavano a posto da soli, e quando sua figlia bussò al finestrino non aveva più dubbi.
+
+Luca non si fidava di lui. Forse non si era mai fidato.
+
+Fermati qui un momento, prima di andare avanti. Eri in quella stanza anche tu. Secondo te, che cosa voleva dire Luca?
+
+## Guardo solo
+
+Lo zaino di Giulia era in corridoio, già chiuso, con il sacco a pelo legato sotto. Quattordici anni, due giorni di cammino con gli scout, partenza alle sei e mezza.
+
+Andrea si inginocchiò e aprì la cerniera.
+
+«Papà, l’ho già fatto io.»
+
+«Lo so. Guardo solo.»
+
+Tirò fuori la giacca a vento, la rimise dentro più in alto. Cercò la torcia. Controllò che si accendesse.
+
+«C’è tutto» disse Giulia. «Ho la lista.»
+
+«Lo so che c’è tutto. Guardo solo.»
+
+«Non ti fidi mai di me.»
+
+Lo disse piano, con la faccia di una che lo pensa da tempo, e andò in camera. La porta si chiuse. Andrea restò in ginocchio con la torcia accesa in mano.
+
+A cena parlò poco. Quando Giulia si alzò da tavola, Elena non sparecchiò. Lo guardò passarsi due dita sotto l’orecchio, dove la mandibola si attacca.
+
+«Ti fa male?»
+
+«No.»
+
+«Il dentista ti aveva detto di metterlo, quel coso, la notte.»
+
+«Lo metto.»
+
+Il coso era nel cassetto del bagno, nella sua scatola. Il dentista gli aveva mostrato i molari allo specchio: consumati. *Lei stringe,* gli aveva detto. *Che cos’è che non dice?*
+
+Elena spostò la sedia dalla sua parte, così che non se lo trovasse di fronte. «Sei arrabbiato da quando sei entrato.»
+
+«Luca mi ha dato dell’incapace davanti ai clienti.»
+
+Lei avrebbe potuto chiedergli se era sicuro. Non lo fece.
+
+«Che brutta sensazione» disse.
+
+Andrea si aspettava una domanda e aveva già pronta la risposta. Rimase con la risposta in bocca.
+
+«Tre settimane» disse dopo un po’. «Ci ho messo tre settimane.»
+
+«Lo so. Ti sentivo venire a letto.»
+
+«E lui, con una tazza in mano. Così. Come se niente fosse.»
+
+«E tu lì davanti a loro.»
+
+«E io lì.» Guardò la tovaglia. «Mi sono sentito un ragazzino. Come quando porti il compito alla cattedra.»
+
+Elena gli mise una mano sulla schiena, tra le scapole, e la lasciò lì. Nessuno dei due parlò. In fondo al corridoio si sentiva la musica di Giulia, bassa. Dopo un minuto, forse due, Andrea si accorse che stava respirando e che prima, a quanto pare, lo faceva poco. I denti si erano staccati.
+
+Solo allora lei chiese: «Che parole ha usato?»
+
+«Che bisogna farlo controllare.»
+
+«Ha detto controllare?»
+
+Andrea ci pensò. «Ha detto: "Io lo farei vedere anche a qualcun altro."»
+
+«E che sei un incapace, quando l’ha detto?»
+
+«Quello non l’ha detto. Si capiva.»
+
+«Da cosa?»
+
+Aprì la bocca. La tazza, il pollice di martedì, la risata sul pianerottolo. In macchina gli erano sembrate prove. Adesso, a dirle ad alta voce in cucina, erano una tazza, un pollice e una risata.
+
+«Quindi ho capito male.»
+
+«Non lo so, io non c’ero» disse Elena. «Però ti ha detto una cosa sul progetto, e tu mi stai raccontando una cosa su voi due. Sono tutte e due importanti. Vorrei solo capire quale delle due ha detto lui.»
+
+«Ma se uno ti vuole controllare il lavoro, che cosa vuol dire? Vuol dire che non si fida.»
+
+Elena non rispose. Guardò verso il corridoio, dove lo zaino era ancora aperto.
+
+Andrea seguì il suo sguardo.
+
+«No,» disse, «quello è un’altra cosa. Lì è perché domani piove, e lei è in mezzo a un bosco, e se le manca…»
+
+Si fermò.
+
+*Non ti fidi mai di me.* E lui, in ginocchio, di Giulia si fidava eccome. Aveva aperto quello zaino perché dentro c’era sua figlia, in un certo senso, due giorni sotto la pioggia. Di uno zaino qualunque non gli sarebbe importato niente.
+
+Pensò a Luca, che di quel progetto non avrebbe firmato neanche una pagina. Poteva bere il suo caffè e stare zitto. Se fosse andata male, sarebbe andata male ad Andrea.
+
+«Se non gliene importasse,» disse lentamente «non avrebbe detto niente.»
+
+Elena aspettò.
+
+La cosa che gli stava salendo in gola non era piacevole. Era più facile essere arrabbiato. Da arrabbiato aveva ragione, e in macchina, per un’ora e mezza, avere ragione gli aveva tenuto compagnia.
+
+«Quel progetto l’ho finito alle due di notte» disse. «Alle due di notte non mi accorgo nemmeno se ho messo le scarpe uguali.» Si strofinò la faccia. «Ha ragione lui. Va fatto vedere.»
+
+«E sul modo?»
+
+«Sul modo no. Davanti a loro non doveva.»
+
+«Allora hai due cose da dirgli.»
+
+Andrea annuì. Poi si alzò, andò in corridoio, rimise la torcia al suo posto e chiuse lo zaino. Restò un attimo davanti alla porta di Giulia prima di bussare.
+
+## Il giorno dopo
+
+Luca era già in studio. Appena lo vide, Andrea sentì i molari riavvicinarsi, puntuali, come se la sera prima non fosse servita a niente.
+
+Appoggiò le chiavi. La frase che gli veniva era: *Allora, chi vorresti chiamare, sentiamo.*
+
+Quella mattina, alle sei e mezza, aveva guardato Giulia salire sul pullman, con lo zaino più grande di lei. Pensò a *guardo solo*. Aprì un po’ la bocca, per staccare i denti.
+
+«Ieri mi sono arrabbiato» disse. «Ho pensato che non ti fidassi di me.»
+
+Luca alzò la testa. «Ma che dici?»
+
+«È quello che ho pensato. E davanti ai clienti mi ha dato fastidio, questo te lo dico.»
+
+Luca ci mise un po’. «Sì. Potevo aspettare che uscissero.» Girò la sedia. «Ti ho visto in faccia, ieri mattina. Sembravi uno che non dorme da un mese. Lei aveva già la penna in mano e mi sono preoccupato.»
+
+Andrea non sapeva se credergli del tutto. Una parte di lui stava ancora contando le tazze e i pollici. Fece lo stesso la domanda che il giorno prima non aveva fatto.
+
+«Che cosa hai visto che io non vedo?»
+
+«Forse niente» disse Luca. «Vieni, ti faccio vedere un punto.»
+
+Andrea prese una sedia e si mise dalla sua parte del tavolo.
+
+A chi farlo vedere, quella mattina, non lo decisero. Su un nome non erano d’accordo, e per un attimo la voce di Andrea tornò veloce. Ma i clienti li chiamarono insieme.
+
+## Che cosa è successo
+
+Immagina di camminare in un bosco d’autunno. Tra le foglie vedi un cappello bruno, tondo, lucido. Prima ancora di chinarti hai già pensato: porcino.
+
+Per arrivarci hai usato pochissimo: un colore, una forma, il ricordo di altri boschi. Il cervello lavora così di continuo. Da pochi indizi riconosce in fretta una cosa intera, prendendo il resto da quello che ha già incontrato. Gli psicologi chiamano queste scorciatoie **euristiche**. Sono come i sentieri già battuti: ti portano quasi sempre dove devi andare, e senza di loro impiegheresti una giornata per attraversare la strada. Ogni tanto portano nel posto sbagliato, e mentre cammini la sensazione è identica.
+
+Per questo chi va a funghi ha un’abitudine: prima di metterlo nel cesto, lo gira e guarda sotto. E se resta un dubbio, lo fa vedere a qualcuno che li conosce. Nessun cercatore si offende.
+
+Andrea, in studio, ha visto un cappello bruno tra le foglie. Una frase, una tazza in mano, due clienti che si guardano. Ha riconosciuto al volo una cosa che aveva già incontrato, il compito portato alla cattedra, e se l’è messa nel cesto senza girarla.
+
+### Il corpo aveva ragione
+
+I denti stretti e il calore in faccia non erano un capriccio. Qualcosa di importante era stato toccato davvero.
+
+La frase di Luca non era entrata in una stanza vuota. Dentro c’erano tre settimane di sere, il sollievo di aver finito, i conti prima di addormentarsi, quindici anni passati a dimostrare di potercela fare da solo. Lo psicologo Richard Lazarus ha dedicato gran parte del suo lavoro a questo punto: un’emozione nasce dal rapporto tra ciò che accade e ciò che per noi conta. Se di quel progetto ad Andrea non fosse importato niente, la stessa frase gli sarebbe scivolata addosso.
+
+È una valutazione, ma non somiglia a una riunione in cui pesi i pro e i contro. Avviene in un attimo, quasi sempre senza parole, e te ne accorgi dagli effetti. Nel caso di Andrea, dai denti. Un corpo che si prepara a mordere e una persona che si trattiene: la rabbia, in lui, abita lì.
+
+I denti però potevano dirgli soltanto *qui c’è qualcosa che ti importa*. Che Luca lo considerasse un incapace, i denti non potevano saperlo.
+
+### Dove si perde il pensiero critico
+
+Ecco il punto da cui passa tutto il libro.
+
+> **Perdi il pensiero critico quando provi un’emozione che fa male e prendi per vera la causa, invece dell’emozione.**
+>
+> **Lo ritrovi quando inverti le due cose: prendi per vera l’emozione, ti occupi di lei, e solo dopo guardi la causa e decidi.**
+
+In macchina, davanti alla scuola, Andrea era sicurissimo della causa: Luca non si fida. Dell’emozione non si era nemmeno accorto; se glielo avessi chiesto, avrebbe risposto che stava ragionando. E in effetti ragionava, solo che cercava prove per una sentenza già scritta. Con la rabbia capita facilmente. Le ricerche di Jennifer Lerner e Dacher Keltner la collegano a un forte senso di certezza: chi è arrabbiato tende a sentirsi sicuro di come stanno le cose, più di chi ha paura.
+
+In cucina l’ordine si è rovesciato. Elena non ha discusso la causa e non ha difeso Luca. Si è occupata prima di come stava Andrea, e finché lui non ha ripreso a respirare non gli ha chiesto niente di quello che era successo. Se avesse cominciato da «ma sei sicuro?», si sarebbe trovata dall’altra parte del tavolo, insieme a Luca.
+
+Prima l’emozione, poi il contenuto. Vale quando aiuti qualcuno, e vale quando quel qualcuno sei tu.
+
+### Le due facce della medaglia
+
+Una volta calmo, Andrea ha potuto girare la frase e guardarla sotto. E ci ha trovato due cose attaccate insieme.
+
+Paul Watzlawick, che ha studiato la comunicazione tra le persone, diceva che ogni messaggio ha un contenuto e, insieme, dice qualcosa della relazione tra chi parla e chi ascolta. Sono le due facce della stessa medaglia:
+
+- **l’informazione:** questo progetto va fatto vedere a qualcun altro;
+- **la relazione:** ecco che cosa sei tu per me.
+
+La prima faccia Luca l’aveva detta. La seconda no, e Andrea l’ha riempita da solo: *per me sei un incapace*. Ha poi risposto a quella, con i clienti davanti, mentre Luca continuava a parlare dell’altra. Quando due persone litigano così, ciascuna può avere ragione sulla propria faccia e sembrare matta all’altra.
+
+E anche la faccia della relazione si può leggere in due modi. *Ti controllo perché non mi fido. Ti controllo perché ci tengo.* Da fuori il gesto è lo stesso: una mano che apre uno zaino già chiuso.
+
+### Che cosa ha fatto cambiare idea ad Andrea
+
+Elena non lo ha convinto. Gli ha fatto notare che stava parlando della relazione mentre Luca aveva parlato del progetto, poi ha guardato verso il corridoio. Il resto lo ha fatto lui, quando si è trovato dall’altra parte del gesto che lo aveva ferito. La stessa sera era stato Andrea per Luca e Luca per Giulia.
+
+Un punto di vista cambia più facilmente quando ti ricordi di averlo già occupato.
+
+Nota anche che cosa non è cambiato. Il giorno dopo i denti si sono stretti di nuovo. Un po’ di dubbio è rimasto. Il modo di Luca era sbagliato, e Andrea glielo ha detto. Verificare non vuol dire concludere che l’altro è buono: qualche volta il fungo è velenoso davvero. Ma lo scopri prima di mangiarlo.
+
+## Da tenere
+
+Queste quattro cose le ritroverai in ogni storia.
+
+1. **Il corpo ha ragione:** qualcosa che per te conta è stato toccato.
+2. **La causa va girata,** come un fungo, prima di metterla nel cesto.
+3. **Prima l’emozione, poi il contenuto.**
+4. **Ogni frase ha due facce:** l’informazione e la relazione.
+
+## Da fare
+
+Riprendi la frase che ti è venuta in mente all’inizio del libro, quella che avresti voluto riprenderti. Pensa a che cosa ti avevano detto un attimo prima e rispondi a tre domande, nell’ordine.
+
+1. **Che cosa ho sentito, e dove nel corpo?** Resta qui finché non trovi una parola che ti convince.
+2. **Quali parole ha usato l’altro?** Solo quelle, come le ripeteresti a chi non c’era.
+3. **Che cosa ho aggiunto io sulla nostra relazione?**
+
+Se ti viene voglia di saltare alla terza, è normale. Torna alla prima.
+
+Non devi telefonare a nessuno, per ora. Della rabbia parleremo con calma nella seconda parte. Nella terza troverai una storia come questa, senza spiegazioni, e a girare il fungo sarai tu.
+
+Andrea, quella sera, aveva qualcuno che si è seduto dalla sua parte. Ma che cosa succede quando l’emozione fa così male che, pur di farla smettere, diciamo di sì?
+
+*Capitolo 2 — Il sollievo che non risolve*
+
+---
+
+**Riferimenti del capitolo**
+
+- R. S. Lazarus, *Emotion and Adaptation*, Oxford University Press, 1991. Emozione e ciò che per noi conta.
+- A. Tversky, D. Kahneman, «Judgment under Uncertainty: Heuristics and Biases», *Science*, 185, 1974, pp. 1124-1131. Le euristiche.
+- J. S. Lerner, D. Keltner, «Fear, Anger, and Risk», *Journal of Personality and Social Psychology*, 81(1), 2001, pp. 146-159. Rabbia e senso di certezza.
+- P. Watzlawick, J. H. Beavin, D. D. Jackson, *Pragmatics of Human Communication*, Norton, 1967. Contenuto e relazione.
