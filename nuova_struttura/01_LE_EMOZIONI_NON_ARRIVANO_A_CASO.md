@@ -42,7 +42,7 @@ Luca posò la tazza. «Non ho detto che c’è qualcosa che non va.»
 
 La voce gli era uscita bassa e veloce. La donna rimise la penna nella borsa, con garbo, e disse che forse era meglio se ci pensavano tutti fino a lunedì. Andrea rispose che non c’era niente da pensare, che era tutto a posto, e intanto stava già raccogliendo i fogli.
 
-Luca li accompagnò alla porta. Dalla stanza Andrea sentì le voci sul pianerottolo, poi una risata breve, della donna o di Luca. Non distinse una parola. Non gli serviva: la conversazione se la immaginò tutta. *Scusatelo, è un periodo. Ci penso io.*
+Luca li accompagnò alla porta. Dalla stanza Andrea sentì le voci sul pianerottolo, poi una risata breve, della donna o di Luca. Non distinse una parola. Non gli serviva: la conversazione se la immaginò tutta. *Scusatelo, è un periodo. Io, al posto vostro, sentirei un altro architetto.*
 
 Quando Luca rientrò, Andrea aveva la giacca addosso.
 
